@@ -1,0 +1,5 @@
+algorithm,complete,optimal,time_complexity,space_complexity
+BFS,Yes (finite graph),"Yes, if all step costs equal",O(V+E) graph implementation,O(V)
+DFS,Yes on finite graph with visited set,No,O(V+E),O(V)
+UCS,"Yes, if step costs have a positive lower bound","Yes, for nonnegative costs",O((V+E) log E) with heap,O(V+E)
+IDS,Yes on finite graph,Yes for equal step costs; not weighted cost,O(b^d) tree-search bound,O(bd) tree-search bound

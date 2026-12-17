@@ -1,0 +1,8 @@
+{
+  "locations": 5000,
+  "roads": 9850,
+  "directed_arcs": 19700,
+  "reachable_locations": 5000,
+  "min_cost": 0.2,
+  "max_cost": 0.8676
+}

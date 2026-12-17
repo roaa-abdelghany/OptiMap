@@ -1,0 +1,55 @@
+{
+  "experiment_count": 4,
+  "successful_algorithms": [
+    "BFS",
+    "DFS",
+    "UCS",
+    "IDS"
+  ],
+  "lowest_cost_algorithm": "UCS",
+  "fastest_algorithm": "BFS",
+  "fewest_expansions_algorithm": "DFS",
+  "results": [
+    {
+      "algorithm": "BFS",
+      "found": true,
+      "path_cost": 63.8434,
+      "path_edges": 148,
+      "nodes_generated": 5000,
+      "nodes_expanded": 4999,
+      "max_frontier_size": 51,
+      "running_time": 0.002660099999047816
+    },
+    {
+      "algorithm": "DFS",
+      "found": true,
+      "path_cost": 1052.0864,
+      "path_edges": 2524,
+      "nodes_generated": 5000,
+      "nodes_expanded": 2524,
+      "max_frontier_size": 2476,
+      "running_time": 0.015418099996168166
+    },
+    {
+      "algorithm": "UCS",
+      "found": true,
+      "path_cost": 47.79480000000001,
+      "path_edges": 148,
+      "nodes_generated": 6157,
+      "nodes_expanded": 4999,
+      "max_frontier_size": 91,
+      "running_time": 0.007270500005688518
+    },
+    {
+      "algorithm": "IDS",
+      "found": true,
+      "path_cost": 63.8434,
+      "path_edges": 148,
+      "nodes_generated": 7813404,
+      "nodes_expanded": 7637186,
+      "max_frontier_size": 147,
+      "running_time": 8.419043499976397
+    }
+  ],
+  "interpretation_note": "A single start-goal run is an observed case, not a universal ranking. BFS/IDS optimize depth only when step costs are equal; UCS optimizes weighted travel time."
+}
