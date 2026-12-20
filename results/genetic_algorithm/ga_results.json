@@ -1,0 +1,7752 @@
+[
+  {
+    "algorithm": "Genetic Algorithm",
+    "found": true,
+    "path": [
+      "N0001",
+      "N0002",
+      "N0003",
+      "N0004",
+      "N0005",
+      "N0105",
+      "N0205",
+      "N0305",
+      "N0306",
+      "N0307",
+      "N0308",
+      "N0309",
+      "N0310",
+      "N0311",
+      "N0312",
+      "N0412",
+      "N0512",
+      "N0612",
+      "N0613",
+      "N0614",
+      "N0615",
+      "N0616",
+      "N0617",
+      "N0717",
+      "N0718",
+      "N0818",
+      "N0819",
+      "N0919",
+      "N0920",
+      "N1020",
+      "N1120",
+      "N1220",
+      "N1320",
+      "N1321",
+      "N1322",
+      "N1323",
+      "N1324",
+      "N1424",
+      "N1425",
+      "N1426",
+      "N1427",
+      "N1527",
+      "N1528",
+      "N1529",
+      "N1530",
+      "N1630",
+      "N1730",
+      "N1830",
+      "N1930",
+      "N1931",
+      "N2031",
+      "N2131",
+      "N2132",
+      "N2232",
+      "N2233",
+      "N2234",
+      "N2334",
+      "N2434",
+      "N2534",
+      "N2535",
+      "N2635",
+      "N2735",
+      "N2736",
+      "N2836",
+      "N2936",
+      "N2937",
+      "N2938",
+      "N2939",
+      "N2940",
+      "N2941",
+      "N3041",
+      "N3141",
+      "N3142",
+      "N3143",
+      "N3243",
+      "N3343",
+      "N3344",
+      "N3444",
+      "N3445",
+      "N3446",
+      "N3546",
+      "N3547",
+      "N3548",
+      "N3549",
+      "N3649",
+      "N3749",
+      "N3750",
+      "N3751",
+      "N3752",
+      "N3852",
+      "N3952",
+      "N4052",
+      "N4053",
+      "N4054",
+      "N4055",
+      "N4056",
+      "N4057",
+      "N4058",
+      "N4059",
+      "N4060",
+      "N4061",
+      "N4062",
+      "N4063",
+      "N4064",
+      "N4164",
+      "N4165",
+      "N4265",
+      "N4266",
+      "N4366",
+      "N4466",
+      "N4566",
+      "N4666",
+      "N4667",
+      "N4668",
+      "N4669",
+      "N4769",
+      "N4770",
+      "N4870",
+      "N4871",
+      "N4872",
+      "N4972",
+      "N4973",
+      "N4974",
+      "N4975",
+      "N4976",
+      "N4977",
+      "N4978",
+      "N4979",
+      "N4980",
+      "N4981",
+      "N4982",
+      "N4983",
+      "N4984",
+      "N4985",
+      "N4986",
+      "N4987",
+      "N4988",
+      "N4989",
+      "N4990",
+      "N4991",
+      "N4992",
+      "N4993",
+      "N4994",
+      "N4995",
+      "N4996",
+      "N4997",
+      "N4998",
+      "N4999",
+      "N5000"
+    ],
+    "path_cost": 53.5258,
+    "nodes_generated": 4600,
+    "nodes_expanded": 4000,
+    "max_frontier_size": 40,
+    "running_time": 2.104724700038787,
+    "seed": 42,
+    "population_size": 40,
+    "generations": 100,
+    "crossover_rate": 0.8,
+    "mutation_rate": 0.2,
+    "elitism": 2,
+    "tournament_size": 3,
+    "generation_history": [
+      {
+        "generation": 0,
+        "best_cost": 59.26069999999998,
+        "average_cost": 62.15754,
+        "worst_cost": 64.3801
+      },
+      {
+        "generation": 1,
+        "best_cost": 59.26069999999998,
+        "average_cost": 61.225955,
+        "worst_cost": 62.89709999999999
+      },
+      {
+        "generation": 2,
+        "best_cost": 59.15799999999998,
+        "average_cost": 60.53318999999999,
+        "worst_cost": 62.99240000000001
+      },
+      {
+        "generation": 3,
+        "best_cost": 59.15799999999998,
+        "average_cost": 59.82602749999999,
+        "worst_cost": 62.48600000000001
+      },
+      {
+        "generation": 4,
+        "best_cost": 59.15799999999998,
+        "average_cost": 59.52869749999998,
+        "worst_cost": 61.697699999999976
+      },
+      {
+        "generation": 5,
+        "best_cost": 58.87199999999998,
+        "average_cost": 59.58356749999998,
+        "worst_cost": 63.96710000000001
+      },
+      {
+        "generation": 6,
+        "best_cost": 58.87199999999998,
+        "average_cost": 59.284849999999985,
+        "worst_cost": 61.359899999999975
+      },
+      {
+        "generation": 7,
+        "best_cost": 58.76929999999998,
+        "average_cost": 59.377239999999986,
+        "worst_cost": 62.66219999999998
+      },
+      {
+        "generation": 8,
+        "best_cost": 58.014,
+        "average_cost": 59.04708249999997,
+        "worst_cost": 60.4711
+      },
+      {
+        "generation": 9,
+        "best_cost": 57.8072,
+        "average_cost": 58.90226749999998,
+        "worst_cost": 61.58490000000001
+      },
+      {
+        "generation": 10,
+        "best_cost": 57.8072,
+        "average_cost": 58.73303749999999,
+        "worst_cost": 62.13379999999997
+      },
+      {
+        "generation": 11,
+        "best_cost": 57.8072,
+        "average_cost": 58.4193,
+        "worst_cost": 61.20109999999999
+      },
+      {
+        "generation": 12,
+        "best_cost": 57.8072,
+        "average_cost": 58.282230000000006,
+        "worst_cost": 62.37149999999999
+      },
+      {
+        "generation": 13,
+        "best_cost": 57.671699999999994,
+        "average_cost": 58.0534775,
+        "worst_cost": 63.004100000000015
+      },
+      {
+        "generation": 14,
+        "best_cost": 57.201400000000014,
+        "average_cost": 57.9393,
+        "worst_cost": 60.72939999999999
+      },
+      {
+        "generation": 15,
+        "best_cost": 57.18269999999999,
+        "average_cost": 57.964485,
+        "worst_cost": 61.57389999999997
+      },
+      {
+        "generation": 16,
+        "best_cost": 57.151900000000005,
+        "average_cost": 57.57126999999999,
+        "worst_cost": 59.9613
+      },
+      {
+        "generation": 17,
+        "best_cost": 57.135500000000015,
+        "average_cost": 57.443267500000005,
+        "worst_cost": 58.56690000000001
+      },
+      {
+        "generation": 18,
+        "best_cost": 56.87029999999999,
+        "average_cost": 57.81767500000001,
+        "worst_cost": 61.272500000000015
+      },
+      {
+        "generation": 19,
+        "best_cost": 56.87029999999999,
+        "average_cost": 57.44712500000001,
+        "worst_cost": 60.52310000000001
+      },
+      {
+        "generation": 20,
+        "best_cost": 56.7125,
+        "average_cost": 57.53959000000001,
+        "worst_cost": 64.09820000000002
+      },
+      {
+        "generation": 21,
+        "best_cost": 56.46360000000001,
+        "average_cost": 57.763909999999996,
+        "worst_cost": 63.297600000000024
+      },
+      {
+        "generation": 22,
+        "best_cost": 56.16800000000001,
+        "average_cost": 57.424087500000006,
+        "worst_cost": 60.71280000000002
+      },
+      {
+        "generation": 23,
+        "best_cost": 56.16800000000001,
+        "average_cost": 57.3556675,
+        "worst_cost": 62.87579999999998
+      },
+      {
+        "generation": 24,
+        "best_cost": 56.16800000000001,
+        "average_cost": 56.683897500000015,
+        "worst_cost": 58.999500000000005
+      },
+      {
+        "generation": 25,
+        "best_cost": 55.90039999999998,
+        "average_cost": 57.08420000000001,
+        "worst_cost": 61.00409999999999
+      },
+      {
+        "generation": 26,
+        "best_cost": 55.90039999999998,
+        "average_cost": 56.89692000000001,
+        "worst_cost": 60.80719999999999
+      },
+      {
+        "generation": 27,
+        "best_cost": 55.90039999999998,
+        "average_cost": 56.53009000000001,
+        "worst_cost": 62.17759999999999
+      },
+      {
+        "generation": 28,
+        "best_cost": 55.741800000000005,
+        "average_cost": 56.33602,
+        "worst_cost": 59.4108
+      },
+      {
+        "generation": 29,
+        "best_cost": 55.741800000000005,
+        "average_cost": 56.087104999999994,
+        "worst_cost": 59.0542
+      },
+      {
+        "generation": 30,
+        "best_cost": 55.741800000000005,
+        "average_cost": 56.6551075,
+        "worst_cost": 63.959199999999974
+      },
+      {
+        "generation": 31,
+        "best_cost": 55.741800000000005,
+        "average_cost": 56.273222499999996,
+        "worst_cost": 61.355099999999986
+      },
+      {
+        "generation": 32,
+        "best_cost": 55.741800000000005,
+        "average_cost": 55.832922499999995,
+        "worst_cost": 56.891200000000005
+      },
+      {
+        "generation": 33,
+        "best_cost": 55.741800000000005,
+        "average_cost": 56.1629075,
+        "worst_cost": 59.86979999999999
+      },
+      {
+        "generation": 34,
+        "best_cost": 55.741800000000005,
+        "average_cost": 56.125045,
+        "worst_cost": 59.35969999999998
+      },
+      {
+        "generation": 35,
+        "best_cost": 55.741800000000005,
+        "average_cost": 56.27265,
+        "worst_cost": 61.34879999999999
+      },
+      {
+        "generation": 36,
+        "best_cost": 55.741800000000005,
+        "average_cost": 56.042905000000005,
+        "worst_cost": 58.60360000000001
+      },
+      {
+        "generation": 37,
+        "best_cost": 55.741800000000005,
+        "average_cost": 55.90121250000001,
+        "worst_cost": 59.523599999999995
+      },
+      {
+        "generation": 38,
+        "best_cost": 55.4437,
+        "average_cost": 56.386142500000005,
+        "worst_cost": 61.06019999999997
+      },
+      {
+        "generation": 39,
+        "best_cost": 55.4437,
+        "average_cost": 56.07919750000001,
+        "worst_cost": 59.1551
+      },
+      {
+        "generation": 40,
+        "best_cost": 55.4437,
+        "average_cost": 56.23539000000001,
+        "worst_cost": 61.575099999999985
+      },
+      {
+        "generation": 41,
+        "best_cost": 55.4437,
+        "average_cost": 56.4588425,
+        "worst_cost": 62.46970000000001
+      },
+      {
+        "generation": 42,
+        "best_cost": 55.4437,
+        "average_cost": 55.9382875,
+        "worst_cost": 61.538199999999996
+      },
+      {
+        "generation": 43,
+        "best_cost": 55.4437,
+        "average_cost": 56.045534999999994,
+        "worst_cost": 64.23500000000001
+      },
+      {
+        "generation": 44,
+        "best_cost": 55.401,
+        "average_cost": 55.845637499999995,
+        "worst_cost": 60.92849999999999
+      },
+      {
+        "generation": 45,
+        "best_cost": 55.401,
+        "average_cost": 55.9817275,
+        "worst_cost": 61.98379999999997
+      },
+      {
+        "generation": 46,
+        "best_cost": 55.401,
+        "average_cost": 55.83249000000001,
+        "worst_cost": 59.91100000000004
+      },
+      {
+        "generation": 47,
+        "best_cost": 55.401,
+        "average_cost": 55.76189000000001,
+        "worst_cost": 60.2116
+      },
+      {
+        "generation": 48,
+        "best_cost": 55.401,
+        "average_cost": 55.70068,
+        "worst_cost": 60.56989999999998
+      },
+      {
+        "generation": 49,
+        "best_cost": 55.401,
+        "average_cost": 55.810125000000006,
+        "worst_cost": 61.250200000000014
+      },
+      {
+        "generation": 50,
+        "best_cost": 55.26099999999999,
+        "average_cost": 55.936185,
+        "worst_cost": 62.4827
+      },
+      {
+        "generation": 51,
+        "best_cost": 55.26099999999999,
+        "average_cost": 56.14242,
+        "worst_cost": 60.6295
+      },
+      {
+        "generation": 52,
+        "best_cost": 55.26099999999999,
+        "average_cost": 55.58081,
+        "worst_cost": 60.1295
+      },
+      {
+        "generation": 53,
+        "best_cost": 55.26099999999999,
+        "average_cost": 55.654815,
+        "worst_cost": 59.08129999999998
+      },
+      {
+        "generation": 54,
+        "best_cost": 55.0716,
+        "average_cost": 55.98836499999999,
+        "worst_cost": 64.66329999999999
+      },
+      {
+        "generation": 55,
+        "best_cost": 55.0036,
+        "average_cost": 55.73250999999999,
+        "worst_cost": 59.46189999999999
+      },
+      {
+        "generation": 56,
+        "best_cost": 55.0036,
+        "average_cost": 55.46021999999999,
+        "worst_cost": 61.85439999999998
+      },
+      {
+        "generation": 57,
+        "best_cost": 54.999599999999994,
+        "average_cost": 55.51547999999999,
+        "worst_cost": 59.110799999999976
+      },
+      {
+        "generation": 58,
+        "best_cost": 54.719500000000004,
+        "average_cost": 55.6000675,
+        "worst_cost": 60.25390000000001
+      },
+      {
+        "generation": 59,
+        "best_cost": 54.719500000000004,
+        "average_cost": 55.308949999999996,
+        "worst_cost": 59.77389999999999
+      },
+      {
+        "generation": 60,
+        "best_cost": 54.7155,
+        "average_cost": 55.31658,
+        "worst_cost": 60.2498
+      },
+      {
+        "generation": 61,
+        "best_cost": 54.61639999999999,
+        "average_cost": 54.8884925,
+        "worst_cost": 55.9365
+      },
+      {
+        "generation": 62,
+        "best_cost": 54.61639999999999,
+        "average_cost": 55.590565000000005,
+        "worst_cost": 62.50369999999999
+      },
+      {
+        "generation": 63,
+        "best_cost": 54.61639999999999,
+        "average_cost": 55.445965,
+        "worst_cost": 61.16299999999999
+      },
+      {
+        "generation": 64,
+        "best_cost": 54.61639999999999,
+        "average_cost": 55.145219999999995,
+        "worst_cost": 62.610400000000034
+      },
+      {
+        "generation": 65,
+        "best_cost": 54.61639999999999,
+        "average_cost": 55.046094999999994,
+        "worst_cost": 60.4998
+      },
+      {
+        "generation": 66,
+        "best_cost": 54.5825,
+        "average_cost": 55.093014999999994,
+        "worst_cost": 61.474899999999984
+      },
+      {
+        "generation": 67,
+        "best_cost": 54.5825,
+        "average_cost": 55.16213999999999,
+        "worst_cost": 60.69729999999999
+      },
+      {
+        "generation": 68,
+        "best_cost": 54.5825,
+        "average_cost": 55.5013375,
+        "worst_cost": 61.97129999999999
+      },
+      {
+        "generation": 69,
+        "best_cost": 54.5825,
+        "average_cost": 54.91000749999999,
+        "worst_cost": 61.0121
+      },
+      {
+        "generation": 70,
+        "best_cost": 54.5825,
+        "average_cost": 54.9005225,
+        "worst_cost": 58.086699999999986
+      },
+      {
+        "generation": 71,
+        "best_cost": 54.48,
+        "average_cost": 54.799195,
+        "worst_cost": 59.55329999999996
+      },
+      {
+        "generation": 72,
+        "best_cost": 54.48,
+        "average_cost": 54.6610625,
+        "worst_cost": 55.9275
+      },
+      {
+        "generation": 73,
+        "best_cost": 54.41790000000001,
+        "average_cost": 55.34152,
+        "worst_cost": 59.77209999999999
+      },
+      {
+        "generation": 74,
+        "best_cost": 54.41790000000001,
+        "average_cost": 55.240154999999994,
+        "worst_cost": 62.21389999999999
+      },
+      {
+        "generation": 75,
+        "best_cost": 54.315400000000004,
+        "average_cost": 55.118482500000006,
+        "worst_cost": 62.641600000000004
+      },
+      {
+        "generation": 76,
+        "best_cost": 54.315400000000004,
+        "average_cost": 55.052080000000004,
+        "worst_cost": 62.329000000000015
+      },
+      {
+        "generation": 77,
+        "best_cost": 54.113800000000005,
+        "average_cost": 54.890412500000004,
+        "worst_cost": 62.47559999999999
+      },
+      {
+        "generation": 78,
+        "best_cost": 54.113800000000005,
+        "average_cost": 54.81218,
+        "worst_cost": 58.86079999999999
+      },
+      {
+        "generation": 79,
+        "best_cost": 54.0113,
+        "average_cost": 54.6537825,
+        "worst_cost": 57.49110000000001
+      },
+      {
+        "generation": 80,
+        "best_cost": 54.0113,
+        "average_cost": 54.625212499999996,
+        "worst_cost": 61.70019999999999
+      },
+      {
+        "generation": 81,
+        "best_cost": 54.0113,
+        "average_cost": 54.5192175,
+        "worst_cost": 58.561900000000016
+      },
+      {
+        "generation": 82,
+        "best_cost": 54.0113,
+        "average_cost": 54.29425,
+        "worst_cost": 58.48929999999999
+      },
+      {
+        "generation": 83,
+        "best_cost": 53.853100000000005,
+        "average_cost": 54.5423675,
+        "worst_cost": 59.863299999999974
+      },
+      {
+        "generation": 84,
+        "best_cost": 53.853100000000005,
+        "average_cost": 54.380072500000004,
+        "worst_cost": 59.49970000000001
+      },
+      {
+        "generation": 85,
+        "best_cost": 53.853100000000005,
+        "average_cost": 54.326162499999995,
+        "worst_cost": 64.56279999999998
+      },
+      {
+        "generation": 86,
+        "best_cost": 53.853100000000005,
+        "average_cost": 54.064205,
+        "worst_cost": 56.76850000000001
+      },
+      {
+        "generation": 87,
+        "best_cost": 53.853100000000005,
+        "average_cost": 54.9164875,
+        "worst_cost": 64.6062
+      },
+      {
+        "generation": 88,
+        "best_cost": 53.853100000000005,
+        "average_cost": 54.275549999999996,
+        "worst_cost": 60.660500000000006
+      },
+      {
+        "generation": 89,
+        "best_cost": 53.853100000000005,
+        "average_cost": 54.129495000000006,
+        "worst_cost": 56.04580000000001
+      },
+      {
+        "generation": 90,
+        "best_cost": 53.833000000000006,
+        "average_cost": 54.20561,
+        "worst_cost": 61.218100000000014
+      },
+      {
+        "generation": 91,
+        "best_cost": 53.756800000000005,
+        "average_cost": 54.0283325,
+        "worst_cost": 56.684599999999996
+      },
+      {
+        "generation": 92,
+        "best_cost": 53.622099999999996,
+        "average_cost": 54.231605,
+        "worst_cost": 59.04779999999999
+      },
+      {
+        "generation": 93,
+        "best_cost": 53.622099999999996,
+        "average_cost": 54.1368275,
+        "worst_cost": 58.101800000000004
+      },
+      {
+        "generation": 94,
+        "best_cost": 53.622099999999996,
+        "average_cost": 54.373067500000005,
+        "worst_cost": 61.25079999999999
+      },
+      {
+        "generation": 95,
+        "best_cost": 53.5258,
+        "average_cost": 54.3683725,
+        "worst_cost": 60.1419
+      },
+      {
+        "generation": 96,
+        "best_cost": 53.5258,
+        "average_cost": 53.88874,
+        "worst_cost": 58.3396
+      },
+      {
+        "generation": 97,
+        "best_cost": 53.5258,
+        "average_cost": 54.0280075,
+        "worst_cost": 59.2497
+      },
+      {
+        "generation": 98,
+        "best_cost": 53.5258,
+        "average_cost": 53.736865,
+        "worst_cost": 56.036500000000025
+      },
+      {
+        "generation": 99,
+        "best_cost": 53.5258,
+        "average_cost": 53.97353999999999,
+        "worst_cost": 60.280800000000006
+      }
+    ],
+    "best_cost": 53.5258,
+    "average_final_cost": 53.97353999999999,
+    "worst_final_cost": 60.280800000000006,
+    "run": 1,
+    "start": "N0001",
+    "goal": "N5000"
+  },
+  {
+    "algorithm": "Genetic Algorithm",
+    "found": true,
+    "path": [
+      "N0001",
+      "N0101",
+      "N0102",
+      "N0202",
+      "N0203",
+      "N0303",
+      "N0304",
+      "N0305",
+      "N0405",
+      "N0505",
+      "N0605",
+      "N0705",
+      "N0706",
+      "N0707",
+      "N0708",
+      "N0808",
+      "N0809",
+      "N0909",
+      "N1009",
+      "N1109",
+      "N1209",
+      "N1210",
+      "N1310",
+      "N1311",
+      "N1312",
+      "N1313",
+      "N1314",
+      "N1315",
+      "N1415",
+      "N1416",
+      "N1417",
+      "N1418",
+      "N1419",
+      "N1519",
+      "N1520",
+      "N1620",
+      "N1621",
+      "N1622",
+      "N1722",
+      "N1822",
+      "N1922",
+      "N1923",
+      "N1924",
+      "N1925",
+      "N1926",
+      "N1927",
+      "N2027",
+      "N2028",
+      "N2029",
+      "N2129",
+      "N2130",
+      "N2131",
+      "N2132",
+      "N2133",
+      "N2134",
+      "N2234",
+      "N2235",
+      "N2335",
+      "N2435",
+      "N2535",
+      "N2635",
+      "N2735",
+      "N2736",
+      "N2737",
+      "N2837",
+      "N2838",
+      "N2938",
+      "N2939",
+      "N2940",
+      "N3040",
+      "N3041",
+      "N3141",
+      "N3142",
+      "N3143",
+      "N3243",
+      "N3343",
+      "N3443",
+      "N3543",
+      "N3544",
+      "N3545",
+      "N3546",
+      "N3547",
+      "N3548",
+      "N3549",
+      "N3649",
+      "N3749",
+      "N3750",
+      "N3751",
+      "N3851",
+      "N3951",
+      "N4051",
+      "N4052",
+      "N4053",
+      "N4054",
+      "N4055",
+      "N4056",
+      "N4057",
+      "N4157",
+      "N4257",
+      "N4258",
+      "N4259",
+      "N4260",
+      "N4261",
+      "N4262",
+      "N4263",
+      "N4363",
+      "N4463",
+      "N4464",
+      "N4465",
+      "N4466",
+      "N4566",
+      "N4666",
+      "N4667",
+      "N4668",
+      "N4669",
+      "N4769",
+      "N4869",
+      "N4870",
+      "N4871",
+      "N4872",
+      "N4873",
+      "N4874",
+      "N4974",
+      "N4975",
+      "N4976",
+      "N4977",
+      "N4978",
+      "N4979",
+      "N4980",
+      "N4981",
+      "N4982",
+      "N4983",
+      "N4984",
+      "N4985",
+      "N4986",
+      "N4987",
+      "N4988",
+      "N4989",
+      "N4990",
+      "N4991",
+      "N4992",
+      "N4993",
+      "N4994",
+      "N4995",
+      "N4996",
+      "N4997",
+      "N4998",
+      "N4999",
+      "N5000"
+    ],
+    "path_cost": 52.973499999999994,
+    "nodes_generated": 4594,
+    "nodes_expanded": 4000,
+    "max_frontier_size": 40,
+    "running_time": 2.634849199966993,
+    "seed": 43,
+    "population_size": 40,
+    "generations": 100,
+    "crossover_rate": 0.8,
+    "mutation_rate": 0.2,
+    "elitism": 2,
+    "tournament_size": 3,
+    "generation_history": [
+      {
+        "generation": 0,
+        "best_cost": 58.45170000000001,
+        "average_cost": 61.8928225,
+        "worst_cost": 64.29489999999998
+      },
+      {
+        "generation": 1,
+        "best_cost": 58.45170000000001,
+        "average_cost": 60.63868499999999,
+        "worst_cost": 64.25339999999997
+      },
+      {
+        "generation": 2,
+        "best_cost": 58.45170000000001,
+        "average_cost": 59.95726,
+        "worst_cost": 62.116599999999984
+      },
+      {
+        "generation": 3,
+        "best_cost": 58.035500000000006,
+        "average_cost": 59.4367975,
+        "worst_cost": 61.762800000000006
+      },
+      {
+        "generation": 4,
+        "best_cost": 58.035500000000006,
+        "average_cost": 59.1769225,
+        "worst_cost": 62.4347
+      },
+      {
+        "generation": 5,
+        "best_cost": 58.035500000000006,
+        "average_cost": 58.71736500000001,
+        "worst_cost": 60.5199
+      },
+      {
+        "generation": 6,
+        "best_cost": 57.51410000000002,
+        "average_cost": 58.32221750000001,
+        "worst_cost": 60.763799999999996
+      },
+      {
+        "generation": 7,
+        "best_cost": 57.51410000000002,
+        "average_cost": 58.49364250000001,
+        "worst_cost": 61.67950000000001
+      },
+      {
+        "generation": 8,
+        "best_cost": 57.20590000000001,
+        "average_cost": 58.23648750000001,
+        "worst_cost": 62.88669999999998
+      },
+      {
+        "generation": 9,
+        "best_cost": 56.561900000000016,
+        "average_cost": 57.86130750000001,
+        "worst_cost": 59.6942
+      },
+      {
+        "generation": 10,
+        "best_cost": 56.240500000000004,
+        "average_cost": 57.51757000000001,
+        "worst_cost": 59.4441
+      },
+      {
+        "generation": 11,
+        "best_cost": 56.240500000000004,
+        "average_cost": 57.25728500000001,
+        "worst_cost": 63.89940000000001
+      },
+      {
+        "generation": 12,
+        "best_cost": 56.240500000000004,
+        "average_cost": 56.61887250000001,
+        "worst_cost": 58.89520000000001
+      },
+      {
+        "generation": 13,
+        "best_cost": 56.18210000000001,
+        "average_cost": 57.03330000000001,
+        "worst_cost": 62.2108
+      },
+      {
+        "generation": 14,
+        "best_cost": 56.18210000000001,
+        "average_cost": 56.673765,
+        "worst_cost": 60.303699999999985
+      },
+      {
+        "generation": 15,
+        "best_cost": 56.167999999999985,
+        "average_cost": 56.795495,
+        "worst_cost": 61.946600000000025
+      },
+      {
+        "generation": 16,
+        "best_cost": 56.15530000000002,
+        "average_cost": 56.56093750000001,
+        "worst_cost": 60.28019999999997
+      },
+      {
+        "generation": 17,
+        "best_cost": 56.15530000000002,
+        "average_cost": 56.82634750000001,
+        "worst_cost": 62.28090000000001
+      },
+      {
+        "generation": 18,
+        "best_cost": 56.15530000000002,
+        "average_cost": 56.643302500000004,
+        "worst_cost": 61.22559999999999
+      },
+      {
+        "generation": 19,
+        "best_cost": 55.98080000000002,
+        "average_cost": 56.47132750000001,
+        "worst_cost": 60.02080000000003
+      },
+      {
+        "generation": 20,
+        "best_cost": 55.98080000000002,
+        "average_cost": 56.51231250000002,
+        "worst_cost": 59.86900000000002
+      },
+      {
+        "generation": 21,
+        "best_cost": 55.82770000000003,
+        "average_cost": 56.413330000000016,
+        "worst_cost": 64.91220000000001
+      },
+      {
+        "generation": 22,
+        "best_cost": 55.82770000000003,
+        "average_cost": 56.58442250000002,
+        "worst_cost": 62.977
+      },
+      {
+        "generation": 23,
+        "best_cost": 55.82770000000003,
+        "average_cost": 56.40248500000003,
+        "worst_cost": 63.33979999999999
+      },
+      {
+        "generation": 24,
+        "best_cost": 55.82770000000003,
+        "average_cost": 56.32094500000003,
+        "worst_cost": 60.83510000000002
+      },
+      {
+        "generation": 25,
+        "best_cost": 55.82770000000003,
+        "average_cost": 55.95690250000003,
+        "worst_cost": 57.78090000000001
+      },
+      {
+        "generation": 26,
+        "best_cost": 55.60440000000002,
+        "average_cost": 55.83948250000003,
+        "worst_cost": 56.19470000000003
+      },
+      {
+        "generation": 27,
+        "best_cost": 55.60440000000002,
+        "average_cost": 56.172180000000026,
+        "worst_cost": 62.885499999999986
+      },
+      {
+        "generation": 28,
+        "best_cost": 55.60440000000002,
+        "average_cost": 56.27503250000002,
+        "worst_cost": 63.30559999999998
+      },
+      {
+        "generation": 29,
+        "best_cost": 55.60440000000002,
+        "average_cost": 55.94715500000002,
+        "worst_cost": 59.5114
+      },
+      {
+        "generation": 30,
+        "best_cost": 55.07320000000001,
+        "average_cost": 56.29704250000002,
+        "worst_cost": 61.67809999999999
+      },
+      {
+        "generation": 31,
+        "best_cost": 55.07320000000001,
+        "average_cost": 55.892907500000014,
+        "worst_cost": 59.7917
+      },
+      {
+        "generation": 32,
+        "best_cost": 55.07320000000001,
+        "average_cost": 56.334122500000014,
+        "worst_cost": 61.55389999999999
+      },
+      {
+        "generation": 33,
+        "best_cost": 54.85760000000001,
+        "average_cost": 55.94658500000001,
+        "worst_cost": 59.6771
+      },
+      {
+        "generation": 34,
+        "best_cost": 54.85760000000001,
+        "average_cost": 55.86611250000001,
+        "worst_cost": 60.45750000000002
+      },
+      {
+        "generation": 35,
+        "best_cost": 54.85760000000001,
+        "average_cost": 55.977875000000004,
+        "worst_cost": 61.440999999999995
+      },
+      {
+        "generation": 36,
+        "best_cost": 54.85760000000001,
+        "average_cost": 55.336740000000006,
+        "worst_cost": 61.41380000000006
+      },
+      {
+        "generation": 37,
+        "best_cost": 54.85760000000001,
+        "average_cost": 55.68086750000001,
+        "worst_cost": 62.63650000000002
+      },
+      {
+        "generation": 38,
+        "best_cost": 54.85760000000001,
+        "average_cost": 55.32430250000001,
+        "worst_cost": 60.12829999999999
+      },
+      {
+        "generation": 39,
+        "best_cost": 54.85760000000001,
+        "average_cost": 55.092002500000014,
+        "worst_cost": 59.637800000000006
+      },
+      {
+        "generation": 40,
+        "best_cost": 54.625700000000016,
+        "average_cost": 55.32786750000001,
+        "worst_cost": 59.94650000000001
+      },
+      {
+        "generation": 41,
+        "best_cost": 54.625700000000016,
+        "average_cost": 55.166457500000014,
+        "worst_cost": 61.124100000000006
+      },
+      {
+        "generation": 42,
+        "best_cost": 54.62260000000001,
+        "average_cost": 55.08269250000001,
+        "worst_cost": 62.204600000000006
+      },
+      {
+        "generation": 43,
+        "best_cost": 54.62260000000001,
+        "average_cost": 55.14067750000002,
+        "worst_cost": 59.04760000000001
+      },
+      {
+        "generation": 44,
+        "best_cost": 54.62260000000001,
+        "average_cost": 55.32508250000001,
+        "worst_cost": 63.12840000000002
+      },
+      {
+        "generation": 45,
+        "best_cost": 54.39070000000002,
+        "average_cost": 55.08610000000001,
+        "worst_cost": 60.111400000000025
+      },
+      {
+        "generation": 46,
+        "best_cost": 54.095700000000015,
+        "average_cost": 55.301177500000016,
+        "worst_cost": 62.2883
+      },
+      {
+        "generation": 47,
+        "best_cost": 54.095700000000015,
+        "average_cost": 55.11229500000002,
+        "worst_cost": 60.884899999999995
+      },
+      {
+        "generation": 48,
+        "best_cost": 53.8885,
+        "average_cost": 54.83255500000001,
+        "worst_cost": 62.03389999999997
+      },
+      {
+        "generation": 49,
+        "best_cost": 53.8885,
+        "average_cost": 54.545265000000015,
+        "worst_cost": 59.17390000000001
+      },
+      {
+        "generation": 50,
+        "best_cost": 53.8885,
+        "average_cost": 54.569960000000016,
+        "worst_cost": 57.91020000000001
+      },
+      {
+        "generation": 51,
+        "best_cost": 53.8885,
+        "average_cost": 54.78858,
+        "worst_cost": 60.788599999999995
+      },
+      {
+        "generation": 52,
+        "best_cost": 53.8885,
+        "average_cost": 54.244037500000005,
+        "worst_cost": 58.95000000000001
+      },
+      {
+        "generation": 53,
+        "best_cost": 53.8885,
+        "average_cost": 54.5139725,
+        "worst_cost": 59.851700000000015
+      },
+      {
+        "generation": 54,
+        "best_cost": 53.8885,
+        "average_cost": 54.295245,
+        "worst_cost": 62.2468
+      },
+      {
+        "generation": 55,
+        "best_cost": 53.8885,
+        "average_cost": 54.57496,
+        "worst_cost": 59.95689999999998
+      },
+      {
+        "generation": 56,
+        "best_cost": 53.8885,
+        "average_cost": 54.55213,
+        "worst_cost": 63.082799999999985
+      },
+      {
+        "generation": 57,
+        "best_cost": 53.8885,
+        "average_cost": 54.89092000000001,
+        "worst_cost": 62.799900000000015
+      },
+      {
+        "generation": 58,
+        "best_cost": 53.8885,
+        "average_cost": 54.4990325,
+        "worst_cost": 62.657599999999995
+      },
+      {
+        "generation": 59,
+        "best_cost": 53.511500000000005,
+        "average_cost": 54.35180750000001,
+        "worst_cost": 60.9489
+      },
+      {
+        "generation": 60,
+        "best_cost": 53.511500000000005,
+        "average_cost": 54.3663,
+        "worst_cost": 58.1568
+      },
+      {
+        "generation": 61,
+        "best_cost": 53.494099999999996,
+        "average_cost": 54.257955,
+        "worst_cost": 60.654500000000006
+      },
+      {
+        "generation": 62,
+        "best_cost": 53.494099999999996,
+        "average_cost": 54.2213225,
+        "worst_cost": 59.45130000000001
+      },
+      {
+        "generation": 63,
+        "best_cost": 53.45969999999999,
+        "average_cost": 54.51880250000001,
+        "worst_cost": 61.92389999999998
+      },
+      {
+        "generation": 64,
+        "best_cost": 53.45969999999999,
+        "average_cost": 53.8508275,
+        "worst_cost": 60.365500000000004
+      },
+      {
+        "generation": 65,
+        "best_cost": 53.45969999999999,
+        "average_cost": 54.3253025,
+        "worst_cost": 61.69110000000001
+      },
+      {
+        "generation": 66,
+        "best_cost": 53.45969999999999,
+        "average_cost": 54.06932499999999,
+        "worst_cost": 60.695699999999995
+      },
+      {
+        "generation": 67,
+        "best_cost": 53.338100000000004,
+        "average_cost": 53.803144999999994,
+        "worst_cost": 59.75480000000001
+      },
+      {
+        "generation": 68,
+        "best_cost": 53.338100000000004,
+        "average_cost": 54.0072875,
+        "worst_cost": 62.333699999999986
+      },
+      {
+        "generation": 69,
+        "best_cost": 53.338100000000004,
+        "average_cost": 53.70493749999999,
+        "worst_cost": 57.08010000000001
+      },
+      {
+        "generation": 70,
+        "best_cost": 53.117,
+        "average_cost": 54.508612500000005,
+        "worst_cost": 61.67930000000002
+      },
+      {
+        "generation": 71,
+        "best_cost": 53.117,
+        "average_cost": 54.002385000000004,
+        "worst_cost": 59.11350000000002
+      },
+      {
+        "generation": 72,
+        "best_cost": 53.117,
+        "average_cost": 53.4436025,
+        "worst_cost": 56.27109999999998
+      },
+      {
+        "generation": 73,
+        "best_cost": 53.117,
+        "average_cost": 53.815347499999994,
+        "worst_cost": 62.815900000000006
+      },
+      {
+        "generation": 74,
+        "best_cost": 53.117,
+        "average_cost": 53.756205,
+        "worst_cost": 61.290200000000006
+      },
+      {
+        "generation": 75,
+        "best_cost": 53.117,
+        "average_cost": 53.7800975,
+        "worst_cost": 59.41160000000003
+      },
+      {
+        "generation": 76,
+        "best_cost": 53.117,
+        "average_cost": 53.3011575,
+        "worst_cost": 58.461899999999964
+      },
+      {
+        "generation": 77,
+        "best_cost": 53.117,
+        "average_cost": 53.832517499999994,
+        "worst_cost": 59.45249999999999
+      },
+      {
+        "generation": 78,
+        "best_cost": 53.117,
+        "average_cost": 53.79454,
+        "worst_cost": 61.173700000000004
+      },
+      {
+        "generation": 79,
+        "best_cost": 53.117,
+        "average_cost": 53.9917675,
+        "worst_cost": 61.995100000000015
+      },
+      {
+        "generation": 80,
+        "best_cost": 53.117,
+        "average_cost": 53.83593499999999,
+        "worst_cost": 61.019299999999994
+      },
+      {
+        "generation": 81,
+        "best_cost": 53.117,
+        "average_cost": 53.41038999999999,
+        "worst_cost": 58.802600000000034
+      },
+      {
+        "generation": 82,
+        "best_cost": 53.117,
+        "average_cost": 53.636557499999995,
+        "worst_cost": 57.404199999999996
+      },
+      {
+        "generation": 83,
+        "best_cost": 53.117,
+        "average_cost": 53.2341225,
+        "worst_cost": 57.30559999999999
+      },
+      {
+        "generation": 84,
+        "best_cost": 53.1089,
+        "average_cost": 53.36297,
+        "worst_cost": 58.86140000000001
+      },
+      {
+        "generation": 85,
+        "best_cost": 53.1089,
+        "average_cost": 53.999489999999994,
+        "worst_cost": 61.0032
+      },
+      {
+        "generation": 86,
+        "best_cost": 53.1089,
+        "average_cost": 53.640585,
+        "worst_cost": 59.16339999999999
+      },
+      {
+        "generation": 87,
+        "best_cost": 53.1089,
+        "average_cost": 53.856607499999996,
+        "worst_cost": 61.8004
+      },
+      {
+        "generation": 88,
+        "best_cost": 53.1089,
+        "average_cost": 53.69112,
+        "worst_cost": 59.8055
+      },
+      {
+        "generation": 89,
+        "best_cost": 53.1089,
+        "average_cost": 53.745152499999996,
+        "worst_cost": 60.10620000000002
+      },
+      {
+        "generation": 90,
+        "best_cost": 53.1089,
+        "average_cost": 53.78799,
+        "worst_cost": 59.904199999999996
+      },
+      {
+        "generation": 91,
+        "best_cost": 53.1089,
+        "average_cost": 53.86821,
+        "worst_cost": 63.10190000000001
+      },
+      {
+        "generation": 92,
+        "best_cost": 53.1089,
+        "average_cost": 54.064342499999995,
+        "worst_cost": 61.7476
+      },
+      {
+        "generation": 93,
+        "best_cost": 53.1089,
+        "average_cost": 53.450672499999996,
+        "worst_cost": 57.46990000000002
+      },
+      {
+        "generation": 94,
+        "best_cost": 53.1089,
+        "average_cost": 54.010000000000005,
+        "worst_cost": 61.82139999999999
+      },
+      {
+        "generation": 95,
+        "best_cost": 53.1089,
+        "average_cost": 53.505695,
+        "worst_cost": 59.19729999999999
+      },
+      {
+        "generation": 96,
+        "best_cost": 53.1089,
+        "average_cost": 53.416902500000006,
+        "worst_cost": 56.5229
+      },
+      {
+        "generation": 97,
+        "best_cost": 52.973499999999994,
+        "average_cost": 53.836457499999995,
+        "worst_cost": 60.67140000000004
+      },
+      {
+        "generation": 98,
+        "best_cost": 52.973499999999994,
+        "average_cost": 53.5699,
+        "worst_cost": 57.291000000000004
+      },
+      {
+        "generation": 99,
+        "best_cost": 52.973499999999994,
+        "average_cost": 53.96219,
+        "worst_cost": 59.33620000000001
+      }
+    ],
+    "best_cost": 52.973499999999994,
+    "average_final_cost": 53.96219,
+    "worst_final_cost": 59.33620000000001,
+    "run": 2,
+    "start": "N0001",
+    "goal": "N5000"
+  },
+  {
+    "algorithm": "Genetic Algorithm",
+    "found": true,
+    "path": [
+      "N0001",
+      "N0101",
+      "N0201",
+      "N0202",
+      "N0203",
+      "N0204",
+      "N0205",
+      "N0305",
+      "N0405",
+      "N0406",
+      "N0407",
+      "N0408",
+      "N0409",
+      "N0410",
+      "N0510",
+      "N0610",
+      "N0710",
+      "N0810",
+      "N0811",
+      "N0812",
+      "N0813",
+      "N0913",
+      "N1013",
+      "N1014",
+      "N1114",
+      "N1214",
+      "N1314",
+      "N1315",
+      "N1316",
+      "N1317",
+      "N1318",
+      "N1319",
+      "N1419",
+      "N1519",
+      "N1619",
+      "N1719",
+      "N1819",
+      "N1919",
+      "N1920",
+      "N2020",
+      "N2120",
+      "N2220",
+      "N2221",
+      "N2222",
+      "N2223",
+      "N2323",
+      "N2423",
+      "N2523",
+      "N2623",
+      "N2723",
+      "N2724",
+      "N2824",
+      "N2825",
+      "N2826",
+      "N2827",
+      "N2828",
+      "N2829",
+      "N2929",
+      "N3029",
+      "N3129",
+      "N3229",
+      "N3230",
+      "N3231",
+      "N3232",
+      "N3233",
+      "N3234",
+      "N3235",
+      "N3236",
+      "N3237",
+      "N3238",
+      "N3239",
+      "N3240",
+      "N3340",
+      "N3440",
+      "N3540",
+      "N3640",
+      "N3740",
+      "N3741",
+      "N3742",
+      "N3743",
+      "N3843",
+      "N3943",
+      "N4043",
+      "N4143",
+      "N4243",
+      "N4343",
+      "N4344",
+      "N4345",
+      "N4346",
+      "N4347",
+      "N4348",
+      "N4448",
+      "N4548",
+      "N4549",
+      "N4550",
+      "N4551",
+      "N4651",
+      "N4652",
+      "N4752",
+      "N4852",
+      "N4952",
+      "N4953",
+      "N4954",
+      "N4955",
+      "N4956",
+      "N4957",
+      "N4958",
+      "N4959",
+      "N4960",
+      "N4961",
+      "N4962",
+      "N4963",
+      "N4964",
+      "N4965",
+      "N4966",
+      "N4967",
+      "N4968",
+      "N4969",
+      "N4970",
+      "N4971",
+      "N4972",
+      "N4973",
+      "N4974",
+      "N4975",
+      "N4976",
+      "N4977",
+      "N4978",
+      "N4979",
+      "N4980",
+      "N4981",
+      "N4982",
+      "N4983",
+      "N4984",
+      "N4985",
+      "N4986",
+      "N4987",
+      "N4988",
+      "N4989",
+      "N4990",
+      "N4991",
+      "N4992",
+      "N4993",
+      "N4994",
+      "N4995",
+      "N4996",
+      "N4997",
+      "N4998",
+      "N4999",
+      "N5000"
+    ],
+    "path_cost": 55.099099999999986,
+    "nodes_generated": 4605,
+    "nodes_expanded": 4000,
+    "max_frontier_size": 40,
+    "running_time": 2.6199532999889925,
+    "seed": 44,
+    "population_size": 40,
+    "generations": 100,
+    "crossover_rate": 0.8,
+    "mutation_rate": 0.2,
+    "elitism": 2,
+    "tournament_size": 3,
+    "generation_history": [
+      {
+        "generation": 0,
+        "best_cost": 60.08599999999999,
+        "average_cost": 62.00125499999999,
+        "worst_cost": 63.66129999999999
+      },
+      {
+        "generation": 1,
+        "best_cost": 60.08599999999999,
+        "average_cost": 60.971467499999996,
+        "worst_cost": 62.71189999999998
+      },
+      {
+        "generation": 2,
+        "best_cost": 58.864,
+        "average_cost": 60.59604499999999,
+        "worst_cost": 62.1585
+      },
+      {
+        "generation": 3,
+        "best_cost": 58.864,
+        "average_cost": 60.13217999999999,
+        "worst_cost": 61.895999999999994
+      },
+      {
+        "generation": 4,
+        "best_cost": 58.864,
+        "average_cost": 59.656369999999995,
+        "worst_cost": 62.29779999999999
+      },
+      {
+        "generation": 5,
+        "best_cost": 58.09589999999999,
+        "average_cost": 59.254755,
+        "worst_cost": 60.599899999999984
+      },
+      {
+        "generation": 6,
+        "best_cost": 57.8379,
+        "average_cost": 59.153957500000004,
+        "worst_cost": 62.3401
+      },
+      {
+        "generation": 7,
+        "best_cost": 57.8379,
+        "average_cost": 59.005255,
+        "worst_cost": 63.1265
+      },
+      {
+        "generation": 8,
+        "best_cost": 57.8379,
+        "average_cost": 58.39998999999999,
+        "worst_cost": 61.355899999999984
+      },
+      {
+        "generation": 9,
+        "best_cost": 57.708699999999986,
+        "average_cost": 58.246377499999994,
+        "worst_cost": 61.08629999999999
+      },
+      {
+        "generation": 10,
+        "best_cost": 57.708699999999986,
+        "average_cost": 58.17475999999999,
+        "worst_cost": 61.42849999999999
+      },
+      {
+        "generation": 11,
+        "best_cost": 57.708699999999986,
+        "average_cost": 57.97012249999999,
+        "worst_cost": 60.8653
+      },
+      {
+        "generation": 12,
+        "best_cost": 57.64109999999999,
+        "average_cost": 57.9851475,
+        "worst_cost": 62.25089999999998
+      },
+      {
+        "generation": 13,
+        "best_cost": 57.64109999999999,
+        "average_cost": 58.28416749999999,
+        "worst_cost": 62.7575
+      },
+      {
+        "generation": 14,
+        "best_cost": 57.64109999999999,
+        "average_cost": 57.91938749999999,
+        "worst_cost": 61.820699999999995
+      },
+      {
+        "generation": 15,
+        "best_cost": 57.64109999999999,
+        "average_cost": 57.787869999999984,
+        "worst_cost": 59.304399999999994
+      },
+      {
+        "generation": 16,
+        "best_cost": 57.64109999999999,
+        "average_cost": 57.99041249999999,
+        "worst_cost": 60.91159999999997
+      },
+      {
+        "generation": 17,
+        "best_cost": 57.64109999999999,
+        "average_cost": 57.761104999999986,
+        "worst_cost": 59.9749
+      },
+      {
+        "generation": 18,
+        "best_cost": 57.64109999999999,
+        "average_cost": 57.99778999999999,
+        "worst_cost": 63.633699999999955
+      },
+      {
+        "generation": 19,
+        "best_cost": 57.64109999999999,
+        "average_cost": 57.92484499999999,
+        "worst_cost": 60.924099999999974
+      },
+      {
+        "generation": 20,
+        "best_cost": 57.64109999999999,
+        "average_cost": 58.22092499999999,
+        "worst_cost": 63.184299999999986
+      },
+      {
+        "generation": 21,
+        "best_cost": 57.64109999999999,
+        "average_cost": 57.88142749999999,
+        "worst_cost": 60.81369999999999
+      },
+      {
+        "generation": 22,
+        "best_cost": 57.64109999999999,
+        "average_cost": 58.06533249999999,
+        "worst_cost": 62.04419999999997
+      },
+      {
+        "generation": 23,
+        "best_cost": 57.62329999999999,
+        "average_cost": 58.15865249999998,
+        "worst_cost": 62.657999999999966
+      },
+      {
+        "generation": 24,
+        "best_cost": 57.62329999999999,
+        "average_cost": 57.95109749999999,
+        "worst_cost": 63.14859999999998
+      },
+      {
+        "generation": 25,
+        "best_cost": 57.62329999999999,
+        "average_cost": 58.15882999999999,
+        "worst_cost": 62.65580000000002
+      },
+      {
+        "generation": 26,
+        "best_cost": 57.085799999999985,
+        "average_cost": 57.705707499999995,
+        "worst_cost": 60.091000000000015
+      },
+      {
+        "generation": 27,
+        "best_cost": 57.085799999999985,
+        "average_cost": 58.28049749999999,
+        "worst_cost": 63.385900000000014
+      },
+      {
+        "generation": 28,
+        "best_cost": 57.06799999999999,
+        "average_cost": 57.861417499999995,
+        "worst_cost": 61.023
+      },
+      {
+        "generation": 29,
+        "best_cost": 56.949999999999996,
+        "average_cost": 57.87847999999999,
+        "worst_cost": 61.13729999999999
+      },
+      {
+        "generation": 30,
+        "best_cost": 56.949999999999996,
+        "average_cost": 57.351119999999995,
+        "worst_cost": 59.90049999999999
+      },
+      {
+        "generation": 31,
+        "best_cost": 56.949999999999996,
+        "average_cost": 57.444215,
+        "worst_cost": 61.4626
+      },
+      {
+        "generation": 32,
+        "best_cost": 56.949999999999996,
+        "average_cost": 57.33542249999999,
+        "worst_cost": 60.3696
+      },
+      {
+        "generation": 33,
+        "best_cost": 56.762599999999985,
+        "average_cost": 57.11883999999999,
+        "worst_cost": 60.71
+      },
+      {
+        "generation": 34,
+        "best_cost": 56.762599999999985,
+        "average_cost": 57.44991749999999,
+        "worst_cost": 64.02789999999999
+      },
+      {
+        "generation": 35,
+        "best_cost": 56.762599999999985,
+        "average_cost": 57.04087,
+        "worst_cost": 59.13580000000001
+      },
+      {
+        "generation": 36,
+        "best_cost": 56.36139999999998,
+        "average_cost": 57.272097499999994,
+        "worst_cost": 62.63449999999998
+      },
+      {
+        "generation": 37,
+        "best_cost": 55.99639999999999,
+        "average_cost": 57.32947499999999,
+        "worst_cost": 63.12679999999998
+      },
+      {
+        "generation": 38,
+        "best_cost": 55.99639999999999,
+        "average_cost": 57.012914999999985,
+        "worst_cost": 61.07319999999999
+      },
+      {
+        "generation": 39,
+        "best_cost": 55.99639999999999,
+        "average_cost": 56.804909999999985,
+        "worst_cost": 60.9124
+      },
+      {
+        "generation": 40,
+        "best_cost": 55.99639999999999,
+        "average_cost": 56.63924749999999,
+        "worst_cost": 60.5455
+      },
+      {
+        "generation": 41,
+        "best_cost": 55.99639999999999,
+        "average_cost": 56.436807499999986,
+        "worst_cost": 59.2416
+      },
+      {
+        "generation": 42,
+        "best_cost": 55.99639999999999,
+        "average_cost": 56.36673249999999,
+        "worst_cost": 59.92140000000001
+      },
+      {
+        "generation": 43,
+        "best_cost": 55.99639999999999,
+        "average_cost": 56.589142499999994,
+        "worst_cost": 61.36729999999999
+      },
+      {
+        "generation": 44,
+        "best_cost": 55.99639999999999,
+        "average_cost": 56.244354999999985,
+        "worst_cost": 61.426399999999994
+      },
+      {
+        "generation": 45,
+        "best_cost": 55.99639999999999,
+        "average_cost": 56.38934499999999,
+        "worst_cost": 60.74239999999998
+      },
+      {
+        "generation": 46,
+        "best_cost": 55.99639999999999,
+        "average_cost": 56.25090249999998,
+        "worst_cost": 60.97049999999998
+      },
+      {
+        "generation": 47,
+        "best_cost": 55.99639999999999,
+        "average_cost": 56.13658499999999,
+        "worst_cost": 60.42340000000001
+      },
+      {
+        "generation": 48,
+        "best_cost": 55.99639999999999,
+        "average_cost": 56.52719999999999,
+        "worst_cost": 61.193999999999996
+      },
+      {
+        "generation": 49,
+        "best_cost": 55.99639999999999,
+        "average_cost": 56.14214249999999,
+        "worst_cost": 59.2579
+      },
+      {
+        "generation": 50,
+        "best_cost": 55.99639999999999,
+        "average_cost": 56.265734999999985,
+        "worst_cost": 60.82869999999999
+      },
+      {
+        "generation": 51,
+        "best_cost": 55.99639999999999,
+        "average_cost": 56.45429249999999,
+        "worst_cost": 61.2443
+      },
+      {
+        "generation": 52,
+        "best_cost": 55.99639999999999,
+        "average_cost": 56.23761999999999,
+        "worst_cost": 58.78279999999999
+      },
+      {
+        "generation": 53,
+        "best_cost": 55.99639999999999,
+        "average_cost": 56.44445499999999,
+        "worst_cost": 61.25509999999999
+      },
+      {
+        "generation": 54,
+        "best_cost": 55.99639999999999,
+        "average_cost": 56.509199999999986,
+        "worst_cost": 62.085799999999985
+      },
+      {
+        "generation": 55,
+        "best_cost": 55.99639999999999,
+        "average_cost": 56.442027499999995,
+        "worst_cost": 60.1004
+      },
+      {
+        "generation": 56,
+        "best_cost": 55.99639999999999,
+        "average_cost": 56.248784999999984,
+        "worst_cost": 59.972000000000016
+      },
+      {
+        "generation": 57,
+        "best_cost": 55.99639999999999,
+        "average_cost": 56.7239575,
+        "worst_cost": 62.030600000000014
+      },
+      {
+        "generation": 58,
+        "best_cost": 55.99639999999999,
+        "average_cost": 56.34781999999999,
+        "worst_cost": 59.64079999999998
+      },
+      {
+        "generation": 59,
+        "best_cost": 55.42539999999999,
+        "average_cost": 57.02428749999999,
+        "worst_cost": 63.432600000000015
+      },
+      {
+        "generation": 60,
+        "best_cost": 55.42539999999999,
+        "average_cost": 57.04849749999998,
+        "worst_cost": 63.84520000000001
+      },
+      {
+        "generation": 61,
+        "best_cost": 55.42539999999999,
+        "average_cost": 56.40709999999999,
+        "worst_cost": 59.597500000000004
+      },
+      {
+        "generation": 62,
+        "best_cost": 55.42539999999999,
+        "average_cost": 56.22427749999999,
+        "worst_cost": 60.68529999999998
+      },
+      {
+        "generation": 63,
+        "best_cost": 55.42539999999999,
+        "average_cost": 56.18842499999998,
+        "worst_cost": 60.47559999999999
+      },
+      {
+        "generation": 64,
+        "best_cost": 55.42539999999999,
+        "average_cost": 56.203837499999985,
+        "worst_cost": 60.440599999999996
+      },
+      {
+        "generation": 65,
+        "best_cost": 55.33739999999998,
+        "average_cost": 55.960314999999994,
+        "worst_cost": 63.264999999999965
+      },
+      {
+        "generation": 66,
+        "best_cost": 55.33739999999998,
+        "average_cost": 55.793747499999995,
+        "worst_cost": 60.58159999999999
+      },
+      {
+        "generation": 67,
+        "best_cost": 55.33739999999998,
+        "average_cost": 55.738007499999995,
+        "worst_cost": 59.6372
+      },
+      {
+        "generation": 68,
+        "best_cost": 55.33739999999998,
+        "average_cost": 55.70429249999999,
+        "worst_cost": 59.108200000000004
+      },
+      {
+        "generation": 69,
+        "best_cost": 55.33739999999998,
+        "average_cost": 55.69805499999999,
+        "worst_cost": 59.83909999999998
+      },
+      {
+        "generation": 70,
+        "best_cost": 55.33739999999998,
+        "average_cost": 55.65980999999998,
+        "worst_cost": 60.3229
+      },
+      {
+        "generation": 71,
+        "best_cost": 55.33739999999998,
+        "average_cost": 55.67559749999998,
+        "worst_cost": 60.86639999999999
+      },
+      {
+        "generation": 72,
+        "best_cost": 55.33739999999998,
+        "average_cost": 55.955179999999984,
+        "worst_cost": 62.11369999999997
+      },
+      {
+        "generation": 73,
+        "best_cost": 55.33739999999998,
+        "average_cost": 55.78564249999998,
+        "worst_cost": 60.88099999999998
+      },
+      {
+        "generation": 74,
+        "best_cost": 55.33739999999998,
+        "average_cost": 55.639702499999984,
+        "worst_cost": 61.66139999999999
+      },
+      {
+        "generation": 75,
+        "best_cost": 55.33739999999998,
+        "average_cost": 55.51138249999998,
+        "worst_cost": 58.13460000000001
+      },
+      {
+        "generation": 76,
+        "best_cost": 55.33739999999998,
+        "average_cost": 55.97039749999999,
+        "worst_cost": 59.92859999999998
+      },
+      {
+        "generation": 77,
+        "best_cost": 55.33739999999998,
+        "average_cost": 56.132224999999984,
+        "worst_cost": 61.82269999999999
+      },
+      {
+        "generation": 78,
+        "best_cost": 55.33739999999998,
+        "average_cost": 55.99654249999999,
+        "worst_cost": 62.31489999999999
+      },
+      {
+        "generation": 79,
+        "best_cost": 55.33739999999998,
+        "average_cost": 55.81306499999998,
+        "worst_cost": 62.65279999999999
+      },
+      {
+        "generation": 80,
+        "best_cost": 55.33739999999998,
+        "average_cost": 56.13895499999999,
+        "worst_cost": 62.7122
+      },
+      {
+        "generation": 81,
+        "best_cost": 55.33739999999998,
+        "average_cost": 55.57345249999999,
+        "worst_cost": 59.6861
+      },
+      {
+        "generation": 82,
+        "best_cost": 55.33739999999998,
+        "average_cost": 55.81279749999999,
+        "worst_cost": 61.085399999999986
+      },
+      {
+        "generation": 83,
+        "best_cost": 55.33739999999998,
+        "average_cost": 55.72323999999999,
+        "worst_cost": 61.6449
+      },
+      {
+        "generation": 84,
+        "best_cost": 55.33739999999998,
+        "average_cost": 55.44356499999998,
+        "worst_cost": 57.09329999999999
+      },
+      {
+        "generation": 85,
+        "best_cost": 55.33739999999998,
+        "average_cost": 56.21854249999998,
+        "worst_cost": 62.242199999999976
+      },
+      {
+        "generation": 86,
+        "best_cost": 55.33739999999998,
+        "average_cost": 56.04830999999998,
+        "worst_cost": 63.0794
+      },
+      {
+        "generation": 87,
+        "best_cost": 55.099099999999986,
+        "average_cost": 56.003602499999985,
+        "worst_cost": 60.3693
+      },
+      {
+        "generation": 88,
+        "best_cost": 55.099099999999986,
+        "average_cost": 55.92846249999999,
+        "worst_cost": 61.1848
+      },
+      {
+        "generation": 89,
+        "best_cost": 55.099099999999986,
+        "average_cost": 56.12190999999998,
+        "worst_cost": 63.007899999999985
+      },
+      {
+        "generation": 90,
+        "best_cost": 55.099099999999986,
+        "average_cost": 55.85280749999998,
+        "worst_cost": 62.537500000000016
+      },
+      {
+        "generation": 91,
+        "best_cost": 55.099099999999986,
+        "average_cost": 55.74987999999998,
+        "worst_cost": 61.4429
+      },
+      {
+        "generation": 92,
+        "best_cost": 55.099099999999986,
+        "average_cost": 56.082804999999986,
+        "worst_cost": 61.293399999999984
+      },
+      {
+        "generation": 93,
+        "best_cost": 55.099099999999986,
+        "average_cost": 55.66299499999999,
+        "worst_cost": 60.16529999999998
+      },
+      {
+        "generation": 94,
+        "best_cost": 55.099099999999986,
+        "average_cost": 55.52789749999998,
+        "worst_cost": 59.36269999999998
+      },
+      {
+        "generation": 95,
+        "best_cost": 55.099099999999986,
+        "average_cost": 55.48811499999998,
+        "worst_cost": 62.18319999999998
+      },
+      {
+        "generation": 96,
+        "best_cost": 55.099099999999986,
+        "average_cost": 55.786827499999994,
+        "worst_cost": 60.68349999999999
+      },
+      {
+        "generation": 97,
+        "best_cost": 55.099099999999986,
+        "average_cost": 55.55864499999999,
+        "worst_cost": 61.6403
+      },
+      {
+        "generation": 98,
+        "best_cost": 55.099099999999986,
+        "average_cost": 55.51142999999998,
+        "worst_cost": 59.27869999999999
+      },
+      {
+        "generation": 99,
+        "best_cost": 55.099099999999986,
+        "average_cost": 55.694757499999994,
+        "worst_cost": 59.60139999999999
+      }
+    ],
+    "best_cost": 55.099099999999986,
+    "average_final_cost": 55.694757499999994,
+    "worst_final_cost": 59.60139999999999,
+    "run": 3,
+    "start": "N0001",
+    "goal": "N5000"
+  },
+  {
+    "algorithm": "Genetic Algorithm",
+    "found": true,
+    "path": [
+      "N0001",
+      "N0002",
+      "N0102",
+      "N0103",
+      "N0104",
+      "N0105",
+      "N0205",
+      "N0305",
+      "N0405",
+      "N0406",
+      "N0407",
+      "N0507",
+      "N0607",
+      "N0608",
+      "N0708",
+      "N0709",
+      "N0710",
+      "N0711",
+      "N0712",
+      "N0812",
+      "N0912",
+      "N0913",
+      "N1013",
+      "N1014",
+      "N1114",
+      "N1214",
+      "N1314",
+      "N1315",
+      "N1316",
+      "N1416",
+      "N1417",
+      "N1418",
+      "N1518",
+      "N1618",
+      "N1718",
+      "N1818",
+      "N1918",
+      "N1919",
+      "N2019",
+      "N2119",
+      "N2120",
+      "N2220",
+      "N2221",
+      "N2321",
+      "N2322",
+      "N2422",
+      "N2423",
+      "N2424",
+      "N2524",
+      "N2525",
+      "N2625",
+      "N2626",
+      "N2627",
+      "N2628",
+      "N2629",
+      "N2729",
+      "N2730",
+      "N2830",
+      "N2930",
+      "N2931",
+      "N2932",
+      "N2933",
+      "N3033",
+      "N3133",
+      "N3134",
+      "N3234",
+      "N3334",
+      "N3434",
+      "N3435",
+      "N3436",
+      "N3437",
+      "N3438",
+      "N3439",
+      "N3539",
+      "N3540",
+      "N3640",
+      "N3740",
+      "N3741",
+      "N3742",
+      "N3743",
+      "N3744",
+      "N3844",
+      "N3944",
+      "N3945",
+      "N3946",
+      "N3947",
+      "N3948",
+      "N3949",
+      "N3950",
+      "N3951",
+      "N3952",
+      "N3953",
+      "N3954",
+      "N3955",
+      "N4055",
+      "N4056",
+      "N4156",
+      "N4157",
+      "N4158",
+      "N4258",
+      "N4259",
+      "N4260",
+      "N4360",
+      "N4361",
+      "N4362",
+      "N4363",
+      "N4463",
+      "N4464",
+      "N4465",
+      "N4466",
+      "N4566",
+      "N4567",
+      "N4568",
+      "N4668",
+      "N4669",
+      "N4670",
+      "N4671",
+      "N4672",
+      "N4673",
+      "N4674",
+      "N4675",
+      "N4775",
+      "N4875",
+      "N4975",
+      "N4976",
+      "N4977",
+      "N4978",
+      "N4979",
+      "N4980",
+      "N4981",
+      "N4982",
+      "N4983",
+      "N4984",
+      "N4985",
+      "N4986",
+      "N4987",
+      "N4988",
+      "N4989",
+      "N4990",
+      "N4991",
+      "N4992",
+      "N4993",
+      "N4994",
+      "N4995",
+      "N4996",
+      "N4997",
+      "N4998",
+      "N4999",
+      "N5000"
+    ],
+    "path_cost": 53.345400000000005,
+    "nodes_generated": 4594,
+    "nodes_expanded": 4000,
+    "max_frontier_size": 40,
+    "running_time": 2.1483878000290133,
+    "seed": 45,
+    "population_size": 40,
+    "generations": 100,
+    "crossover_rate": 0.8,
+    "mutation_rate": 0.2,
+    "elitism": 2,
+    "tournament_size": 3,
+    "generation_history": [
+      {
+        "generation": 0,
+        "best_cost": 59.33580000000001,
+        "average_cost": 61.825222499999995,
+        "worst_cost": 64.8578
+      },
+      {
+        "generation": 1,
+        "best_cost": 59.33580000000001,
+        "average_cost": 60.77334499999999,
+        "worst_cost": 63.30830000000001
+      },
+      {
+        "generation": 2,
+        "best_cost": 59.33580000000001,
+        "average_cost": 60.16822499999999,
+        "worst_cost": 61.61209999999999
+      },
+      {
+        "generation": 3,
+        "best_cost": 58.7075,
+        "average_cost": 59.8876075,
+        "worst_cost": 63.818000000000005
+      },
+      {
+        "generation": 4,
+        "best_cost": 58.7075,
+        "average_cost": 59.40814500000001,
+        "worst_cost": 60.75409999999999
+      },
+      {
+        "generation": 5,
+        "best_cost": 58.6474,
+        "average_cost": 59.484375,
+        "worst_cost": 61.81180000000001
+      },
+      {
+        "generation": 6,
+        "best_cost": 57.7416,
+        "average_cost": 58.930647500000006,
+        "worst_cost": 61.017700000000026
+      },
+      {
+        "generation": 7,
+        "best_cost": 57.7416,
+        "average_cost": 58.57787,
+        "worst_cost": 60.96709999999998
+      },
+      {
+        "generation": 8,
+        "best_cost": 57.4763,
+        "average_cost": 58.37455,
+        "worst_cost": 61.79589999999999
+      },
+      {
+        "generation": 9,
+        "best_cost": 56.763299999999994,
+        "average_cost": 57.94362249999999,
+        "worst_cost": 61.8038
+      },
+      {
+        "generation": 10,
+        "best_cost": 56.700799999999994,
+        "average_cost": 57.618917499999995,
+        "worst_cost": 59.8567
+      },
+      {
+        "generation": 11,
+        "best_cost": 56.700799999999994,
+        "average_cost": 57.311989999999994,
+        "worst_cost": 61.73629999999999
+      },
+      {
+        "generation": 12,
+        "best_cost": 56.700799999999994,
+        "average_cost": 57.31539999999999,
+        "worst_cost": 62.789300000000004
+      },
+      {
+        "generation": 13,
+        "best_cost": 56.700799999999994,
+        "average_cost": 57.10194249999999,
+        "worst_cost": 63.472500000000004
+      },
+      {
+        "generation": 14,
+        "best_cost": 56.630500000000005,
+        "average_cost": 56.8635275,
+        "worst_cost": 59.135600000000004
+      },
+      {
+        "generation": 15,
+        "best_cost": 56.630500000000005,
+        "average_cost": 57.14738,
+        "worst_cost": 62.920200000000015
+      },
+      {
+        "generation": 16,
+        "best_cost": 56.62829999999999,
+        "average_cost": 56.78205499999999,
+        "worst_cost": 58.12329999999998
+      },
+      {
+        "generation": 17,
+        "best_cost": 56.62829999999999,
+        "average_cost": 56.96962,
+        "worst_cost": 62.03250000000002
+      },
+      {
+        "generation": 18,
+        "best_cost": 56.558,
+        "average_cost": 56.95371,
+        "worst_cost": 60.4252
+      },
+      {
+        "generation": 19,
+        "best_cost": 56.2925,
+        "average_cost": 56.9944475,
+        "worst_cost": 61.111700000000006
+      },
+      {
+        "generation": 20,
+        "best_cost": 56.2925,
+        "average_cost": 56.899924999999996,
+        "worst_cost": 60.72699999999998
+      },
+      {
+        "generation": 21,
+        "best_cost": 56.2925,
+        "average_cost": 56.885299999999994,
+        "worst_cost": 60.167999999999985
+      },
+      {
+        "generation": 22,
+        "best_cost": 56.2925,
+        "average_cost": 56.68234249999999,
+        "worst_cost": 61.556400000000004
+      },
+      {
+        "generation": 23,
+        "best_cost": 56.2925,
+        "average_cost": 56.835989999999995,
+        "worst_cost": 62.12309999999999
+      },
+      {
+        "generation": 24,
+        "best_cost": 56.2925,
+        "average_cost": 56.538965,
+        "worst_cost": 60.451199999999965
+      },
+      {
+        "generation": 25,
+        "best_cost": 56.2925,
+        "average_cost": 56.8237125,
+        "worst_cost": 62.76900000000001
+      },
+      {
+        "generation": 26,
+        "best_cost": 56.2925,
+        "average_cost": 56.38044749999999,
+        "worst_cost": 57.623899999999985
+      },
+      {
+        "generation": 27,
+        "best_cost": 56.2925,
+        "average_cost": 56.569885,
+        "worst_cost": 61.182200000000016
+      },
+      {
+        "generation": 28,
+        "best_cost": 56.2925,
+        "average_cost": 56.54077749999999,
+        "worst_cost": 59.01629999999998
+      },
+      {
+        "generation": 29,
+        "best_cost": 56.2925,
+        "average_cost": 56.70663,
+        "worst_cost": 60.41479999999999
+      },
+      {
+        "generation": 30,
+        "best_cost": 56.2925,
+        "average_cost": 56.827482499999995,
+        "worst_cost": 61.57559999999999
+      },
+      {
+        "generation": 31,
+        "best_cost": 55.92940000000001,
+        "average_cost": 57.17038,
+        "worst_cost": 64.25729999999999
+      },
+      {
+        "generation": 32,
+        "best_cost": 55.92940000000001,
+        "average_cost": 56.968352499999995,
+        "worst_cost": 62.644900000000014
+      },
+      {
+        "generation": 33,
+        "best_cost": 55.92940000000001,
+        "average_cost": 56.255190000000006,
+        "worst_cost": 56.93099999999999
+      },
+      {
+        "generation": 34,
+        "best_cost": 55.92940000000001,
+        "average_cost": 56.512710000000006,
+        "worst_cost": 60.8978
+      },
+      {
+        "generation": 35,
+        "best_cost": 55.375400000000006,
+        "average_cost": 56.371105,
+        "worst_cost": 63.61549999999999
+      },
+      {
+        "generation": 36,
+        "best_cost": 55.375400000000006,
+        "average_cost": 56.37403250000001,
+        "worst_cost": 60.50679999999999
+      },
+      {
+        "generation": 37,
+        "best_cost": 55.375400000000006,
+        "average_cost": 56.07943,
+        "worst_cost": 60.163900000000005
+      },
+      {
+        "generation": 38,
+        "best_cost": 55.375400000000006,
+        "average_cost": 56.049377500000006,
+        "worst_cost": 61.35480000000002
+      },
+      {
+        "generation": 39,
+        "best_cost": 55.05610000000001,
+        "average_cost": 55.69665000000001,
+        "worst_cost": 58.205400000000004
+      },
+      {
+        "generation": 40,
+        "best_cost": 55.05610000000001,
+        "average_cost": 55.6284525,
+        "worst_cost": 60.19590000000003
+      },
+      {
+        "generation": 41,
+        "best_cost": 55.05610000000001,
+        "average_cost": 56.03832500000001,
+        "worst_cost": 63.2455
+      },
+      {
+        "generation": 42,
+        "best_cost": 55.05610000000001,
+        "average_cost": 55.424237500000004,
+        "worst_cost": 60.21909999999996
+      },
+      {
+        "generation": 43,
+        "best_cost": 55.05610000000001,
+        "average_cost": 55.39915500000001,
+        "worst_cost": 60.128999999999984
+      },
+      {
+        "generation": 44,
+        "best_cost": 55.05610000000001,
+        "average_cost": 55.72590500000001,
+        "worst_cost": 60.839000000000006
+      },
+      {
+        "generation": 45,
+        "best_cost": 55.0229,
+        "average_cost": 55.44324250000001,
+        "worst_cost": 58.648599999999995
+      },
+      {
+        "generation": 46,
+        "best_cost": 55.0229,
+        "average_cost": 55.35058,
+        "worst_cost": 60.83849999999999
+      },
+      {
+        "generation": 47,
+        "best_cost": 55.0229,
+        "average_cost": 55.29754750000001,
+        "worst_cost": 58.4685
+      },
+      {
+        "generation": 48,
+        "best_cost": 55.0229,
+        "average_cost": 55.26931,
+        "worst_cost": 59.0306
+      },
+      {
+        "generation": 49,
+        "best_cost": 55.0229,
+        "average_cost": 55.61783749999999,
+        "worst_cost": 59.695
+      },
+      {
+        "generation": 50,
+        "best_cost": 54.657599999999995,
+        "average_cost": 55.5843775,
+        "worst_cost": 62.02240000000001
+      },
+      {
+        "generation": 51,
+        "best_cost": 54.657599999999995,
+        "average_cost": 55.173702500000005,
+        "worst_cost": 58.35999999999999
+      },
+      {
+        "generation": 52,
+        "best_cost": 54.657599999999995,
+        "average_cost": 55.4603925,
+        "worst_cost": 62.564699999999995
+      },
+      {
+        "generation": 53,
+        "best_cost": 54.657599999999995,
+        "average_cost": 55.527225,
+        "worst_cost": 62.043200000000034
+      },
+      {
+        "generation": 54,
+        "best_cost": 54.657599999999995,
+        "average_cost": 55.5269275,
+        "worst_cost": 63.771999999999984
+      },
+      {
+        "generation": 55,
+        "best_cost": 54.657599999999995,
+        "average_cost": 55.34462249999999,
+        "worst_cost": 61.8268
+      },
+      {
+        "generation": 56,
+        "best_cost": 54.273999999999994,
+        "average_cost": 55.1728725,
+        "worst_cost": 58.83450000000003
+      },
+      {
+        "generation": 57,
+        "best_cost": 54.273999999999994,
+        "average_cost": 55.19721,
+        "worst_cost": 58.79849999999998
+      },
+      {
+        "generation": 58,
+        "best_cost": 54.273999999999994,
+        "average_cost": 54.88167749999999,
+        "worst_cost": 59.88309999999999
+      },
+      {
+        "generation": 59,
+        "best_cost": 54.273999999999994,
+        "average_cost": 55.2281475,
+        "worst_cost": 60.04070000000003
+      },
+      {
+        "generation": 60,
+        "best_cost": 54.273999999999994,
+        "average_cost": 54.950622499999994,
+        "worst_cost": 62.78589999999999
+      },
+      {
+        "generation": 61,
+        "best_cost": 54.273999999999994,
+        "average_cost": 54.52519749999999,
+        "worst_cost": 57.072799999999994
+      },
+      {
+        "generation": 62,
+        "best_cost": 54.273999999999994,
+        "average_cost": 54.4263425,
+        "worst_cost": 57.39610000000001
+      },
+      {
+        "generation": 63,
+        "best_cost": 54.273999999999994,
+        "average_cost": 54.595139999999994,
+        "worst_cost": 60.442399999999985
+      },
+      {
+        "generation": 64,
+        "best_cost": 54.273999999999994,
+        "average_cost": 54.61599749999999,
+        "worst_cost": 58.836800000000004
+      },
+      {
+        "generation": 65,
+        "best_cost": 54.273999999999994,
+        "average_cost": 55.24242499999999,
+        "worst_cost": 61.30169999999999
+      },
+      {
+        "generation": 66,
+        "best_cost": 54.273999999999994,
+        "average_cost": 55.08917499999999,
+        "worst_cost": 63.51179999999999
+      },
+      {
+        "generation": 67,
+        "best_cost": 54.273999999999994,
+        "average_cost": 54.9708225,
+        "worst_cost": 60.586499999999994
+      },
+      {
+        "generation": 68,
+        "best_cost": 54.273999999999994,
+        "average_cost": 54.642419999999994,
+        "worst_cost": 59.49089999999999
+      },
+      {
+        "generation": 69,
+        "best_cost": 54.1303,
+        "average_cost": 54.596835,
+        "worst_cost": 57.666500000000006
+      },
+      {
+        "generation": 70,
+        "best_cost": 54.1303,
+        "average_cost": 54.74485749999999,
+        "worst_cost": 61.743199999999966
+      },
+      {
+        "generation": 71,
+        "best_cost": 54.1303,
+        "average_cost": 54.662457499999995,
+        "worst_cost": 58.9171
+      },
+      {
+        "generation": 72,
+        "best_cost": 54.1303,
+        "average_cost": 54.521962499999994,
+        "worst_cost": 58.32200000000001
+      },
+      {
+        "generation": 73,
+        "best_cost": 54.1303,
+        "average_cost": 54.795382499999995,
+        "worst_cost": 60.39509999999998
+      },
+      {
+        "generation": 74,
+        "best_cost": 53.9111,
+        "average_cost": 54.6723325,
+        "worst_cost": 60.97570000000001
+      },
+      {
+        "generation": 75,
+        "best_cost": 53.9111,
+        "average_cost": 54.426874999999995,
+        "worst_cost": 60.46599999999999
+      },
+      {
+        "generation": 76,
+        "best_cost": 53.9111,
+        "average_cost": 54.3277825,
+        "worst_cost": 59.664599999999986
+      },
+      {
+        "generation": 77,
+        "best_cost": 53.66479999999999,
+        "average_cost": 54.3050975,
+        "worst_cost": 60.6103
+      },
+      {
+        "generation": 78,
+        "best_cost": 53.66479999999999,
+        "average_cost": 54.13623249999999,
+        "worst_cost": 57.4064
+      },
+      {
+        "generation": 79,
+        "best_cost": 53.6471,
+        "average_cost": 54.19316,
+        "worst_cost": 60.96300000000003
+      },
+      {
+        "generation": 80,
+        "best_cost": 53.613800000000005,
+        "average_cost": 54.22604749999999,
+        "worst_cost": 58.8747
+      },
+      {
+        "generation": 81,
+        "best_cost": 53.613800000000005,
+        "average_cost": 53.8984875,
+        "worst_cost": 57.017900000000004
+      },
+      {
+        "generation": 82,
+        "best_cost": 53.596100000000014,
+        "average_cost": 53.978025,
+        "worst_cost": 60.01879999999999
+      },
+      {
+        "generation": 83,
+        "best_cost": 53.596100000000014,
+        "average_cost": 54.230129999999996,
+        "worst_cost": 60.433299999999996
+      },
+      {
+        "generation": 84,
+        "best_cost": 53.596100000000014,
+        "average_cost": 54.107510000000005,
+        "worst_cost": 57.89209999999999
+      },
+      {
+        "generation": 85,
+        "best_cost": 53.596100000000014,
+        "average_cost": 53.977455000000006,
+        "worst_cost": 58.80299999999999
+      },
+      {
+        "generation": 86,
+        "best_cost": 53.596100000000014,
+        "average_cost": 53.995365000000014,
+        "worst_cost": 59.94520000000001
+      },
+      {
+        "generation": 87,
+        "best_cost": 53.596100000000014,
+        "average_cost": 54.116520000000016,
+        "worst_cost": 57.641900000000014
+      },
+      {
+        "generation": 88,
+        "best_cost": 53.596100000000014,
+        "average_cost": 54.334895,
+        "worst_cost": 62.73319999999999
+      },
+      {
+        "generation": 89,
+        "best_cost": 53.596100000000014,
+        "average_cost": 54.029072500000005,
+        "worst_cost": 58.617700000000006
+      },
+      {
+        "generation": 90,
+        "best_cost": 53.596100000000014,
+        "average_cost": 54.04530000000001,
+        "worst_cost": 58.499900000000004
+      },
+      {
+        "generation": 91,
+        "best_cost": 53.596100000000014,
+        "average_cost": 54.13098500000001,
+        "worst_cost": 59.68200000000001
+      },
+      {
+        "generation": 92,
+        "best_cost": 53.596100000000014,
+        "average_cost": 54.08684000000001,
+        "worst_cost": 58.7776
+      },
+      {
+        "generation": 93,
+        "best_cost": 53.596100000000014,
+        "average_cost": 53.80286000000001,
+        "worst_cost": 56.35230000000001
+      },
+      {
+        "generation": 94,
+        "best_cost": 53.596100000000014,
+        "average_cost": 54.037900000000015,
+        "worst_cost": 58.496000000000016
+      },
+      {
+        "generation": 95,
+        "best_cost": 53.50000000000001,
+        "average_cost": 53.98210250000001,
+        "worst_cost": 58.435300000000005
+      },
+      {
+        "generation": 96,
+        "best_cost": 53.44150000000001,
+        "average_cost": 53.70515250000001,
+        "worst_cost": 56.65549999999998
+      },
+      {
+        "generation": 97,
+        "best_cost": 53.44150000000001,
+        "average_cost": 54.10335000000001,
+        "worst_cost": 57.77709999999998
+      },
+      {
+        "generation": 98,
+        "best_cost": 53.345400000000005,
+        "average_cost": 53.964785000000006,
+        "worst_cost": 59.121100000000006
+      },
+      {
+        "generation": 99,
+        "best_cost": 53.345400000000005,
+        "average_cost": 53.96712000000001,
+        "worst_cost": 59.16729999999999
+      }
+    ],
+    "best_cost": 53.345400000000005,
+    "average_final_cost": 53.96712000000001,
+    "worst_final_cost": 59.16729999999999,
+    "run": 4,
+    "start": "N0001",
+    "goal": "N5000"
+  },
+  {
+    "algorithm": "Genetic Algorithm",
+    "found": true,
+    "path": [
+      "N0001",
+      "N0002",
+      "N0102",
+      "N0202",
+      "N0203",
+      "N0303",
+      "N0403",
+      "N0503",
+      "N0504",
+      "N0604",
+      "N0605",
+      "N0705",
+      "N0706",
+      "N0707",
+      "N0708",
+      "N0709",
+      "N0710",
+      "N0711",
+      "N0712",
+      "N0812",
+      "N0813",
+      "N0814",
+      "N0815",
+      "N0816",
+      "N0916",
+      "N1016",
+      "N1116",
+      "N1216",
+      "N1316",
+      "N1416",
+      "N1516",
+      "N1616",
+      "N1716",
+      "N1816",
+      "N1916",
+      "N1917",
+      "N2017",
+      "N2117",
+      "N2118",
+      "N2218",
+      "N2219",
+      "N2220",
+      "N2221",
+      "N2222",
+      "N2322",
+      "N2422",
+      "N2522",
+      "N2523",
+      "N2623",
+      "N2624",
+      "N2625",
+      "N2626",
+      "N2627",
+      "N2628",
+      "N2728",
+      "N2729",
+      "N2829",
+      "N2929",
+      "N3029",
+      "N3129",
+      "N3229",
+      "N3329",
+      "N3429",
+      "N3430",
+      "N3431",
+      "N3531",
+      "N3631",
+      "N3731",
+      "N3732",
+      "N3832",
+      "N3833",
+      "N3933",
+      "N3934",
+      "N4034",
+      "N4134",
+      "N4234",
+      "N4334",
+      "N4335",
+      "N4336",
+      "N4436",
+      "N4437",
+      "N4438",
+      "N4439",
+      "N4440",
+      "N4441",
+      "N4442",
+      "N4443",
+      "N4444",
+      "N4445",
+      "N4446",
+      "N4447",
+      "N4448",
+      "N4449",
+      "N4549",
+      "N4649",
+      "N4650",
+      "N4750",
+      "N4850",
+      "N4851",
+      "N4852",
+      "N4853",
+      "N4854",
+      "N4855",
+      "N4856",
+      "N4857",
+      "N4957",
+      "N4958",
+      "N4959",
+      "N4960",
+      "N4961",
+      "N4962",
+      "N4963",
+      "N4964",
+      "N4965",
+      "N4966",
+      "N4967",
+      "N4968",
+      "N4969",
+      "N4970",
+      "N4971",
+      "N4972",
+      "N4973",
+      "N4974",
+      "N4975",
+      "N4976",
+      "N4977",
+      "N4978",
+      "N4979",
+      "N4980",
+      "N4981",
+      "N4982",
+      "N4983",
+      "N4984",
+      "N4985",
+      "N4986",
+      "N4987",
+      "N4988",
+      "N4989",
+      "N4990",
+      "N4991",
+      "N4992",
+      "N4993",
+      "N4994",
+      "N4995",
+      "N4996",
+      "N4997",
+      "N4998",
+      "N4999",
+      "N5000"
+    ],
+    "path_cost": 55.035699999999984,
+    "nodes_generated": 4592,
+    "nodes_expanded": 4000,
+    "max_frontier_size": 40,
+    "running_time": 2.354283900000155,
+    "seed": 46,
+    "population_size": 40,
+    "generations": 100,
+    "crossover_rate": 0.8,
+    "mutation_rate": 0.2,
+    "elitism": 2,
+    "tournament_size": 3,
+    "generation_history": [
+      {
+        "generation": 0,
+        "best_cost": 59.11870000000001,
+        "average_cost": 61.732162499999994,
+        "worst_cost": 64.28909999999999
+      },
+      {
+        "generation": 1,
+        "best_cost": 59.11870000000001,
+        "average_cost": 60.921195,
+        "worst_cost": 63.61479999999998
+      },
+      {
+        "generation": 2,
+        "best_cost": 58.2669,
+        "average_cost": 60.253615,
+        "worst_cost": 63.29000000000001
+      },
+      {
+        "generation": 3,
+        "best_cost": 58.2669,
+        "average_cost": 59.65979500000001,
+        "worst_cost": 61.79539999999998
+      },
+      {
+        "generation": 4,
+        "best_cost": 58.082699999999996,
+        "average_cost": 59.17434250000001,
+        "worst_cost": 62.859400000000015
+      },
+      {
+        "generation": 5,
+        "best_cost": 57.844500000000004,
+        "average_cost": 58.80462,
+        "worst_cost": 61.68710000000001
+      },
+      {
+        "generation": 6,
+        "best_cost": 57.844500000000004,
+        "average_cost": 58.5750675,
+        "worst_cost": 61.84280000000002
+      },
+      {
+        "generation": 7,
+        "best_cost": 57.47339999999999,
+        "average_cost": 58.275195,
+        "worst_cost": 62.580399999999976
+      },
+      {
+        "generation": 8,
+        "best_cost": 57.47339999999999,
+        "average_cost": 58.186102500000004,
+        "worst_cost": 62.842400000000005
+      },
+      {
+        "generation": 9,
+        "best_cost": 57.062999999999995,
+        "average_cost": 57.8217375,
+        "worst_cost": 59.67979999999999
+      },
+      {
+        "generation": 10,
+        "best_cost": 57.062999999999995,
+        "average_cost": 57.88586999999999,
+        "worst_cost": 61.11260000000001
+      },
+      {
+        "generation": 11,
+        "best_cost": 57.062999999999995,
+        "average_cost": 57.70296499999999,
+        "worst_cost": 60.76369999999999
+      },
+      {
+        "generation": 12,
+        "best_cost": 56.40709999999999,
+        "average_cost": 57.571214999999995,
+        "worst_cost": 61.700399999999995
+      },
+      {
+        "generation": 13,
+        "best_cost": 56.40709999999999,
+        "average_cost": 57.20271499999999,
+        "worst_cost": 61.419999999999995
+      },
+      {
+        "generation": 14,
+        "best_cost": 56.40709999999999,
+        "average_cost": 57.3404275,
+        "worst_cost": 61.398500000000006
+      },
+      {
+        "generation": 15,
+        "best_cost": 56.40709999999999,
+        "average_cost": 57.054697499999996,
+        "worst_cost": 59.8259
+      },
+      {
+        "generation": 16,
+        "best_cost": 56.40709999999999,
+        "average_cost": 56.69978,
+        "worst_cost": 59.29349999999999
+      },
+      {
+        "generation": 17,
+        "best_cost": 56.40709999999999,
+        "average_cost": 56.7135775,
+        "worst_cost": 59.779299999999985
+      },
+      {
+        "generation": 18,
+        "best_cost": 55.906399999999984,
+        "average_cost": 56.75807249999999,
+        "worst_cost": 60.72039999999999
+      },
+      {
+        "generation": 19,
+        "best_cost": 55.906399999999984,
+        "average_cost": 56.75471499999999,
+        "worst_cost": 61.24540000000001
+      },
+      {
+        "generation": 20,
+        "best_cost": 55.906399999999984,
+        "average_cost": 56.54775249999999,
+        "worst_cost": 59.2443
+      },
+      {
+        "generation": 21,
+        "best_cost": 55.906399999999984,
+        "average_cost": 56.41255499999998,
+        "worst_cost": 60.1534
+      },
+      {
+        "generation": 22,
+        "best_cost": 55.906399999999984,
+        "average_cost": 56.473004999999986,
+        "worst_cost": 60.75379999999999
+      },
+      {
+        "generation": 23,
+        "best_cost": 55.906399999999984,
+        "average_cost": 56.23519499999999,
+        "worst_cost": 59.047399999999975
+      },
+      {
+        "generation": 24,
+        "best_cost": 55.906399999999984,
+        "average_cost": 56.33191499999998,
+        "worst_cost": 60.80489999999998
+      },
+      {
+        "generation": 25,
+        "best_cost": 55.906399999999984,
+        "average_cost": 56.240864999999985,
+        "worst_cost": 59.9271
+      },
+      {
+        "generation": 26,
+        "best_cost": 55.906399999999984,
+        "average_cost": 56.33291499999998,
+        "worst_cost": 61.2001
+      },
+      {
+        "generation": 27,
+        "best_cost": 55.906399999999984,
+        "average_cost": 56.12641499999999,
+        "worst_cost": 58.050799999999974
+      },
+      {
+        "generation": 28,
+        "best_cost": 55.906399999999984,
+        "average_cost": 56.11580999999999,
+        "worst_cost": 60.7172
+      },
+      {
+        "generation": 29,
+        "best_cost": 55.906399999999984,
+        "average_cost": 56.337637499999985,
+        "worst_cost": 60.25180000000001
+      },
+      {
+        "generation": 30,
+        "best_cost": 55.906399999999984,
+        "average_cost": 56.105674999999984,
+        "worst_cost": 59.29019999999998
+      },
+      {
+        "generation": 31,
+        "best_cost": 55.906399999999984,
+        "average_cost": 56.09110999999998,
+        "worst_cost": 59.42310000000001
+      },
+      {
+        "generation": 32,
+        "best_cost": 55.906399999999984,
+        "average_cost": 56.38754249999998,
+        "worst_cost": 60.40930000000002
+      },
+      {
+        "generation": 33,
+        "best_cost": 55.906399999999984,
+        "average_cost": 56.42857499999999,
+        "worst_cost": 62.378599999999985
+      },
+      {
+        "generation": 34,
+        "best_cost": 55.906399999999984,
+        "average_cost": 56.36983249999999,
+        "worst_cost": 59.65479999999999
+      },
+      {
+        "generation": 35,
+        "best_cost": 55.906399999999984,
+        "average_cost": 56.13188499999999,
+        "worst_cost": 58.942699999999995
+      },
+      {
+        "generation": 36,
+        "best_cost": 55.906399999999984,
+        "average_cost": 56.36886999999998,
+        "worst_cost": 62.118499999999976
+      },
+      {
+        "generation": 37,
+        "best_cost": 55.906399999999984,
+        "average_cost": 56.576037499999984,
+        "worst_cost": 63.370899999999985
+      },
+      {
+        "generation": 38,
+        "best_cost": 55.906399999999984,
+        "average_cost": 56.14560999999999,
+        "worst_cost": 59.50929999999999
+      },
+      {
+        "generation": 39,
+        "best_cost": 55.906399999999984,
+        "average_cost": 56.23228999999999,
+        "worst_cost": 61.04059999999999
+      },
+      {
+        "generation": 40,
+        "best_cost": 55.50969999999999,
+        "average_cost": 56.417197499999986,
+        "worst_cost": 62.25040000000002
+      },
+      {
+        "generation": 41,
+        "best_cost": 55.50969999999999,
+        "average_cost": 56.15612749999998,
+        "worst_cost": 59.257600000000004
+      },
+      {
+        "generation": 42,
+        "best_cost": 55.50969999999999,
+        "average_cost": 56.64796749999999,
+        "worst_cost": 60.23930000000001
+      },
+      {
+        "generation": 43,
+        "best_cost": 55.50969999999999,
+        "average_cost": 56.22010499999999,
+        "worst_cost": 59.54969999999998
+      },
+      {
+        "generation": 44,
+        "best_cost": 55.50969999999999,
+        "average_cost": 55.83760749999999,
+        "worst_cost": 58.6223
+      },
+      {
+        "generation": 45,
+        "best_cost": 55.50969999999999,
+        "average_cost": 55.969399999999986,
+        "worst_cost": 60.3627
+      },
+      {
+        "generation": 46,
+        "best_cost": 55.50969999999999,
+        "average_cost": 56.00242749999999,
+        "worst_cost": 59.660399999999974
+      },
+      {
+        "generation": 47,
+        "best_cost": 55.50969999999999,
+        "average_cost": 55.672412499999986,
+        "worst_cost": 58.1431
+      },
+      {
+        "generation": 48,
+        "best_cost": 55.50969999999999,
+        "average_cost": 55.99884999999999,
+        "worst_cost": 60.17640000000001
+      },
+      {
+        "generation": 49,
+        "best_cost": 55.50419999999999,
+        "average_cost": 56.241542499999994,
+        "worst_cost": 62.5806
+      },
+      {
+        "generation": 50,
+        "best_cost": 55.50419999999999,
+        "average_cost": 55.79200999999999,
+        "worst_cost": 60.55479999999999
+      },
+      {
+        "generation": 51,
+        "best_cost": 55.50419999999999,
+        "average_cost": 56.06842999999999,
+        "worst_cost": 62.405899999999995
+      },
+      {
+        "generation": 52,
+        "best_cost": 55.50419999999999,
+        "average_cost": 55.611077499999986,
+        "worst_cost": 58.19049999999998
+      },
+      {
+        "generation": 53,
+        "best_cost": 55.46319999999998,
+        "average_cost": 55.67561499999999,
+        "worst_cost": 57.74649999999999
+      },
+      {
+        "generation": 54,
+        "best_cost": 55.45769999999998,
+        "average_cost": 55.73305749999999,
+        "worst_cost": 59.9505
+      },
+      {
+        "generation": 55,
+        "best_cost": 55.45769999999998,
+        "average_cost": 55.84994999999999,
+        "worst_cost": 61.154999999999994
+      },
+      {
+        "generation": 56,
+        "best_cost": 55.45769999999998,
+        "average_cost": 55.97660999999998,
+        "worst_cost": 59.60529999999999
+      },
+      {
+        "generation": 57,
+        "best_cost": 55.45769999999998,
+        "average_cost": 55.76215749999998,
+        "worst_cost": 59.54289999999998
+      },
+      {
+        "generation": 58,
+        "best_cost": 55.45769999999998,
+        "average_cost": 55.68634499999998,
+        "worst_cost": 61.221099999999986
+      },
+      {
+        "generation": 59,
+        "best_cost": 55.45769999999998,
+        "average_cost": 55.773727499999985,
+        "worst_cost": 60.152299999999975
+      },
+      {
+        "generation": 60,
+        "best_cost": 55.45769999999998,
+        "average_cost": 55.77623249999998,
+        "worst_cost": 60.6634
+      },
+      {
+        "generation": 61,
+        "best_cost": 55.45769999999998,
+        "average_cost": 55.88920249999999,
+        "worst_cost": 60.733499999999985
+      },
+      {
+        "generation": 62,
+        "best_cost": 55.45769999999998,
+        "average_cost": 55.84277999999998,
+        "worst_cost": 64.00429999999997
+      },
+      {
+        "generation": 63,
+        "best_cost": 55.45769999999998,
+        "average_cost": 55.844789999999975,
+        "worst_cost": 60.55179999999999
+      },
+      {
+        "generation": 64,
+        "best_cost": 55.38979999999999,
+        "average_cost": 56.00644999999999,
+        "worst_cost": 60.46539999999997
+      },
+      {
+        "generation": 65,
+        "best_cost": 55.38979999999999,
+        "average_cost": 56.094394999999984,
+        "worst_cost": 61.28679999999998
+      },
+      {
+        "generation": 66,
+        "best_cost": 55.38979999999999,
+        "average_cost": 55.68681999999999,
+        "worst_cost": 61.4977
+      },
+      {
+        "generation": 67,
+        "best_cost": 55.38979999999999,
+        "average_cost": 56.16151749999999,
+        "worst_cost": 63.29830000000002
+      },
+      {
+        "generation": 68,
+        "best_cost": 55.38979999999999,
+        "average_cost": 55.75556499999999,
+        "worst_cost": 59.7605
+      },
+      {
+        "generation": 69,
+        "best_cost": 55.38979999999999,
+        "average_cost": 56.18316749999999,
+        "worst_cost": 62.19859999999998
+      },
+      {
+        "generation": 70,
+        "best_cost": 55.38979999999999,
+        "average_cost": 55.93731499999999,
+        "worst_cost": 60.28149999999999
+      },
+      {
+        "generation": 71,
+        "best_cost": 55.38979999999999,
+        "average_cost": 55.86892499999999,
+        "worst_cost": 62.961800000000004
+      },
+      {
+        "generation": 72,
+        "best_cost": 55.38979999999999,
+        "average_cost": 55.95843999999998,
+        "worst_cost": 64.69760000000002
+      },
+      {
+        "generation": 73,
+        "best_cost": 55.38979999999999,
+        "average_cost": 55.939314999999986,
+        "worst_cost": 60.961400000000005
+      },
+      {
+        "generation": 74,
+        "best_cost": 55.38979999999999,
+        "average_cost": 55.57592749999999,
+        "worst_cost": 58.2986
+      },
+      {
+        "generation": 75,
+        "best_cost": 55.38979999999999,
+        "average_cost": 55.59231749999999,
+        "worst_cost": 59.252799999999986
+      },
+      {
+        "generation": 76,
+        "best_cost": 55.36859999999998,
+        "average_cost": 55.59974749999999,
+        "worst_cost": 58.17489999999999
+      },
+      {
+        "generation": 77,
+        "best_cost": 55.36859999999998,
+        "average_cost": 55.604292499999985,
+        "worst_cost": 59.34809999999998
+      },
+      {
+        "generation": 78,
+        "best_cost": 55.36859999999998,
+        "average_cost": 55.80406499999998,
+        "worst_cost": 61.131999999999955
+      },
+      {
+        "generation": 79,
+        "best_cost": 55.36859999999998,
+        "average_cost": 56.14698749999998,
+        "worst_cost": 60.72990000000001
+      },
+      {
+        "generation": 80,
+        "best_cost": 55.35609999999999,
+        "average_cost": 55.80324499999998,
+        "worst_cost": 59.587799999999994
+      },
+      {
+        "generation": 81,
+        "best_cost": 55.35609999999999,
+        "average_cost": 55.74410999999998,
+        "worst_cost": 61.298599999999986
+      },
+      {
+        "generation": 82,
+        "best_cost": 55.07309999999999,
+        "average_cost": 55.79930999999998,
+        "worst_cost": 63.974899999999984
+      },
+      {
+        "generation": 83,
+        "best_cost": 55.07309999999999,
+        "average_cost": 55.796137499999986,
+        "worst_cost": 60.80319999999998
+      },
+      {
+        "generation": 84,
+        "best_cost": 55.07309999999999,
+        "average_cost": 55.87080249999999,
+        "worst_cost": 60.426999999999985
+      },
+      {
+        "generation": 85,
+        "best_cost": 55.04489999999999,
+        "average_cost": 55.81069749999999,
+        "worst_cost": 59.98369999999999
+      },
+      {
+        "generation": 86,
+        "best_cost": 55.04489999999999,
+        "average_cost": 55.56975249999999,
+        "worst_cost": 60.55599999999999
+      },
+      {
+        "generation": 87,
+        "best_cost": 55.04489999999999,
+        "average_cost": 55.438639999999985,
+        "worst_cost": 61.12120000000001
+      },
+      {
+        "generation": 88,
+        "best_cost": 55.04489999999999,
+        "average_cost": 55.70195249999999,
+        "worst_cost": 60.9522
+      },
+      {
+        "generation": 89,
+        "best_cost": 55.04489999999999,
+        "average_cost": 55.53042999999999,
+        "worst_cost": 60.54949999999997
+      },
+      {
+        "generation": 90,
+        "best_cost": 55.04489999999999,
+        "average_cost": 55.38004749999999,
+        "worst_cost": 60.33400000000001
+      },
+      {
+        "generation": 91,
+        "best_cost": 55.04489999999999,
+        "average_cost": 55.75561749999999,
+        "worst_cost": 62.0062
+      },
+      {
+        "generation": 92,
+        "best_cost": 55.04489999999999,
+        "average_cost": 55.37874749999999,
+        "worst_cost": 61.40979999999998
+      },
+      {
+        "generation": 93,
+        "best_cost": 55.04489999999999,
+        "average_cost": 55.630959999999995,
+        "worst_cost": 62.82349999999999
+      },
+      {
+        "generation": 94,
+        "best_cost": 55.04489999999999,
+        "average_cost": 55.717949999999995,
+        "worst_cost": 61.042100000000026
+      },
+      {
+        "generation": 95,
+        "best_cost": 55.04489999999999,
+        "average_cost": 55.557862499999985,
+        "worst_cost": 60.5084
+      },
+      {
+        "generation": 96,
+        "best_cost": 55.04489999999999,
+        "average_cost": 55.44717749999999,
+        "worst_cost": 60.3851
+      },
+      {
+        "generation": 97,
+        "best_cost": 55.04489999999999,
+        "average_cost": 55.590104999999994,
+        "worst_cost": 59.89069999999999
+      },
+      {
+        "generation": 98,
+        "best_cost": 55.035699999999984,
+        "average_cost": 55.42228999999999,
+        "worst_cost": 60.04749999999999
+      },
+      {
+        "generation": 99,
+        "best_cost": 55.035699999999984,
+        "average_cost": 55.97356249999999,
+        "worst_cost": 61.96990000000002
+      }
+    ],
+    "best_cost": 55.035699999999984,
+    "average_final_cost": 55.97356249999999,
+    "worst_final_cost": 61.96990000000002,
+    "run": 5,
+    "start": "N0001",
+    "goal": "N5000"
+  },
+  {
+    "algorithm": "Genetic Algorithm",
+    "found": true,
+    "path": [
+      "N0001",
+      "N0101",
+      "N0201",
+      "N0202",
+      "N0203",
+      "N0303",
+      "N0403",
+      "N0503",
+      "N0504",
+      "N0505",
+      "N0506",
+      "N0507",
+      "N0508",
+      "N0608",
+      "N0609",
+      "N0709",
+      "N0710",
+      "N0711",
+      "N0811",
+      "N0812",
+      "N0912",
+      "N0913",
+      "N1013",
+      "N1014",
+      "N1114",
+      "N1115",
+      "N1116",
+      "N1216",
+      "N1316",
+      "N1317",
+      "N1318",
+      "N1319",
+      "N1419",
+      "N1519",
+      "N1520",
+      "N1620",
+      "N1621",
+      "N1622",
+      "N1722",
+      "N1822",
+      "N1823",
+      "N1824",
+      "N1825",
+      "N1925",
+      "N2025",
+      "N2125",
+      "N2126",
+      "N2226",
+      "N2227",
+      "N2228",
+      "N2328",
+      "N2428",
+      "N2528",
+      "N2529",
+      "N2629",
+      "N2729",
+      "N2829",
+      "N2929",
+      "N3029",
+      "N3129",
+      "N3229",
+      "N3230",
+      "N3231",
+      "N3331",
+      "N3332",
+      "N3432",
+      "N3532",
+      "N3632",
+      "N3732",
+      "N3832",
+      "N3932",
+      "N4032",
+      "N4033",
+      "N4034",
+      "N4134",
+      "N4234",
+      "N4334",
+      "N4335",
+      "N4435",
+      "N4436",
+      "N4536",
+      "N4636",
+      "N4637",
+      "N4638",
+      "N4639",
+      "N4640",
+      "N4641",
+      "N4642",
+      "N4742",
+      "N4743",
+      "N4744",
+      "N4745",
+      "N4746",
+      "N4747",
+      "N4748",
+      "N4749",
+      "N4750",
+      "N4751",
+      "N4752",
+      "N4753",
+      "N4754",
+      "N4755",
+      "N4756",
+      "N4757",
+      "N4758",
+      "N4759",
+      "N4760",
+      "N4761",
+      "N4762",
+      "N4763",
+      "N4764",
+      "N4765",
+      "N4766",
+      "N4767",
+      "N4768",
+      "N4868",
+      "N4869",
+      "N4870",
+      "N4871",
+      "N4872",
+      "N4873",
+      "N4874",
+      "N4974",
+      "N4975",
+      "N4976",
+      "N4977",
+      "N4978",
+      "N4979",
+      "N4980",
+      "N4981",
+      "N4982",
+      "N4983",
+      "N4984",
+      "N4985",
+      "N4986",
+      "N4987",
+      "N4988",
+      "N4989",
+      "N4990",
+      "N4991",
+      "N4992",
+      "N4993",
+      "N4994",
+      "N4995",
+      "N4996",
+      "N4997",
+      "N4998",
+      "N4999",
+      "N5000"
+    ],
+    "path_cost": 53.74259999999999,
+    "nodes_generated": 4602,
+    "nodes_expanded": 4000,
+    "max_frontier_size": 40,
+    "running_time": 2.5403271000250243,
+    "seed": 47,
+    "population_size": 40,
+    "generations": 100,
+    "crossover_rate": 0.8,
+    "mutation_rate": 0.2,
+    "elitism": 2,
+    "tournament_size": 3,
+    "generation_history": [
+      {
+        "generation": 0,
+        "best_cost": 60.007200000000005,
+        "average_cost": 62.14896749999999,
+        "worst_cost": 64.11939999999998
+      },
+      {
+        "generation": 1,
+        "best_cost": 59.758800000000015,
+        "average_cost": 61.26173,
+        "worst_cost": 63.32349999999999
+      },
+      {
+        "generation": 2,
+        "best_cost": 59.758800000000015,
+        "average_cost": 60.5294725,
+        "worst_cost": 62.569300000000005
+      },
+      {
+        "generation": 3,
+        "best_cost": 59.758800000000015,
+        "average_cost": 60.223035,
+        "worst_cost": 63.7236
+      },
+      {
+        "generation": 4,
+        "best_cost": 59.027600000000014,
+        "average_cost": 60.03213000000001,
+        "worst_cost": 61.621900000000004
+      },
+      {
+        "generation": 5,
+        "best_cost": 59.027600000000014,
+        "average_cost": 59.98628750000002,
+        "worst_cost": 61.614
+      },
+      {
+        "generation": 6,
+        "best_cost": 58.943400000000004,
+        "average_cost": 59.716875000000016,
+        "worst_cost": 61.0909
+      },
+      {
+        "generation": 7,
+        "best_cost": 57.62719999999998,
+        "average_cost": 59.36241500000001,
+        "worst_cost": 61.53690000000001
+      },
+      {
+        "generation": 8,
+        "best_cost": 57.62719999999998,
+        "average_cost": 59.118235000000006,
+        "worst_cost": 61.3872
+      },
+      {
+        "generation": 9,
+        "best_cost": 57.62719999999998,
+        "average_cost": 58.970015000000004,
+        "worst_cost": 61.9801
+      },
+      {
+        "generation": 10,
+        "best_cost": 57.36860000000001,
+        "average_cost": 58.42688999999999,
+        "worst_cost": 61.472399999999986
+      },
+      {
+        "generation": 11,
+        "best_cost": 56.65549999999998,
+        "average_cost": 57.985807499999986,
+        "worst_cost": 60.944499999999984
+      },
+      {
+        "generation": 12,
+        "best_cost": 56.65549999999998,
+        "average_cost": 57.94290749999999,
+        "worst_cost": 62.130500000000005
+      },
+      {
+        "generation": 13,
+        "best_cost": 56.39690000000001,
+        "average_cost": 57.29525499999998,
+        "worst_cost": 60.647299999999994
+      },
+      {
+        "generation": 14,
+        "best_cost": 56.2837,
+        "average_cost": 56.894985,
+        "worst_cost": 59.65379999999998
+      },
+      {
+        "generation": 15,
+        "best_cost": 56.2837,
+        "average_cost": 56.864949999999986,
+        "worst_cost": 62.34390000000001
+      },
+      {
+        "generation": 16,
+        "best_cost": 56.2837,
+        "average_cost": 56.59925500000001,
+        "worst_cost": 58.95250000000001
+      },
+      {
+        "generation": 17,
+        "best_cost": 56.22790000000001,
+        "average_cost": 56.74432250000001,
+        "worst_cost": 61.81430000000001
+      },
+      {
+        "generation": 18,
+        "best_cost": 56.22790000000001,
+        "average_cost": 57.0487825,
+        "worst_cost": 61.17489999999999
+      },
+      {
+        "generation": 19,
+        "best_cost": 56.1847,
+        "average_cost": 56.5386075,
+        "worst_cost": 60.54569999999999
+      },
+      {
+        "generation": 20,
+        "best_cost": 56.1847,
+        "average_cost": 56.52888,
+        "worst_cost": 59.91050000000002
+      },
+      {
+        "generation": 21,
+        "best_cost": 56.1847,
+        "average_cost": 56.50308000000001,
+        "worst_cost": 60.233799999999995
+      },
+      {
+        "generation": 22,
+        "best_cost": 55.6938,
+        "average_cost": 56.55447,
+        "worst_cost": 61.9475
+      },
+      {
+        "generation": 23,
+        "best_cost": 55.6938,
+        "average_cost": 56.402415,
+        "worst_cost": 62.2379
+      },
+      {
+        "generation": 24,
+        "best_cost": 55.6938,
+        "average_cost": 56.6133975,
+        "worst_cost": 61.115100000000005
+      },
+      {
+        "generation": 25,
+        "best_cost": 55.6938,
+        "average_cost": 56.339215,
+        "worst_cost": 61.12360000000002
+      },
+      {
+        "generation": 26,
+        "best_cost": 55.65059999999999,
+        "average_cost": 55.92229,
+        "worst_cost": 59.7105
+      },
+      {
+        "generation": 27,
+        "best_cost": 55.65059999999999,
+        "average_cost": 56.189855,
+        "worst_cost": 61.7832
+      },
+      {
+        "generation": 28,
+        "best_cost": 55.1013,
+        "average_cost": 56.026757499999995,
+        "worst_cost": 60.49920000000001
+      },
+      {
+        "generation": 29,
+        "best_cost": 55.1013,
+        "average_cost": 56.17379,
+        "worst_cost": 59.61559999999998
+      },
+      {
+        "generation": 30,
+        "best_cost": 54.658300000000004,
+        "average_cost": 56.07499249999999,
+        "worst_cost": 59.940700000000014
+      },
+      {
+        "generation": 31,
+        "best_cost": 54.658300000000004,
+        "average_cost": 55.48463499999999,
+        "worst_cost": 60.673899999999996
+      },
+      {
+        "generation": 32,
+        "best_cost": 54.61509999999999,
+        "average_cost": 55.35233999999999,
+        "worst_cost": 62.017599999999995
+      },
+      {
+        "generation": 33,
+        "best_cost": 54.5053,
+        "average_cost": 55.331602499999995,
+        "worst_cost": 61.16909999999998
+      },
+      {
+        "generation": 34,
+        "best_cost": 54.5053,
+        "average_cost": 55.1687725,
+        "worst_cost": 60.43829999999999
+      },
+      {
+        "generation": 35,
+        "best_cost": 54.5053,
+        "average_cost": 55.142250000000004,
+        "worst_cost": 60.87130000000001
+      },
+      {
+        "generation": 36,
+        "best_cost": 54.5053,
+        "average_cost": 54.82724999999999,
+        "worst_cost": 57.91439999999999
+      },
+      {
+        "generation": 37,
+        "best_cost": 54.5053,
+        "average_cost": 55.118365,
+        "worst_cost": 61.97439999999998
+      },
+      {
+        "generation": 38,
+        "best_cost": 54.5053,
+        "average_cost": 55.156172500000004,
+        "worst_cost": 62.4222
+      },
+      {
+        "generation": 39,
+        "best_cost": 54.5053,
+        "average_cost": 54.71102499999999,
+        "worst_cost": 58.13589999999997
+      },
+      {
+        "generation": 40,
+        "best_cost": 54.5053,
+        "average_cost": 55.56634749999999,
+        "worst_cost": 60.39690000000001
+      },
+      {
+        "generation": 41,
+        "best_cost": 54.5053,
+        "average_cost": 54.7626975,
+        "worst_cost": 58.53779999999998
+      },
+      {
+        "generation": 42,
+        "best_cost": 54.15019999999999,
+        "average_cost": 55.4498525,
+        "worst_cost": 62.98759999999998
+      },
+      {
+        "generation": 43,
+        "best_cost": 54.15019999999999,
+        "average_cost": 55.25616749999999,
+        "worst_cost": 62.5669
+      },
+      {
+        "generation": 44,
+        "best_cost": 54.15019999999999,
+        "average_cost": 54.7267025,
+        "worst_cost": 58.239899999999984
+      },
+      {
+        "generation": 45,
+        "best_cost": 54.15019999999999,
+        "average_cost": 55.24323999999999,
+        "worst_cost": 62.0636
+      },
+      {
+        "generation": 46,
+        "best_cost": 54.15019999999999,
+        "average_cost": 54.73433999999999,
+        "worst_cost": 61.98959999999999
+      },
+      {
+        "generation": 47,
+        "best_cost": 54.15019999999999,
+        "average_cost": 54.90319249999999,
+        "worst_cost": 61.531900000000014
+      },
+      {
+        "generation": 48,
+        "best_cost": 54.15019999999999,
+        "average_cost": 54.59389749999999,
+        "worst_cost": 59.934000000000005
+      },
+      {
+        "generation": 49,
+        "best_cost": 54.15019999999999,
+        "average_cost": 54.83157999999999,
+        "worst_cost": 58.91139999999998
+      },
+      {
+        "generation": 50,
+        "best_cost": 54.15019999999999,
+        "average_cost": 55.01398999999999,
+        "worst_cost": 61.480799999999995
+      },
+      {
+        "generation": 51,
+        "best_cost": 54.15019999999999,
+        "average_cost": 54.67024499999999,
+        "worst_cost": 60.35999999999999
+      },
+      {
+        "generation": 52,
+        "best_cost": 54.15019999999999,
+        "average_cost": 54.6658025,
+        "worst_cost": 58.663699999999984
+      },
+      {
+        "generation": 53,
+        "best_cost": 54.15019999999999,
+        "average_cost": 54.56139249999999,
+        "worst_cost": 57.918699999999994
+      },
+      {
+        "generation": 54,
+        "best_cost": 54.15019999999999,
+        "average_cost": 54.647769999999994,
+        "worst_cost": 60.49
+      },
+      {
+        "generation": 55,
+        "best_cost": 54.15019999999999,
+        "average_cost": 54.648984999999996,
+        "worst_cost": 62.34509999999997
+      },
+      {
+        "generation": 56,
+        "best_cost": 54.15019999999999,
+        "average_cost": 54.64614249999998,
+        "worst_cost": 59.132599999999975
+      },
+      {
+        "generation": 57,
+        "best_cost": 54.15019999999999,
+        "average_cost": 54.531782499999984,
+        "worst_cost": 60.82880000000002
+      },
+      {
+        "generation": 58,
+        "best_cost": 54.15019999999999,
+        "average_cost": 54.65369999999999,
+        "worst_cost": 59.626
+      },
+      {
+        "generation": 59,
+        "best_cost": 54.15019999999999,
+        "average_cost": 54.928679999999986,
+        "worst_cost": 61.12370000000001
+      },
+      {
+        "generation": 60,
+        "best_cost": 54.15019999999999,
+        "average_cost": 54.89291749999999,
+        "worst_cost": 61.440400000000004
+      },
+      {
+        "generation": 61,
+        "best_cost": 54.15019999999999,
+        "average_cost": 54.71554749999999,
+        "worst_cost": 60.27169999999999
+      },
+      {
+        "generation": 62,
+        "best_cost": 54.15019999999999,
+        "average_cost": 55.043962499999985,
+        "worst_cost": 60.88230000000002
+      },
+      {
+        "generation": 63,
+        "best_cost": 54.15019999999999,
+        "average_cost": 54.457229999999996,
+        "worst_cost": 58.708099999999995
+      },
+      {
+        "generation": 64,
+        "best_cost": 54.15019999999999,
+        "average_cost": 54.78235249999999,
+        "worst_cost": 59.8717
+      },
+      {
+        "generation": 65,
+        "best_cost": 54.15019999999999,
+        "average_cost": 54.74510999999999,
+        "worst_cost": 61.71779999999996
+      },
+      {
+        "generation": 66,
+        "best_cost": 54.10229999999999,
+        "average_cost": 54.34860749999999,
+        "worst_cost": 57.018199999999986
+      },
+      {
+        "generation": 67,
+        "best_cost": 54.10229999999999,
+        "average_cost": 54.39865999999999,
+        "worst_cost": 59.98189999999999
+      },
+      {
+        "generation": 68,
+        "best_cost": 54.10229999999999,
+        "average_cost": 54.426784999999995,
+        "worst_cost": 59.38039999999999
+      },
+      {
+        "generation": 69,
+        "best_cost": 54.10229999999999,
+        "average_cost": 55.20062499999999,
+        "worst_cost": 61.14260000000001
+      },
+      {
+        "generation": 70,
+        "best_cost": 54.10229999999999,
+        "average_cost": 54.75244999999999,
+        "worst_cost": 62.767699999999984
+      },
+      {
+        "generation": 71,
+        "best_cost": 54.10229999999999,
+        "average_cost": 55.07668249999999,
+        "worst_cost": 63.13639999999999
+      },
+      {
+        "generation": 72,
+        "best_cost": 54.10229999999999,
+        "average_cost": 54.74379499999999,
+        "worst_cost": 60.56030000000002
+      },
+      {
+        "generation": 73,
+        "best_cost": 54.10229999999999,
+        "average_cost": 54.84437499999999,
+        "worst_cost": 60.22889999999999
+      },
+      {
+        "generation": 74,
+        "best_cost": 54.10229999999999,
+        "average_cost": 54.725199999999994,
+        "worst_cost": 60.39879999999999
+      },
+      {
+        "generation": 75,
+        "best_cost": 54.10229999999999,
+        "average_cost": 54.62749499999999,
+        "worst_cost": 60.58380000000003
+      },
+      {
+        "generation": 76,
+        "best_cost": 54.10229999999999,
+        "average_cost": 54.937499999999986,
+        "worst_cost": 63.16639999999996
+      },
+      {
+        "generation": 77,
+        "best_cost": 54.10229999999999,
+        "average_cost": 54.5899825,
+        "worst_cost": 57.7806
+      },
+      {
+        "generation": 78,
+        "best_cost": 54.10229999999999,
+        "average_cost": 54.598299999999995,
+        "worst_cost": 58.13109999999998
+      },
+      {
+        "generation": 79,
+        "best_cost": 54.05389999999999,
+        "average_cost": 54.48638249999999,
+        "worst_cost": 58.95069999999999
+      },
+      {
+        "generation": 80,
+        "best_cost": 54.05389999999999,
+        "average_cost": 54.561442499999984,
+        "worst_cost": 60.94350000000001
+      },
+      {
+        "generation": 81,
+        "best_cost": 54.05389999999999,
+        "average_cost": 54.51341749999999,
+        "worst_cost": 64.58879999999999
+      },
+      {
+        "generation": 82,
+        "best_cost": 54.05389999999999,
+        "average_cost": 54.623349999999995,
+        "worst_cost": 61.81980000000001
+      },
+      {
+        "generation": 83,
+        "best_cost": 54.05389999999999,
+        "average_cost": 54.418369999999996,
+        "worst_cost": 57.204699999999995
+      },
+      {
+        "generation": 84,
+        "best_cost": 53.84669999999998,
+        "average_cost": 54.24304749999999,
+        "worst_cost": 56.15099999999999
+      },
+      {
+        "generation": 85,
+        "best_cost": 53.84669999999998,
+        "average_cost": 54.83736499999999,
+        "worst_cost": 62.160999999999994
+      },
+      {
+        "generation": 86,
+        "best_cost": 53.77959999999998,
+        "average_cost": 54.274102499999984,
+        "worst_cost": 60.1051
+      },
+      {
+        "generation": 87,
+        "best_cost": 53.77959999999998,
+        "average_cost": 54.21891249999997,
+        "worst_cost": 59.81319999999999
+      },
+      {
+        "generation": 88,
+        "best_cost": 53.77959999999998,
+        "average_cost": 54.78903999999998,
+        "worst_cost": 62.1624
+      },
+      {
+        "generation": 89,
+        "best_cost": 53.77959999999998,
+        "average_cost": 54.423979999999986,
+        "worst_cost": 60.19779999999998
+      },
+      {
+        "generation": 90,
+        "best_cost": 53.77959999999998,
+        "average_cost": 54.67190499999998,
+        "worst_cost": 64.20239999999998
+      },
+      {
+        "generation": 91,
+        "best_cost": 53.74259999999999,
+        "average_cost": 54.23302249999998,
+        "worst_cost": 58.9596
+      },
+      {
+        "generation": 92,
+        "best_cost": 53.74259999999999,
+        "average_cost": 54.23502999999998,
+        "worst_cost": 59.99840000000001
+      },
+      {
+        "generation": 93,
+        "best_cost": 53.74259999999999,
+        "average_cost": 54.141027499999986,
+        "worst_cost": 60.267899999999976
+      },
+      {
+        "generation": 94,
+        "best_cost": 53.74259999999999,
+        "average_cost": 54.37569999999998,
+        "worst_cost": 59.61460000000002
+      },
+      {
+        "generation": 95,
+        "best_cost": 53.74259999999999,
+        "average_cost": 54.00252499999999,
+        "worst_cost": 56.31250000000001
+      },
+      {
+        "generation": 96,
+        "best_cost": 53.74259999999999,
+        "average_cost": 54.16476249999998,
+        "worst_cost": 59.627799999999986
+      },
+      {
+        "generation": 97,
+        "best_cost": 53.74259999999999,
+        "average_cost": 54.03018499999998,
+        "worst_cost": 56.81659999999999
+      },
+      {
+        "generation": 98,
+        "best_cost": 53.74259999999999,
+        "average_cost": 54.26021749999999,
+        "worst_cost": 62.68759999999998
+      },
+      {
+        "generation": 99,
+        "best_cost": 53.74259999999999,
+        "average_cost": 53.929799999999986,
+        "worst_cost": 60.51789999999999
+      }
+    ],
+    "best_cost": 53.74259999999999,
+    "average_final_cost": 53.929799999999986,
+    "worst_final_cost": 60.51789999999999,
+    "run": 6,
+    "start": "N0001",
+    "goal": "N5000"
+  },
+  {
+    "algorithm": "Genetic Algorithm",
+    "found": true,
+    "path": [
+      "N0001",
+      "N0002",
+      "N0102",
+      "N0202",
+      "N0203",
+      "N0303",
+      "N0403",
+      "N0503",
+      "N0603",
+      "N0604",
+      "N0605",
+      "N0705",
+      "N0706",
+      "N0806",
+      "N0906",
+      "N0907",
+      "N1007",
+      "N1008",
+      "N1108",
+      "N1109",
+      "N1209",
+      "N1210",
+      "N1211",
+      "N1311",
+      "N1312",
+      "N1412",
+      "N1413",
+      "N1414",
+      "N1514",
+      "N1515",
+      "N1615",
+      "N1616",
+      "N1716",
+      "N1816",
+      "N1916",
+      "N2016",
+      "N2116",
+      "N2216",
+      "N2217",
+      "N2218",
+      "N2219",
+      "N2220",
+      "N2221",
+      "N2222",
+      "N2223",
+      "N2323",
+      "N2423",
+      "N2424",
+      "N2524",
+      "N2525",
+      "N2625",
+      "N2725",
+      "N2825",
+      "N2826",
+      "N2827",
+      "N2828",
+      "N2829",
+      "N2929",
+      "N3029",
+      "N3129",
+      "N3229",
+      "N3329",
+      "N3429",
+      "N3529",
+      "N3530",
+      "N3531",
+      "N3631",
+      "N3731",
+      "N3732",
+      "N3832",
+      "N3833",
+      "N3834",
+      "N3934",
+      "N4034",
+      "N4134",
+      "N4234",
+      "N4334",
+      "N4335",
+      "N4435",
+      "N4535",
+      "N4536",
+      "N4537",
+      "N4538",
+      "N4638",
+      "N4639",
+      "N4640",
+      "N4641",
+      "N4642",
+      "N4742",
+      "N4743",
+      "N4843",
+      "N4844",
+      "N4944",
+      "N4945",
+      "N4946",
+      "N4947",
+      "N4948",
+      "N4949",
+      "N4950",
+      "N4951",
+      "N4952",
+      "N4953",
+      "N4954",
+      "N4955",
+      "N4956",
+      "N4957",
+      "N4958",
+      "N4959",
+      "N4960",
+      "N4961",
+      "N4962",
+      "N4963",
+      "N4964",
+      "N4965",
+      "N4966",
+      "N4967",
+      "N4968",
+      "N4969",
+      "N4970",
+      "N4971",
+      "N4972",
+      "N4973",
+      "N4974",
+      "N4975",
+      "N4976",
+      "N4977",
+      "N4978",
+      "N4979",
+      "N4980",
+      "N4981",
+      "N4982",
+      "N4983",
+      "N4984",
+      "N4985",
+      "N4986",
+      "N4987",
+      "N4988",
+      "N4989",
+      "N4990",
+      "N4991",
+      "N4992",
+      "N4993",
+      "N4994",
+      "N4995",
+      "N4996",
+      "N4997",
+      "N4998",
+      "N4999",
+      "N5000"
+    ],
+    "path_cost": 55.798899999999996,
+    "nodes_generated": 4598,
+    "nodes_expanded": 4000,
+    "max_frontier_size": 40,
+    "running_time": 2.9605806000181474,
+    "seed": 48,
+    "population_size": 40,
+    "generations": 100,
+    "crossover_rate": 0.8,
+    "mutation_rate": 0.2,
+    "elitism": 2,
+    "tournament_size": 3,
+    "generation_history": [
+      {
+        "generation": 0,
+        "best_cost": 58.89689999999998,
+        "average_cost": 61.92439249999999,
+        "worst_cost": 64.98629999999997
+      },
+      {
+        "generation": 1,
+        "best_cost": 58.89689999999998,
+        "average_cost": 60.66762499999999,
+        "worst_cost": 63.1976
+      },
+      {
+        "generation": 2,
+        "best_cost": 58.077400000000004,
+        "average_cost": 59.73166249999999,
+        "worst_cost": 62.5773
+      },
+      {
+        "generation": 3,
+        "best_cost": 58.077400000000004,
+        "average_cost": 58.81127999999999,
+        "worst_cost": 61.16179999999999
+      },
+      {
+        "generation": 4,
+        "best_cost": 58.077400000000004,
+        "average_cost": 58.76595999999999,
+        "worst_cost": 61.7969
+      },
+      {
+        "generation": 5,
+        "best_cost": 58.077400000000004,
+        "average_cost": 58.563132499999995,
+        "worst_cost": 60.924
+      },
+      {
+        "generation": 6,
+        "best_cost": 57.4484,
+        "average_cost": 58.3551475,
+        "worst_cost": 60.68250000000001
+      },
+      {
+        "generation": 7,
+        "best_cost": 57.4484,
+        "average_cost": 58.458535000000005,
+        "worst_cost": 64.94899999999998
+      },
+      {
+        "generation": 8,
+        "best_cost": 57.4484,
+        "average_cost": 57.99123000000001,
+        "worst_cost": 59.92509999999998
+      },
+      {
+        "generation": 9,
+        "best_cost": 57.4484,
+        "average_cost": 57.8513675,
+        "worst_cost": 60.097
+      },
+      {
+        "generation": 10,
+        "best_cost": 57.4484,
+        "average_cost": 57.58045,
+        "worst_cost": 61.0234
+      },
+      {
+        "generation": 11,
+        "best_cost": 57.4484,
+        "average_cost": 57.99050999999999,
+        "worst_cost": 62.735099999999996
+      },
+      {
+        "generation": 12,
+        "best_cost": 57.4484,
+        "average_cost": 57.729004999999994,
+        "worst_cost": 62.9013
+      },
+      {
+        "generation": 13,
+        "best_cost": 57.4484,
+        "average_cost": 57.69528749999999,
+        "worst_cost": 62.60279999999997
+      },
+      {
+        "generation": 14,
+        "best_cost": 57.4484,
+        "average_cost": 57.8753375,
+        "worst_cost": 62.50199999999999
+      },
+      {
+        "generation": 15,
+        "best_cost": 57.4484,
+        "average_cost": 57.643117499999995,
+        "worst_cost": 59.35799999999998
+      },
+      {
+        "generation": 16,
+        "best_cost": 57.4484,
+        "average_cost": 57.7658425,
+        "worst_cost": 59.578099999999985
+      },
+      {
+        "generation": 17,
+        "best_cost": 57.4484,
+        "average_cost": 58.1132475,
+        "worst_cost": 62.8663
+      },
+      {
+        "generation": 18,
+        "best_cost": 57.4484,
+        "average_cost": 57.7465275,
+        "worst_cost": 62.979899999999994
+      },
+      {
+        "generation": 19,
+        "best_cost": 57.4484,
+        "average_cost": 57.57364249999999,
+        "worst_cost": 59.43739999999999
+      },
+      {
+        "generation": 20,
+        "best_cost": 57.4484,
+        "average_cost": 58.2046925,
+        "worst_cost": 63.047300000000014
+      },
+      {
+        "generation": 21,
+        "best_cost": 57.4484,
+        "average_cost": 57.912542499999994,
+        "worst_cost": 63.10159999999998
+      },
+      {
+        "generation": 22,
+        "best_cost": 57.30180000000001,
+        "average_cost": 57.7861725,
+        "worst_cost": 60.554399999999994
+      },
+      {
+        "generation": 23,
+        "best_cost": 57.30180000000001,
+        "average_cost": 57.90496,
+        "worst_cost": 62.171600000000005
+      },
+      {
+        "generation": 24,
+        "best_cost": 57.30180000000001,
+        "average_cost": 58.0737625,
+        "worst_cost": 61.77599999999999
+      },
+      {
+        "generation": 25,
+        "best_cost": 57.30180000000001,
+        "average_cost": 57.77846000000001,
+        "worst_cost": 60.3871
+      },
+      {
+        "generation": 26,
+        "best_cost": 57.30180000000001,
+        "average_cost": 57.7136925,
+        "worst_cost": 60.939
+      },
+      {
+        "generation": 27,
+        "best_cost": 57.30180000000001,
+        "average_cost": 57.47811750000001,
+        "worst_cost": 59.4052
+      },
+      {
+        "generation": 28,
+        "best_cost": 57.192299999999996,
+        "average_cost": 57.73419750000001,
+        "worst_cost": 63.491800000000005
+      },
+      {
+        "generation": 29,
+        "best_cost": 57.192299999999996,
+        "average_cost": 57.69974500000001,
+        "worst_cost": 61.18609999999999
+      },
+      {
+        "generation": 30,
+        "best_cost": 57.192299999999996,
+        "average_cost": 57.66280750000001,
+        "worst_cost": 60.9587
+      },
+      {
+        "generation": 31,
+        "best_cost": 56.508199999999995,
+        "average_cost": 57.57355,
+        "worst_cost": 61.27090000000002
+      },
+      {
+        "generation": 32,
+        "best_cost": 56.508199999999995,
+        "average_cost": 57.4065575,
+        "worst_cost": 61.16469999999999
+      },
+      {
+        "generation": 33,
+        "best_cost": 56.43319999999999,
+        "average_cost": 57.4120425,
+        "worst_cost": 62.7343
+      },
+      {
+        "generation": 34,
+        "best_cost": 56.43319999999999,
+        "average_cost": 57.268895,
+        "worst_cost": 63.559099999999994
+      },
+      {
+        "generation": 35,
+        "best_cost": 56.33549999999999,
+        "average_cost": 57.1714625,
+        "worst_cost": 63.11009999999998
+      },
+      {
+        "generation": 36,
+        "best_cost": 56.3152,
+        "average_cost": 56.78946499999999,
+        "worst_cost": 59.98330000000001
+      },
+      {
+        "generation": 37,
+        "best_cost": 56.3152,
+        "average_cost": 56.97419749999999,
+        "worst_cost": 63.75050000000001
+      },
+      {
+        "generation": 38,
+        "best_cost": 56.3152,
+        "average_cost": 56.79330749999999,
+        "worst_cost": 60.0037
+      },
+      {
+        "generation": 39,
+        "best_cost": 56.3152,
+        "average_cost": 56.77718,
+        "worst_cost": 61.1363
+      },
+      {
+        "generation": 40,
+        "best_cost": 56.217499999999994,
+        "average_cost": 56.7309025,
+        "worst_cost": 61.309599999999996
+      },
+      {
+        "generation": 41,
+        "best_cost": 56.217499999999994,
+        "average_cost": 56.611037499999995,
+        "worst_cost": 59.0602
+      },
+      {
+        "generation": 42,
+        "best_cost": 56.217499999999994,
+        "average_cost": 57.061674999999994,
+        "worst_cost": 60.326299999999996
+      },
+      {
+        "generation": 43,
+        "best_cost": 56.18969999999998,
+        "average_cost": 56.744935,
+        "worst_cost": 60.865199999999994
+      },
+      {
+        "generation": 44,
+        "best_cost": 56.18969999999998,
+        "average_cost": 56.4582725,
+        "worst_cost": 59.8735
+      },
+      {
+        "generation": 45,
+        "best_cost": 56.18969999999998,
+        "average_cost": 56.567544999999996,
+        "worst_cost": 60.65409999999998
+      },
+      {
+        "generation": 46,
+        "best_cost": 56.188999999999986,
+        "average_cost": 56.40390499999999,
+        "worst_cost": 59.91989999999999
+      },
+      {
+        "generation": 47,
+        "best_cost": 56.188999999999986,
+        "average_cost": 56.45416999999999,
+        "worst_cost": 59.755299999999984
+      },
+      {
+        "generation": 48,
+        "best_cost": 56.188999999999986,
+        "average_cost": 56.88205749999999,
+        "worst_cost": 63.42249999999999
+      },
+      {
+        "generation": 49,
+        "best_cost": 56.188999999999986,
+        "average_cost": 56.40046749999999,
+        "worst_cost": 59.289599999999986
+      },
+      {
+        "generation": 50,
+        "best_cost": 56.188999999999986,
+        "average_cost": 56.39105999999998,
+        "worst_cost": 60.56279999999999
+      },
+      {
+        "generation": 51,
+        "best_cost": 56.188999999999986,
+        "average_cost": 56.30329249999998,
+        "worst_cost": 59.95810000000001
+      },
+      {
+        "generation": 52,
+        "best_cost": 56.188999999999986,
+        "average_cost": 56.58015499999999,
+        "worst_cost": 60.871599999999994
+      },
+      {
+        "generation": 53,
+        "best_cost": 56.188999999999986,
+        "average_cost": 56.78398499999999,
+        "worst_cost": 62.170299999999976
+      },
+      {
+        "generation": 54,
+        "best_cost": 56.188999999999986,
+        "average_cost": 56.60730749999999,
+        "worst_cost": 61.69829999999998
+      },
+      {
+        "generation": 55,
+        "best_cost": 56.188999999999986,
+        "average_cost": 56.737324999999984,
+        "worst_cost": 61.68170000000001
+      },
+      {
+        "generation": 56,
+        "best_cost": 56.188999999999986,
+        "average_cost": 56.85084499999999,
+        "worst_cost": 61.279
+      },
+      {
+        "generation": 57,
+        "best_cost": 56.188999999999986,
+        "average_cost": 56.51257249999999,
+        "worst_cost": 60.831499999999984
+      },
+      {
+        "generation": 58,
+        "best_cost": 56.13129999999999,
+        "average_cost": 56.34936499999999,
+        "worst_cost": 60.131999999999984
+      },
+      {
+        "generation": 59,
+        "best_cost": 56.13129999999999,
+        "average_cost": 56.42447749999999,
+        "worst_cost": 60.0725
+      },
+      {
+        "generation": 60,
+        "best_cost": 56.13129999999999,
+        "average_cost": 56.484599999999986,
+        "worst_cost": 59.8456
+      },
+      {
+        "generation": 61,
+        "best_cost": 56.13129999999999,
+        "average_cost": 56.68009749999999,
+        "worst_cost": 61.52509999999997
+      },
+      {
+        "generation": 62,
+        "best_cost": 56.0819,
+        "average_cost": 56.34481749999999,
+        "worst_cost": 60.0015
+      },
+      {
+        "generation": 63,
+        "best_cost": 56.0819,
+        "average_cost": 56.93292749999999,
+        "worst_cost": 61.42479999999998
+      },
+      {
+        "generation": 64,
+        "best_cost": 56.0819,
+        "average_cost": 56.72857499999999,
+        "worst_cost": 61.35029999999998
+      },
+      {
+        "generation": 65,
+        "best_cost": 56.0819,
+        "average_cost": 56.49713999999999,
+        "worst_cost": 61.71219999999999
+      },
+      {
+        "generation": 66,
+        "best_cost": 56.0819,
+        "average_cost": 56.412857499999994,
+        "worst_cost": 59.28809999999999
+      },
+      {
+        "generation": 67,
+        "best_cost": 56.0819,
+        "average_cost": 56.5526025,
+        "worst_cost": 62.817299999999996
+      },
+      {
+        "generation": 68,
+        "best_cost": 56.0819,
+        "average_cost": 56.820232499999996,
+        "worst_cost": 62.10669999999998
+      },
+      {
+        "generation": 69,
+        "best_cost": 56.0819,
+        "average_cost": 56.7877575,
+        "worst_cost": 62.16519999999999
+      },
+      {
+        "generation": 70,
+        "best_cost": 56.02519999999999,
+        "average_cost": 56.332115,
+        "worst_cost": 59.43370000000001
+      },
+      {
+        "generation": 71,
+        "best_cost": 56.02519999999999,
+        "average_cost": 56.326544999999996,
+        "worst_cost": 59.33830000000001
+      },
+      {
+        "generation": 72,
+        "best_cost": 56.02519999999999,
+        "average_cost": 56.55126249999999,
+        "worst_cost": 61.38009999999998
+      },
+      {
+        "generation": 73,
+        "best_cost": 56.02519999999999,
+        "average_cost": 56.32905249999999,
+        "worst_cost": 58.55259999999999
+      },
+      {
+        "generation": 74,
+        "best_cost": 56.02519999999999,
+        "average_cost": 56.33826999999999,
+        "worst_cost": 60.24109999999998
+      },
+      {
+        "generation": 75,
+        "best_cost": 56.02519999999999,
+        "average_cost": 56.23842499999999,
+        "worst_cost": 59.34600000000001
+      },
+      {
+        "generation": 76,
+        "best_cost": 56.02519999999999,
+        "average_cost": 56.25969249999999,
+        "worst_cost": 59.0802
+      },
+      {
+        "generation": 77,
+        "best_cost": 56.02519999999999,
+        "average_cost": 56.94198999999999,
+        "worst_cost": 61.54619999999999
+      },
+      {
+        "generation": 78,
+        "best_cost": 56.02519999999999,
+        "average_cost": 56.68958999999999,
+        "worst_cost": 61.734
+      },
+      {
+        "generation": 79,
+        "best_cost": 56.02519999999999,
+        "average_cost": 56.510627499999984,
+        "worst_cost": 61.073399999999985
+      },
+      {
+        "generation": 80,
+        "best_cost": 55.798899999999996,
+        "average_cost": 56.82034749999999,
+        "worst_cost": 62.79550000000001
+      },
+      {
+        "generation": 81,
+        "best_cost": 55.798899999999996,
+        "average_cost": 56.40960249999999,
+        "worst_cost": 60.882499999999986
+      },
+      {
+        "generation": 82,
+        "best_cost": 55.798899999999996,
+        "average_cost": 56.582334999999986,
+        "worst_cost": 62.01810000000001
+      },
+      {
+        "generation": 83,
+        "best_cost": 55.798899999999996,
+        "average_cost": 56.429147499999985,
+        "worst_cost": 62.949400000000004
+      },
+      {
+        "generation": 84,
+        "best_cost": 55.798899999999996,
+        "average_cost": 56.50323749999999,
+        "worst_cost": 59.613099999999996
+      },
+      {
+        "generation": 85,
+        "best_cost": 55.798899999999996,
+        "average_cost": 56.14328499999999,
+        "worst_cost": 59.71909999999999
+      },
+      {
+        "generation": 86,
+        "best_cost": 55.798899999999996,
+        "average_cost": 56.52277999999999,
+        "worst_cost": 60.876699999999964
+      },
+      {
+        "generation": 87,
+        "best_cost": 55.798899999999996,
+        "average_cost": 56.218729999999994,
+        "worst_cost": 59.871799999999986
+      },
+      {
+        "generation": 88,
+        "best_cost": 55.798899999999996,
+        "average_cost": 56.41865499999999,
+        "worst_cost": 62.3932
+      },
+      {
+        "generation": 89,
+        "best_cost": 55.798899999999996,
+        "average_cost": 56.27845749999999,
+        "worst_cost": 61.164200000000015
+      },
+      {
+        "generation": 90,
+        "best_cost": 55.798899999999996,
+        "average_cost": 56.10945499999999,
+        "worst_cost": 59.050599999999996
+      },
+      {
+        "generation": 91,
+        "best_cost": 55.798899999999996,
+        "average_cost": 56.350222499999994,
+        "worst_cost": 61.90099999999999
+      },
+      {
+        "generation": 92,
+        "best_cost": 55.798899999999996,
+        "average_cost": 56.204055,
+        "worst_cost": 60.225799999999985
+      },
+      {
+        "generation": 93,
+        "best_cost": 55.798899999999996,
+        "average_cost": 56.50082999999999,
+        "worst_cost": 63.52149999999998
+      },
+      {
+        "generation": 94,
+        "best_cost": 55.798899999999996,
+        "average_cost": 56.508494999999996,
+        "worst_cost": 61.19660000000001
+      },
+      {
+        "generation": 95,
+        "best_cost": 55.798899999999996,
+        "average_cost": 56.172372499999994,
+        "worst_cost": 61.89819999999997
+      },
+      {
+        "generation": 96,
+        "best_cost": 55.798899999999996,
+        "average_cost": 56.152384999999995,
+        "worst_cost": 61.80169999999999
+      },
+      {
+        "generation": 97,
+        "best_cost": 55.798899999999996,
+        "average_cost": 56.2728925,
+        "worst_cost": 62.19419999999999
+      },
+      {
+        "generation": 98,
+        "best_cost": 55.798899999999996,
+        "average_cost": 56.170332499999994,
+        "worst_cost": 59.48869999999999
+      },
+      {
+        "generation": 99,
+        "best_cost": 55.798899999999996,
+        "average_cost": 56.250725,
+        "worst_cost": 60.3158
+      }
+    ],
+    "best_cost": 55.798899999999996,
+    "average_final_cost": 56.250725,
+    "worst_final_cost": 60.3158,
+    "run": 7,
+    "start": "N0001",
+    "goal": "N5000"
+  },
+  {
+    "algorithm": "Genetic Algorithm",
+    "found": true,
+    "path": [
+      "N0001",
+      "N0002",
+      "N0102",
+      "N0202",
+      "N0203",
+      "N0303",
+      "N0304",
+      "N0404",
+      "N0504",
+      "N0604",
+      "N0704",
+      "N0804",
+      "N0904",
+      "N0905",
+      "N1005",
+      "N1105",
+      "N1205",
+      "N1206",
+      "N1306",
+      "N1406",
+      "N1407",
+      "N1408",
+      "N1508",
+      "N1509",
+      "N1609",
+      "N1709",
+      "N1809",
+      "N1810",
+      "N1811",
+      "N1911",
+      "N1912",
+      "N1913",
+      "N1914",
+      "N1915",
+      "N1916",
+      "N1917",
+      "N1918",
+      "N1919",
+      "N1920",
+      "N2020",
+      "N2120",
+      "N2220",
+      "N2221",
+      "N2222",
+      "N2322",
+      "N2422",
+      "N2522",
+      "N2523",
+      "N2524",
+      "N2525",
+      "N2526",
+      "N2527",
+      "N2528",
+      "N2628",
+      "N2629",
+      "N2630",
+      "N2730",
+      "N2731",
+      "N2732",
+      "N2832",
+      "N2932",
+      "N3032",
+      "N3033",
+      "N3034",
+      "N3134",
+      "N3234",
+      "N3334",
+      "N3434",
+      "N3435",
+      "N3535",
+      "N3635",
+      "N3636",
+      "N3637",
+      "N3737",
+      "N3837",
+      "N3838",
+      "N3938",
+      "N4038",
+      "N4138",
+      "N4238",
+      "N4239",
+      "N4240",
+      "N4340",
+      "N4440",
+      "N4540",
+      "N4640",
+      "N4641",
+      "N4642",
+      "N4742",
+      "N4842",
+      "N4942",
+      "N4943",
+      "N4944",
+      "N4945",
+      "N4946",
+      "N4947",
+      "N4948",
+      "N4949",
+      "N4950",
+      "N4951",
+      "N4952",
+      "N4953",
+      "N4954",
+      "N4955",
+      "N4956",
+      "N4957",
+      "N4958",
+      "N4959",
+      "N4960",
+      "N4961",
+      "N4962",
+      "N4963",
+      "N4964",
+      "N4965",
+      "N4966",
+      "N4967",
+      "N4968",
+      "N4969",
+      "N4970",
+      "N4971",
+      "N4972",
+      "N4973",
+      "N4974",
+      "N4975",
+      "N4976",
+      "N4977",
+      "N4978",
+      "N4979",
+      "N4980",
+      "N4981",
+      "N4982",
+      "N4983",
+      "N4984",
+      "N4985",
+      "N4986",
+      "N4987",
+      "N4988",
+      "N4989",
+      "N4990",
+      "N4991",
+      "N4992",
+      "N4993",
+      "N4994",
+      "N4995",
+      "N4996",
+      "N4997",
+      "N4998",
+      "N4999",
+      "N5000"
+    ],
+    "path_cost": 56.22859999999999,
+    "nodes_generated": 4546,
+    "nodes_expanded": 4000,
+    "max_frontier_size": 40,
+    "running_time": 2.5819824999780394,
+    "seed": 49,
+    "population_size": 40,
+    "generations": 100,
+    "crossover_rate": 0.8,
+    "mutation_rate": 0.2,
+    "elitism": 2,
+    "tournament_size": 3,
+    "generation_history": [
+      {
+        "generation": 0,
+        "best_cost": 59.200099999999985,
+        "average_cost": 61.9167425,
+        "worst_cost": 65.50730000000001
+      },
+      {
+        "generation": 1,
+        "best_cost": 59.200099999999985,
+        "average_cost": 60.90691999999999,
+        "worst_cost": 62.3572
+      },
+      {
+        "generation": 2,
+        "best_cost": 59.200099999999985,
+        "average_cost": 60.36025249999999,
+        "worst_cost": 63.61639999999999
+      },
+      {
+        "generation": 3,
+        "best_cost": 58.777999999999984,
+        "average_cost": 60.04564999999999,
+        "worst_cost": 63.15
+      },
+      {
+        "generation": 4,
+        "best_cost": 58.777999999999984,
+        "average_cost": 59.64651999999999,
+        "worst_cost": 61.59199999999999
+      },
+      {
+        "generation": 5,
+        "best_cost": 58.777999999999984,
+        "average_cost": 59.332759999999986,
+        "worst_cost": 62.36870000000001
+      },
+      {
+        "generation": 6,
+        "best_cost": 58.222899999999974,
+        "average_cost": 59.201239999999984,
+        "worst_cost": 61.838699999999996
+      },
+      {
+        "generation": 7,
+        "best_cost": 58.205199999999984,
+        "average_cost": 59.13387499999999,
+        "worst_cost": 63.45369999999999
+      },
+      {
+        "generation": 8,
+        "best_cost": 58.13409999999998,
+        "average_cost": 58.82300999999999,
+        "worst_cost": 61.31159999999998
+      },
+      {
+        "generation": 9,
+        "best_cost": 58.104199999999985,
+        "average_cost": 58.72609999999999,
+        "worst_cost": 62.098099999999995
+      },
+      {
+        "generation": 10,
+        "best_cost": 57.947999999999986,
+        "average_cost": 58.53629499999998,
+        "worst_cost": 61.857000000000006
+      },
+      {
+        "generation": 11,
+        "best_cost": 57.81899999999998,
+        "average_cost": 58.26683999999998,
+        "worst_cost": 60.29619999999999
+      },
+      {
+        "generation": 12,
+        "best_cost": 57.81899999999998,
+        "average_cost": 58.32560249999998,
+        "worst_cost": 62.97719999999999
+      },
+      {
+        "generation": 13,
+        "best_cost": 57.64949999999998,
+        "average_cost": 58.06233749999998,
+        "worst_cost": 60.91509999999999
+      },
+      {
+        "generation": 14,
+        "best_cost": 57.36989999999998,
+        "average_cost": 58.261974999999985,
+        "worst_cost": 62.839800000000004
+      },
+      {
+        "generation": 15,
+        "best_cost": 57.24559999999999,
+        "average_cost": 58.13994249999998,
+        "worst_cost": 62.366499999999995
+      },
+      {
+        "generation": 16,
+        "best_cost": 57.24559999999999,
+        "average_cost": 58.081057499999986,
+        "worst_cost": 61.36379999999999
+      },
+      {
+        "generation": 17,
+        "best_cost": 57.24559999999999,
+        "average_cost": 58.032209999999985,
+        "worst_cost": 63.44539999999997
+      },
+      {
+        "generation": 18,
+        "best_cost": 57.07139999999999,
+        "average_cost": 57.80334749999999,
+        "worst_cost": 65.23910000000001
+      },
+      {
+        "generation": 19,
+        "best_cost": 57.07139999999999,
+        "average_cost": 57.407809999999984,
+        "worst_cost": 62.49439999999998
+      },
+      {
+        "generation": 20,
+        "best_cost": 57.07139999999999,
+        "average_cost": 57.60329749999998,
+        "worst_cost": 61.753999999999984
+      },
+      {
+        "generation": 21,
+        "best_cost": 56.981199999999994,
+        "average_cost": 57.39846999999999,
+        "worst_cost": 59.864099999999986
+      },
+      {
+        "generation": 22,
+        "best_cost": 56.981199999999994,
+        "average_cost": 57.404477499999985,
+        "worst_cost": 60.2695
+      },
+      {
+        "generation": 23,
+        "best_cost": 56.981199999999994,
+        "average_cost": 57.428937499999996,
+        "worst_cost": 62.59449999999999
+      },
+      {
+        "generation": 24,
+        "best_cost": 56.981199999999994,
+        "average_cost": 57.47520999999999,
+        "worst_cost": 62.3457
+      },
+      {
+        "generation": 25,
+        "best_cost": 56.981199999999994,
+        "average_cost": 57.457544999999996,
+        "worst_cost": 62.1423
+      },
+      {
+        "generation": 26,
+        "best_cost": 56.981199999999994,
+        "average_cost": 57.20353499999999,
+        "worst_cost": 59.79589999999998
+      },
+      {
+        "generation": 27,
+        "best_cost": 56.981199999999994,
+        "average_cost": 57.43007499999999,
+        "worst_cost": 61.60269999999996
+      },
+      {
+        "generation": 28,
+        "best_cost": 56.981199999999994,
+        "average_cost": 57.53189249999999,
+        "worst_cost": 62.694399999999995
+      },
+      {
+        "generation": 29,
+        "best_cost": 56.981199999999994,
+        "average_cost": 57.69758999999999,
+        "worst_cost": 62.43439999999999
+      },
+      {
+        "generation": 30,
+        "best_cost": 56.981199999999994,
+        "average_cost": 57.38189,
+        "worst_cost": 60.9946
+      },
+      {
+        "generation": 31,
+        "best_cost": 56.981199999999994,
+        "average_cost": 57.70280499999999,
+        "worst_cost": 62.651
+      },
+      {
+        "generation": 32,
+        "best_cost": 56.981199999999994,
+        "average_cost": 57.122587499999995,
+        "worst_cost": 60.2348
+      },
+      {
+        "generation": 33,
+        "best_cost": 56.981199999999994,
+        "average_cost": 57.547115,
+        "worst_cost": 61.63279999999998
+      },
+      {
+        "generation": 34,
+        "best_cost": 56.981199999999994,
+        "average_cost": 57.620354999999996,
+        "worst_cost": 62.8409
+      },
+      {
+        "generation": 35,
+        "best_cost": 56.981199999999994,
+        "average_cost": 57.49709499999999,
+        "worst_cost": 63.31059999999997
+      },
+      {
+        "generation": 36,
+        "best_cost": 56.73579999999999,
+        "average_cost": 57.468225,
+        "worst_cost": 63.00249999999999
+      },
+      {
+        "generation": 37,
+        "best_cost": 56.73579999999999,
+        "average_cost": 57.54621249999999,
+        "worst_cost": 61.5297
+      },
+      {
+        "generation": 38,
+        "best_cost": 56.73579999999999,
+        "average_cost": 57.58448249999999,
+        "worst_cost": 63.065000000000005
+      },
+      {
+        "generation": 39,
+        "best_cost": 56.73579999999999,
+        "average_cost": 57.143559999999994,
+        "worst_cost": 61.4104
+      },
+      {
+        "generation": 40,
+        "best_cost": 56.62319999999999,
+        "average_cost": 57.20890999999999,
+        "worst_cost": 61.53039999999999
+      },
+      {
+        "generation": 41,
+        "best_cost": 56.62319999999999,
+        "average_cost": 56.998592499999994,
+        "worst_cost": 61.439
+      },
+      {
+        "generation": 42,
+        "best_cost": 56.62319999999999,
+        "average_cost": 57.26495999999999,
+        "worst_cost": 63.15160000000001
+      },
+      {
+        "generation": 43,
+        "best_cost": 56.62319999999999,
+        "average_cost": 56.921244999999985,
+        "worst_cost": 59.30719999999997
+      },
+      {
+        "generation": 44,
+        "best_cost": 56.62319999999999,
+        "average_cost": 57.046137499999986,
+        "worst_cost": 61.93080000000001
+      },
+      {
+        "generation": 45,
+        "best_cost": 56.62319999999999,
+        "average_cost": 57.18942249999999,
+        "worst_cost": 60.33669999999997
+      },
+      {
+        "generation": 46,
+        "best_cost": 56.62319999999999,
+        "average_cost": 57.000577499999984,
+        "worst_cost": 61.61669999999999
+      },
+      {
+        "generation": 47,
+        "best_cost": 56.62319999999999,
+        "average_cost": 57.23107749999999,
+        "worst_cost": 62.881700000000016
+      },
+      {
+        "generation": 48,
+        "best_cost": 56.62319999999999,
+        "average_cost": 57.063042499999995,
+        "worst_cost": 61.222199999999994
+      },
+      {
+        "generation": 49,
+        "best_cost": 56.62319999999999,
+        "average_cost": 56.73140249999999,
+        "worst_cost": 59.54899999999997
+      },
+      {
+        "generation": 50,
+        "best_cost": 56.62319999999999,
+        "average_cost": 57.12357999999999,
+        "worst_cost": 62.709799999999994
+      },
+      {
+        "generation": 51,
+        "best_cost": 56.62319999999999,
+        "average_cost": 56.785997499999986,
+        "worst_cost": 60.29759999999997
+      },
+      {
+        "generation": 52,
+        "best_cost": 56.62319999999999,
+        "average_cost": 57.22495999999999,
+        "worst_cost": 61.286300000000004
+      },
+      {
+        "generation": 53,
+        "best_cost": 56.62319999999999,
+        "average_cost": 57.16382999999998,
+        "worst_cost": 62.477799999999995
+      },
+      {
+        "generation": 54,
+        "best_cost": 56.62319999999999,
+        "average_cost": 56.807844999999986,
+        "worst_cost": 59.542899999999996
+      },
+      {
+        "generation": 55,
+        "best_cost": 56.62319999999999,
+        "average_cost": 57.01554749999999,
+        "worst_cost": 62.473799999999976
+      },
+      {
+        "generation": 56,
+        "best_cost": 56.442299999999996,
+        "average_cost": 56.99938249999999,
+        "worst_cost": 62.7794
+      },
+      {
+        "generation": 57,
+        "best_cost": 56.442299999999996,
+        "average_cost": 56.77890499999999,
+        "worst_cost": 61.0332
+      },
+      {
+        "generation": 58,
+        "best_cost": 56.442299999999996,
+        "average_cost": 57.11520499999999,
+        "worst_cost": 62.980499999999985
+      },
+      {
+        "generation": 59,
+        "best_cost": 56.442299999999996,
+        "average_cost": 56.67833999999999,
+        "worst_cost": 58.81419999999998
+      },
+      {
+        "generation": 60,
+        "best_cost": 56.442299999999996,
+        "average_cost": 56.8922775,
+        "worst_cost": 62.204699999999995
+      },
+      {
+        "generation": 61,
+        "best_cost": 56.442299999999996,
+        "average_cost": 56.8251175,
+        "worst_cost": 61.46880000000001
+      },
+      {
+        "generation": 62,
+        "best_cost": 56.442299999999996,
+        "average_cost": 56.93923749999999,
+        "worst_cost": 63.44379999999999
+      },
+      {
+        "generation": 63,
+        "best_cost": 56.442299999999996,
+        "average_cost": 57.01143,
+        "worst_cost": 61.5708
+      },
+      {
+        "generation": 64,
+        "best_cost": 56.442299999999996,
+        "average_cost": 57.055477499999995,
+        "worst_cost": 63.53639999999998
+      },
+      {
+        "generation": 65,
+        "best_cost": 56.442299999999996,
+        "average_cost": 56.85101249999999,
+        "worst_cost": 62.450999999999986
+      },
+      {
+        "generation": 66,
+        "best_cost": 56.442299999999996,
+        "average_cost": 56.89873,
+        "worst_cost": 60.41900000000002
+      },
+      {
+        "generation": 67,
+        "best_cost": 56.442299999999996,
+        "average_cost": 56.961007499999994,
+        "worst_cost": 62.63539999999998
+      },
+      {
+        "generation": 68,
+        "best_cost": 56.442299999999996,
+        "average_cost": 56.5743575,
+        "worst_cost": 61.7246
+      },
+      {
+        "generation": 69,
+        "best_cost": 56.442299999999996,
+        "average_cost": 56.686099999999996,
+        "worst_cost": 60.8915
+      },
+      {
+        "generation": 70,
+        "best_cost": 56.442299999999996,
+        "average_cost": 56.9813625,
+        "worst_cost": 60.32309999999999
+      },
+      {
+        "generation": 71,
+        "best_cost": 56.442299999999996,
+        "average_cost": 57.43666999999999,
+        "worst_cost": 63.51069999999999
+      },
+      {
+        "generation": 72,
+        "best_cost": 56.442299999999996,
+        "average_cost": 56.96273749999999,
+        "worst_cost": 63.3931
+      },
+      {
+        "generation": 73,
+        "best_cost": 56.442299999999996,
+        "average_cost": 56.7868925,
+        "worst_cost": 60.67669999999999
+      },
+      {
+        "generation": 74,
+        "best_cost": 56.442299999999996,
+        "average_cost": 56.6217,
+        "worst_cost": 60.880599999999994
+      },
+      {
+        "generation": 75,
+        "best_cost": 56.442299999999996,
+        "average_cost": 56.66101749999999,
+        "worst_cost": 62.2399
+      },
+      {
+        "generation": 76,
+        "best_cost": 56.442299999999996,
+        "average_cost": 56.98360749999999,
+        "worst_cost": 61.9973
+      },
+      {
+        "generation": 77,
+        "best_cost": 56.442299999999996,
+        "average_cost": 56.895315,
+        "worst_cost": 61.23539999999999
+      },
+      {
+        "generation": 78,
+        "best_cost": 56.442299999999996,
+        "average_cost": 56.8682325,
+        "worst_cost": 61.1625
+      },
+      {
+        "generation": 79,
+        "best_cost": 56.442299999999996,
+        "average_cost": 56.96716249999999,
+        "worst_cost": 63.43819999999999
+      },
+      {
+        "generation": 80,
+        "best_cost": 56.442299999999996,
+        "average_cost": 56.977284999999995,
+        "worst_cost": 60.2317
+      },
+      {
+        "generation": 81,
+        "best_cost": 56.23369999999999,
+        "average_cost": 56.5195375,
+        "worst_cost": 58.93579999999999
+      },
+      {
+        "generation": 82,
+        "best_cost": 56.23369999999999,
+        "average_cost": 56.910032499999986,
+        "worst_cost": 61.62649999999997
+      },
+      {
+        "generation": 83,
+        "best_cost": 56.23369999999999,
+        "average_cost": 57.079759999999986,
+        "worst_cost": 63.02849999999999
+      },
+      {
+        "generation": 84,
+        "best_cost": 56.23369999999999,
+        "average_cost": 57.15492999999999,
+        "worst_cost": 64.02199999999999
+      },
+      {
+        "generation": 85,
+        "best_cost": 56.23369999999999,
+        "average_cost": 56.9553775,
+        "worst_cost": 62.353499999999976
+      },
+      {
+        "generation": 86,
+        "best_cost": 56.23369999999999,
+        "average_cost": 56.99314,
+        "worst_cost": 61.8229
+      },
+      {
+        "generation": 87,
+        "best_cost": 56.22859999999999,
+        "average_cost": 56.851592499999995,
+        "worst_cost": 61.89050000000001
+      },
+      {
+        "generation": 88,
+        "best_cost": 56.22859999999999,
+        "average_cost": 56.56970249999999,
+        "worst_cost": 63.11000000000001
+      },
+      {
+        "generation": 89,
+        "best_cost": 56.22859999999999,
+        "average_cost": 56.68312249999999,
+        "worst_cost": 60.238700000000016
+      },
+      {
+        "generation": 90,
+        "best_cost": 56.22859999999999,
+        "average_cost": 57.09600499999999,
+        "worst_cost": 62.99570000000001
+      },
+      {
+        "generation": 91,
+        "best_cost": 56.22859999999999,
+        "average_cost": 56.393805,
+        "worst_cost": 58.93669999999998
+      },
+      {
+        "generation": 92,
+        "best_cost": 56.22859999999999,
+        "average_cost": 56.52055499999999,
+        "worst_cost": 59.840399999999995
+      },
+      {
+        "generation": 93,
+        "best_cost": 56.22859999999999,
+        "average_cost": 57.0292025,
+        "worst_cost": 63.830499999999994
+      },
+      {
+        "generation": 94,
+        "best_cost": 56.22859999999999,
+        "average_cost": 56.91363749999999,
+        "worst_cost": 61.41719999999999
+      },
+      {
+        "generation": 95,
+        "best_cost": 56.22859999999999,
+        "average_cost": 56.626365,
+        "worst_cost": 60.64079999999999
+      },
+      {
+        "generation": 96,
+        "best_cost": 56.22859999999999,
+        "average_cost": 56.64349,
+        "worst_cost": 60.365199999999994
+      },
+      {
+        "generation": 97,
+        "best_cost": 56.22859999999999,
+        "average_cost": 56.517194999999994,
+        "worst_cost": 61.03589999999998
+      },
+      {
+        "generation": 98,
+        "best_cost": 56.22859999999999,
+        "average_cost": 56.720175,
+        "worst_cost": 64.34289999999999
+      },
+      {
+        "generation": 99,
+        "best_cost": 56.22859999999999,
+        "average_cost": 56.629302499999994,
+        "worst_cost": 62.2078
+      }
+    ],
+    "best_cost": 56.22859999999999,
+    "average_final_cost": 56.629302499999994,
+    "worst_final_cost": 62.2078,
+    "run": 8,
+    "start": "N0001",
+    "goal": "N5000"
+  },
+  {
+    "algorithm": "Genetic Algorithm",
+    "found": true,
+    "path": [
+      "N0001",
+      "N0101",
+      "N0201",
+      "N0301",
+      "N0302",
+      "N0303",
+      "N0304",
+      "N0305",
+      "N0405",
+      "N0505",
+      "N0506",
+      "N0606",
+      "N0706",
+      "N0707",
+      "N0708",
+      "N0808",
+      "N0809",
+      "N0810",
+      "N0811",
+      "N0812",
+      "N0912",
+      "N1012",
+      "N1013",
+      "N1113",
+      "N1213",
+      "N1313",
+      "N1314",
+      "N1315",
+      "N1415",
+      "N1416",
+      "N1417",
+      "N1418",
+      "N1419",
+      "N1519",
+      "N1619",
+      "N1719",
+      "N1819",
+      "N1919",
+      "N1920",
+      "N1921",
+      "N1922",
+      "N2022",
+      "N2023",
+      "N2024",
+      "N2124",
+      "N2224",
+      "N2324",
+      "N2424",
+      "N2425",
+      "N2426",
+      "N2526",
+      "N2626",
+      "N2627",
+      "N2628",
+      "N2728",
+      "N2828",
+      "N2829",
+      "N2929",
+      "N2930",
+      "N3030",
+      "N3130",
+      "N3131",
+      "N3132",
+      "N3232",
+      "N3332",
+      "N3432",
+      "N3532",
+      "N3632",
+      "N3633",
+      "N3634",
+      "N3734",
+      "N3735",
+      "N3835",
+      "N3935",
+      "N4035",
+      "N4036",
+      "N4136",
+      "N4137",
+      "N4138",
+      "N4238",
+      "N4239",
+      "N4339",
+      "N4340",
+      "N4440",
+      "N4540",
+      "N4541",
+      "N4641",
+      "N4642",
+      "N4742",
+      "N4743",
+      "N4843",
+      "N4844",
+      "N4944",
+      "N4945",
+      "N4946",
+      "N4947",
+      "N4948",
+      "N4949",
+      "N4950",
+      "N4951",
+      "N4952",
+      "N4953",
+      "N4954",
+      "N4955",
+      "N4956",
+      "N4957",
+      "N4958",
+      "N4959",
+      "N4960",
+      "N4961",
+      "N4962",
+      "N4963",
+      "N4964",
+      "N4965",
+      "N4966",
+      "N4967",
+      "N4968",
+      "N4969",
+      "N4970",
+      "N4971",
+      "N4972",
+      "N4973",
+      "N4974",
+      "N4975",
+      "N4976",
+      "N4977",
+      "N4978",
+      "N4979",
+      "N4980",
+      "N4981",
+      "N4982",
+      "N4983",
+      "N4984",
+      "N4985",
+      "N4986",
+      "N4987",
+      "N4988",
+      "N4989",
+      "N4990",
+      "N4991",
+      "N4992",
+      "N4993",
+      "N4994",
+      "N4995",
+      "N4996",
+      "N4997",
+      "N4998",
+      "N4999",
+      "N5000"
+    ],
+    "path_cost": 56.58849999999999,
+    "nodes_generated": 4543,
+    "nodes_expanded": 4000,
+    "max_frontier_size": 40,
+    "running_time": 2.4023136000032537,
+    "seed": 50,
+    "population_size": 40,
+    "generations": 100,
+    "crossover_rate": 0.8,
+    "mutation_rate": 0.2,
+    "elitism": 2,
+    "tournament_size": 3,
+    "generation_history": [
+      {
+        "generation": 0,
+        "best_cost": 59.66609999999999,
+        "average_cost": 62.50559249999999,
+        "worst_cost": 65.13519999999997
+      },
+      {
+        "generation": 1,
+        "best_cost": 59.66609999999999,
+        "average_cost": 61.08314999999999,
+        "worst_cost": 63.9849
+      },
+      {
+        "generation": 2,
+        "best_cost": 59.491899999999994,
+        "average_cost": 60.5926975,
+        "worst_cost": 63.6808
+      },
+      {
+        "generation": 3,
+        "best_cost": 58.68749999999999,
+        "average_cost": 60.03259999999999,
+        "worst_cost": 62.667300000000004
+      },
+      {
+        "generation": 4,
+        "best_cost": 58.68749999999999,
+        "average_cost": 59.86377749999999,
+        "worst_cost": 61.92640000000001
+      },
+      {
+        "generation": 5,
+        "best_cost": 58.68749999999999,
+        "average_cost": 59.643822499999985,
+        "worst_cost": 63.11629999999999
+      },
+      {
+        "generation": 6,
+        "best_cost": 58.5871,
+        "average_cost": 59.21498499999999,
+        "worst_cost": 61.146499999999996
+      },
+      {
+        "generation": 7,
+        "best_cost": 57.9171,
+        "average_cost": 58.95550999999999,
+        "worst_cost": 62.90370000000001
+      },
+      {
+        "generation": 8,
+        "best_cost": 57.9171,
+        "average_cost": 58.802237500000004,
+        "worst_cost": 62.0307
+      },
+      {
+        "generation": 9,
+        "best_cost": 57.9171,
+        "average_cost": 58.8572375,
+        "worst_cost": 62.71039999999997
+      },
+      {
+        "generation": 10,
+        "best_cost": 57.9171,
+        "average_cost": 58.36409999999999,
+        "worst_cost": 61.734199999999994
+      },
+      {
+        "generation": 11,
+        "best_cost": 57.9171,
+        "average_cost": 58.375325,
+        "worst_cost": 60.94879999999997
+      },
+      {
+        "generation": 12,
+        "best_cost": 57.9171,
+        "average_cost": 58.329215,
+        "worst_cost": 61.90580000000002
+      },
+      {
+        "generation": 13,
+        "best_cost": 57.9171,
+        "average_cost": 58.20278999999999,
+        "worst_cost": 60.72400000000001
+      },
+      {
+        "generation": 14,
+        "best_cost": 57.9171,
+        "average_cost": 58.2629975,
+        "worst_cost": 61.645100000000006
+      },
+      {
+        "generation": 15,
+        "best_cost": 57.9171,
+        "average_cost": 58.1998075,
+        "worst_cost": 61.2373
+      },
+      {
+        "generation": 16,
+        "best_cost": 57.9171,
+        "average_cost": 58.0795725,
+        "worst_cost": 60.41079999999997
+      },
+      {
+        "generation": 17,
+        "best_cost": 57.689299999999996,
+        "average_cost": 58.1928875,
+        "worst_cost": 62.1624
+      },
+      {
+        "generation": 18,
+        "best_cost": 57.689299999999996,
+        "average_cost": 58.3331325,
+        "worst_cost": 61.25479999999997
+      },
+      {
+        "generation": 19,
+        "best_cost": 57.689299999999996,
+        "average_cost": 57.999964999999996,
+        "worst_cost": 60.75519999999998
+      },
+      {
+        "generation": 20,
+        "best_cost": 57.6372,
+        "average_cost": 58.0056125,
+        "worst_cost": 62.891600000000004
+      },
+      {
+        "generation": 21,
+        "best_cost": 57.4094,
+        "average_cost": 58.13231999999999,
+        "worst_cost": 61.50050000000001
+      },
+      {
+        "generation": 22,
+        "best_cost": 57.4094,
+        "average_cost": 58.0799775,
+        "worst_cost": 62.78079999999998
+      },
+      {
+        "generation": 23,
+        "best_cost": 57.32909999999999,
+        "average_cost": 57.89047999999999,
+        "worst_cost": 63.29049999999999
+      },
+      {
+        "generation": 24,
+        "best_cost": 57.32909999999999,
+        "average_cost": 57.806777499999995,
+        "worst_cost": 61.72620000000001
+      },
+      {
+        "generation": 25,
+        "best_cost": 57.3199,
+        "average_cost": 57.71948999999999,
+        "worst_cost": 61.00569999999998
+      },
+      {
+        "generation": 26,
+        "best_cost": 57.3199,
+        "average_cost": 57.675577499999996,
+        "worst_cost": 60.472499999999975
+      },
+      {
+        "generation": 27,
+        "best_cost": 57.3199,
+        "average_cost": 57.68127249999999,
+        "worst_cost": 62.65559999999997
+      },
+      {
+        "generation": 28,
+        "best_cost": 57.23959999999999,
+        "average_cost": 57.628182499999994,
+        "worst_cost": 61.27209999999999
+      },
+      {
+        "generation": 29,
+        "best_cost": 57.23959999999999,
+        "average_cost": 57.60177749999999,
+        "worst_cost": 62.44549999999999
+      },
+      {
+        "generation": 30,
+        "best_cost": 57.23959999999999,
+        "average_cost": 57.558139999999995,
+        "worst_cost": 61.97260000000001
+      },
+      {
+        "generation": 31,
+        "best_cost": 57.23959999999999,
+        "average_cost": 57.54265999999999,
+        "worst_cost": 61.86539999999999
+      },
+      {
+        "generation": 32,
+        "best_cost": 57.23959999999999,
+        "average_cost": 57.795467499999994,
+        "worst_cost": 61.9954
+      },
+      {
+        "generation": 33,
+        "best_cost": 57.23959999999999,
+        "average_cost": 57.56717249999999,
+        "worst_cost": 62.0739
+      },
+      {
+        "generation": 34,
+        "best_cost": 57.23959999999999,
+        "average_cost": 57.58786499999999,
+        "worst_cost": 59.94220000000001
+      },
+      {
+        "generation": 35,
+        "best_cost": 57.23959999999999,
+        "average_cost": 57.52901749999999,
+        "worst_cost": 59.745499999999986
+      },
+      {
+        "generation": 36,
+        "best_cost": 57.23959999999999,
+        "average_cost": 57.41891,
+        "worst_cost": 61.0011
+      },
+      {
+        "generation": 37,
+        "best_cost": 57.23959999999999,
+        "average_cost": 57.65904999999999,
+        "worst_cost": 61.552299999999995
+      },
+      {
+        "generation": 38,
+        "best_cost": 57.072399999999995,
+        "average_cost": 57.804447499999995,
+        "worst_cost": 63.16689999999998
+      },
+      {
+        "generation": 39,
+        "best_cost": 57.072399999999995,
+        "average_cost": 57.49798499999999,
+        "worst_cost": 60.562900000000006
+      },
+      {
+        "generation": 40,
+        "best_cost": 57.072399999999995,
+        "average_cost": 57.71313249999999,
+        "worst_cost": 63.730399999999996
+      },
+      {
+        "generation": 41,
+        "best_cost": 57.072399999999995,
+        "average_cost": 57.380917499999995,
+        "worst_cost": 62.0777
+      },
+      {
+        "generation": 42,
+        "best_cost": 57.072399999999995,
+        "average_cost": 57.64358749999999,
+        "worst_cost": 63.55240000000001
+      },
+      {
+        "generation": 43,
+        "best_cost": 57.072399999999995,
+        "average_cost": 57.58520749999999,
+        "worst_cost": 60.64220000000001
+      },
+      {
+        "generation": 44,
+        "best_cost": 57.072399999999995,
+        "average_cost": 57.33566,
+        "worst_cost": 60.16240000000003
+      },
+      {
+        "generation": 45,
+        "best_cost": 57.06249999999999,
+        "average_cost": 57.414829999999995,
+        "worst_cost": 59.87969999999998
+      },
+      {
+        "generation": 46,
+        "best_cost": 57.06249999999999,
+        "average_cost": 57.32778999999999,
+        "worst_cost": 61.54989999999999
+      },
+      {
+        "generation": 47,
+        "best_cost": 57.06249999999999,
+        "average_cost": 57.22841749999999,
+        "worst_cost": 60.140599999999985
+      },
+      {
+        "generation": 48,
+        "best_cost": 57.004799999999996,
+        "average_cost": 57.39910749999999,
+        "worst_cost": 60.517
+      },
+      {
+        "generation": 49,
+        "best_cost": 57.004799999999996,
+        "average_cost": 57.295755,
+        "worst_cost": 59.740199999999994
+      },
+      {
+        "generation": 50,
+        "best_cost": 57.004799999999996,
+        "average_cost": 57.55772249999999,
+        "worst_cost": 61.58859999999999
+      },
+      {
+        "generation": 51,
+        "best_cost": 57.004799999999996,
+        "average_cost": 57.440144999999994,
+        "worst_cost": 62.33609999999998
+      },
+      {
+        "generation": 52,
+        "best_cost": 57.004799999999996,
+        "average_cost": 57.363077499999996,
+        "worst_cost": 61.70119999999998
+      },
+      {
+        "generation": 53,
+        "best_cost": 57.004799999999996,
+        "average_cost": 57.03702,
+        "worst_cost": 57.99839999999998
+      },
+      {
+        "generation": 54,
+        "best_cost": 57.004799999999996,
+        "average_cost": 57.47415249999999,
+        "worst_cost": 64.94299999999998
+      },
+      {
+        "generation": 55,
+        "best_cost": 56.84319999999999,
+        "average_cost": 57.10414999999999,
+        "worst_cost": 59.210799999999985
+      },
+      {
+        "generation": 56,
+        "best_cost": 56.84319999999999,
+        "average_cost": 57.25938,
+        "worst_cost": 63.6612
+      },
+      {
+        "generation": 57,
+        "best_cost": 56.84319999999999,
+        "average_cost": 57.371174999999994,
+        "worst_cost": 61.21189999999999
+      },
+      {
+        "generation": 58,
+        "best_cost": 56.84319999999999,
+        "average_cost": 57.00387749999999,
+        "worst_cost": 60.17079999999998
+      },
+      {
+        "generation": 59,
+        "best_cost": 56.7493,
+        "average_cost": 57.74017249999999,
+        "worst_cost": 63.262999999999984
+      },
+      {
+        "generation": 60,
+        "best_cost": 56.7493,
+        "average_cost": 57.229722499999994,
+        "worst_cost": 62.02859999999999
+      },
+      {
+        "generation": 61,
+        "best_cost": 56.7493,
+        "average_cost": 57.10540249999999,
+        "worst_cost": 59.913399999999974
+      },
+      {
+        "generation": 62,
+        "best_cost": 56.7493,
+        "average_cost": 56.9979875,
+        "worst_cost": 59.52370000000003
+      },
+      {
+        "generation": 63,
+        "best_cost": 56.7493,
+        "average_cost": 57.22480499999999,
+        "worst_cost": 60.519
+      },
+      {
+        "generation": 64,
+        "best_cost": 56.58849999999999,
+        "average_cost": 57.20237999999999,
+        "worst_cost": 60.9668
+      },
+      {
+        "generation": 65,
+        "best_cost": 56.58849999999999,
+        "average_cost": 57.39827499999999,
+        "worst_cost": 62.00230000000001
+      },
+      {
+        "generation": 66,
+        "best_cost": 56.58849999999999,
+        "average_cost": 57.1708675,
+        "worst_cost": 61.726499999999994
+      },
+      {
+        "generation": 67,
+        "best_cost": 56.58849999999999,
+        "average_cost": 56.879164999999986,
+        "worst_cost": 58.67709999999999
+      },
+      {
+        "generation": 68,
+        "best_cost": 56.58849999999999,
+        "average_cost": 56.99269999999999,
+        "worst_cost": 61.98829999999999
+      },
+      {
+        "generation": 69,
+        "best_cost": 56.58849999999999,
+        "average_cost": 56.66273249999999,
+        "worst_cost": 57.80639999999999
+      },
+      {
+        "generation": 70,
+        "best_cost": 56.58849999999999,
+        "average_cost": 57.03903499999999,
+        "worst_cost": 61.88509999999999
+      },
+      {
+        "generation": 71,
+        "best_cost": 56.58849999999999,
+        "average_cost": 56.878534999999985,
+        "worst_cost": 59.72129999999998
+      },
+      {
+        "generation": 72,
+        "best_cost": 56.58849999999999,
+        "average_cost": 56.92256249999999,
+        "worst_cost": 60.46009999999999
+      },
+      {
+        "generation": 73,
+        "best_cost": 56.58849999999999,
+        "average_cost": 56.957289999999986,
+        "worst_cost": 60.779999999999994
+      },
+      {
+        "generation": 74,
+        "best_cost": 56.58849999999999,
+        "average_cost": 56.863767499999994,
+        "worst_cost": 61.61589999999999
+      },
+      {
+        "generation": 75,
+        "best_cost": 56.58849999999999,
+        "average_cost": 56.712594999999986,
+        "worst_cost": 59.8978
+      },
+      {
+        "generation": 76,
+        "best_cost": 56.58849999999999,
+        "average_cost": 57.00386499999998,
+        "worst_cost": 61.01629999999998
+      },
+      {
+        "generation": 77,
+        "best_cost": 56.58849999999999,
+        "average_cost": 57.114814999999986,
+        "worst_cost": 63.64119999999998
+      },
+      {
+        "generation": 78,
+        "best_cost": 56.58849999999999,
+        "average_cost": 56.79542499999999,
+        "worst_cost": 60.9329
+      },
+      {
+        "generation": 79,
+        "best_cost": 56.58849999999999,
+        "average_cost": 56.66213999999999,
+        "worst_cost": 57.949999999999996
+      },
+      {
+        "generation": 80,
+        "best_cost": 56.58849999999999,
+        "average_cost": 56.65325999999999,
+        "worst_cost": 57.8439
+      },
+      {
+        "generation": 81,
+        "best_cost": 56.58849999999999,
+        "average_cost": 56.80784999999999,
+        "worst_cost": 60.14549999999999
+      },
+      {
+        "generation": 82,
+        "best_cost": 56.58849999999999,
+        "average_cost": 56.95065749999999,
+        "worst_cost": 60.8593
+      },
+      {
+        "generation": 83,
+        "best_cost": 56.58849999999999,
+        "average_cost": 56.83555749999999,
+        "worst_cost": 61.554899999999996
+      },
+      {
+        "generation": 84,
+        "best_cost": 56.58849999999999,
+        "average_cost": 57.0055225,
+        "worst_cost": 61.7314
+      },
+      {
+        "generation": 85,
+        "best_cost": 56.58849999999999,
+        "average_cost": 56.71567749999999,
+        "worst_cost": 58.52689999999999
+      },
+      {
+        "generation": 86,
+        "best_cost": 56.58849999999999,
+        "average_cost": 57.12463749999999,
+        "worst_cost": 62.6658
+      },
+      {
+        "generation": 87,
+        "best_cost": 56.58849999999999,
+        "average_cost": 57.18533749999999,
+        "worst_cost": 62.93019999999998
+      },
+      {
+        "generation": 88,
+        "best_cost": 56.58849999999999,
+        "average_cost": 57.199364999999986,
+        "worst_cost": 63.765499999999996
+      },
+      {
+        "generation": 89,
+        "best_cost": 56.58849999999999,
+        "average_cost": 57.176932499999985,
+        "worst_cost": 61.9185
+      },
+      {
+        "generation": 90,
+        "best_cost": 56.58849999999999,
+        "average_cost": 57.093062499999995,
+        "worst_cost": 63.852499999999985
+      },
+      {
+        "generation": 91,
+        "best_cost": 56.58849999999999,
+        "average_cost": 56.89055499999999,
+        "worst_cost": 62.04999999999999
+      },
+      {
+        "generation": 92,
+        "best_cost": 56.58849999999999,
+        "average_cost": 57.104609999999994,
+        "worst_cost": 59.63999999999999
+      },
+      {
+        "generation": 93,
+        "best_cost": 56.58849999999999,
+        "average_cost": 57.11468749999999,
+        "worst_cost": 61.413999999999994
+      },
+      {
+        "generation": 94,
+        "best_cost": 56.58849999999999,
+        "average_cost": 57.04254999999999,
+        "worst_cost": 60.811399999999985
+      },
+      {
+        "generation": 95,
+        "best_cost": 56.58849999999999,
+        "average_cost": 57.20098499999999,
+        "worst_cost": 62.28779999999998
+      },
+      {
+        "generation": 96,
+        "best_cost": 56.58849999999999,
+        "average_cost": 57.17630999999999,
+        "worst_cost": 63.8353
+      },
+      {
+        "generation": 97,
+        "best_cost": 56.58849999999999,
+        "average_cost": 56.73319499999999,
+        "worst_cost": 59.3376
+      },
+      {
+        "generation": 98,
+        "best_cost": 56.58849999999999,
+        "average_cost": 56.82744749999999,
+        "worst_cost": 59.04039999999997
+      },
+      {
+        "generation": 99,
+        "best_cost": 56.58849999999999,
+        "average_cost": 57.15912999999999,
+        "worst_cost": 61.461300000000016
+      }
+    ],
+    "best_cost": 56.58849999999999,
+    "average_final_cost": 57.15912999999999,
+    "worst_final_cost": 61.461300000000016,
+    "run": 9,
+    "start": "N0001",
+    "goal": "N5000"
+  },
+  {
+    "algorithm": "Genetic Algorithm",
+    "found": true,
+    "path": [
+      "N0001",
+      "N0101",
+      "N0102",
+      "N0202",
+      "N0203",
+      "N0303",
+      "N0403",
+      "N0503",
+      "N0504",
+      "N0604",
+      "N0704",
+      "N0705",
+      "N0706",
+      "N0806",
+      "N0906",
+      "N1006",
+      "N1007",
+      "N1008",
+      "N1108",
+      "N1109",
+      "N1209",
+      "N1210",
+      "N1310",
+      "N1311",
+      "N1312",
+      "N1313",
+      "N1314",
+      "N1414",
+      "N1514",
+      "N1614",
+      "N1615",
+      "N1715",
+      "N1815",
+      "N1816",
+      "N1916",
+      "N1917",
+      "N1918",
+      "N1919",
+      "N2019",
+      "N2119",
+      "N2219",
+      "N2220",
+      "N2221",
+      "N2222",
+      "N2223",
+      "N2323",
+      "N2423",
+      "N2424",
+      "N2425",
+      "N2426",
+      "N2526",
+      "N2527",
+      "N2528",
+      "N2628",
+      "N2728",
+      "N2828",
+      "N2829",
+      "N2929",
+      "N2930",
+      "N3030",
+      "N3130",
+      "N3131",
+      "N3132",
+      "N3133",
+      "N3233",
+      "N3234",
+      "N3235",
+      "N3236",
+      "N3336",
+      "N3436",
+      "N3437",
+      "N3537",
+      "N3538",
+      "N3638",
+      "N3738",
+      "N3739",
+      "N3740",
+      "N3741",
+      "N3742",
+      "N3743",
+      "N3843",
+      "N3844",
+      "N3944",
+      "N3945",
+      "N3946",
+      "N3947",
+      "N3948",
+      "N4048",
+      "N4148",
+      "N4248",
+      "N4249",
+      "N4349",
+      "N4449",
+      "N4549",
+      "N4550",
+      "N4551",
+      "N4552",
+      "N4553",
+      "N4554",
+      "N4555",
+      "N4556",
+      "N4557",
+      "N4558",
+      "N4559",
+      "N4560",
+      "N4561",
+      "N4661",
+      "N4662",
+      "N4663",
+      "N4664",
+      "N4665",
+      "N4765",
+      "N4766",
+      "N4767",
+      "N4768",
+      "N4868",
+      "N4869",
+      "N4870",
+      "N4871",
+      "N4971",
+      "N4972",
+      "N4973",
+      "N4974",
+      "N4975",
+      "N4976",
+      "N4977",
+      "N4978",
+      "N4979",
+      "N4980",
+      "N4981",
+      "N4982",
+      "N4983",
+      "N4984",
+      "N4985",
+      "N4986",
+      "N4987",
+      "N4988",
+      "N4989",
+      "N4990",
+      "N4991",
+      "N4992",
+      "N4993",
+      "N4994",
+      "N4995",
+      "N4996",
+      "N4997",
+      "N4998",
+      "N4999",
+      "N5000"
+    ],
+    "path_cost": 53.5328,
+    "nodes_generated": 4584,
+    "nodes_expanded": 4000,
+    "max_frontier_size": 40,
+    "running_time": 2.493436800024938,
+    "seed": 51,
+    "population_size": 40,
+    "generations": 100,
+    "crossover_rate": 0.8,
+    "mutation_rate": 0.2,
+    "elitism": 2,
+    "tournament_size": 3,
+    "generation_history": [
+      {
+        "generation": 0,
+        "best_cost": 60.20719999999999,
+        "average_cost": 62.267815,
+        "worst_cost": 64.34599999999998
+      },
+      {
+        "generation": 1,
+        "best_cost": 59.75299999999998,
+        "average_cost": 61.22867749999999,
+        "worst_cost": 63.10569999999998
+      },
+      {
+        "generation": 2,
+        "best_cost": 59.75299999999998,
+        "average_cost": 60.75802749999999,
+        "worst_cost": 63.16849999999999
+      },
+      {
+        "generation": 3,
+        "best_cost": 59.17759999999999,
+        "average_cost": 60.226247499999985,
+        "worst_cost": 62.900200000000005
+      },
+      {
+        "generation": 4,
+        "best_cost": 59.17759999999999,
+        "average_cost": 60.07428499999999,
+        "worst_cost": 62.568300000000015
+      },
+      {
+        "generation": 5,
+        "best_cost": 59.02099999999998,
+        "average_cost": 59.773279999999986,
+        "worst_cost": 61.96599999999997
+      },
+      {
+        "generation": 6,
+        "best_cost": 58.26,
+        "average_cost": 59.53288999999999,
+        "worst_cost": 62.04159999999998
+      },
+      {
+        "generation": 7,
+        "best_cost": 58.26,
+        "average_cost": 59.35828499999999,
+        "worst_cost": 63.544299999999986
+      },
+      {
+        "generation": 8,
+        "best_cost": 58.0914,
+        "average_cost": 58.93617499999999,
+        "worst_cost": 60.3794
+      },
+      {
+        "generation": 9,
+        "best_cost": 58.0914,
+        "average_cost": 58.7132125,
+        "worst_cost": 62.18589999999997
+      },
+      {
+        "generation": 10,
+        "best_cost": 58.0914,
+        "average_cost": 58.372865000000004,
+        "worst_cost": 61.0096
+      },
+      {
+        "generation": 11,
+        "best_cost": 58.0914,
+        "average_cost": 58.36776999999999,
+        "worst_cost": 62.173399999999994
+      },
+      {
+        "generation": 12,
+        "best_cost": 58.0765,
+        "average_cost": 58.2658675,
+        "worst_cost": 60.7981
+      },
+      {
+        "generation": 13,
+        "best_cost": 57.86990000000001,
+        "average_cost": 58.2751475,
+        "worst_cost": 61.06669999999999
+      },
+      {
+        "generation": 14,
+        "best_cost": 57.86990000000001,
+        "average_cost": 58.3513875,
+        "worst_cost": 62.33119999999999
+      },
+      {
+        "generation": 15,
+        "best_cost": 57.86990000000001,
+        "average_cost": 58.321802500000004,
+        "worst_cost": 61.99789999999998
+      },
+      {
+        "generation": 16,
+        "best_cost": 57.3354,
+        "average_cost": 58.41964250000001,
+        "worst_cost": 61.94179999999998
+      },
+      {
+        "generation": 17,
+        "best_cost": 57.3354,
+        "average_cost": 58.296152500000005,
+        "worst_cost": 62.25509999999998
+      },
+      {
+        "generation": 18,
+        "best_cost": 57.116400000000006,
+        "average_cost": 58.379745,
+        "worst_cost": 62.30509999999997
+      },
+      {
+        "generation": 19,
+        "best_cost": 57.116400000000006,
+        "average_cost": 58.40951750000001,
+        "worst_cost": 64.03559999999999
+      },
+      {
+        "generation": 20,
+        "best_cost": 57.116400000000006,
+        "average_cost": 57.59355000000001,
+        "worst_cost": 61.2888
+      },
+      {
+        "generation": 21,
+        "best_cost": 57.116400000000006,
+        "average_cost": 57.22204000000001,
+        "worst_cost": 57.779500000000006
+      },
+      {
+        "generation": 22,
+        "best_cost": 57.116400000000006,
+        "average_cost": 57.25584250000001,
+        "worst_cost": 58.958000000000006
+      },
+      {
+        "generation": 23,
+        "best_cost": 56.896300000000004,
+        "average_cost": 57.344705,
+        "worst_cost": 60.30910000000002
+      },
+      {
+        "generation": 24,
+        "best_cost": 56.0875,
+        "average_cost": 57.32378,
+        "worst_cost": 61.425600000000024
+      },
+      {
+        "generation": 25,
+        "best_cost": 56.0875,
+        "average_cost": 57.42266500000001,
+        "worst_cost": 61.1937
+      },
+      {
+        "generation": 26,
+        "best_cost": 56.0875,
+        "average_cost": 57.342025,
+        "worst_cost": 61.6424
+      },
+      {
+        "generation": 27,
+        "best_cost": 55.8589,
+        "average_cost": 56.9862875,
+        "worst_cost": 61.793699999999994
+      },
+      {
+        "generation": 28,
+        "best_cost": 55.851000000000006,
+        "average_cost": 56.85909,
+        "worst_cost": 61.99779999999999
+      },
+      {
+        "generation": 29,
+        "best_cost": 55.851000000000006,
+        "average_cost": 56.591665,
+        "worst_cost": 64.1088
+      },
+      {
+        "generation": 30,
+        "best_cost": 55.851000000000006,
+        "average_cost": 56.152035,
+        "worst_cost": 59.95590000000001
+      },
+      {
+        "generation": 31,
+        "best_cost": 55.851000000000006,
+        "average_cost": 56.3353375,
+        "worst_cost": 64.60670000000002
+      },
+      {
+        "generation": 32,
+        "best_cost": 55.81420000000001,
+        "average_cost": 56.31049250000001,
+        "worst_cost": 61.5657
+      },
+      {
+        "generation": 33,
+        "best_cost": 55.711999999999996,
+        "average_cost": 56.007220000000004,
+        "worst_cost": 60.241199999999985
+      },
+      {
+        "generation": 34,
+        "best_cost": 55.573,
+        "average_cost": 56.17795000000001,
+        "worst_cost": 61.021599999999985
+      },
+      {
+        "generation": 35,
+        "best_cost": 55.573,
+        "average_cost": 56.200145000000006,
+        "worst_cost": 61.34250000000001
+      },
+      {
+        "generation": 36,
+        "best_cost": 55.573,
+        "average_cost": 56.43114750000001,
+        "worst_cost": 63.6295
+      },
+      {
+        "generation": 37,
+        "best_cost": 55.573,
+        "average_cost": 56.08076,
+        "worst_cost": 62.15959999999999
+      },
+      {
+        "generation": 38,
+        "best_cost": 55.573,
+        "average_cost": 55.9660875,
+        "worst_cost": 59.7661
+      },
+      {
+        "generation": 39,
+        "best_cost": 55.573,
+        "average_cost": 55.962517500000004,
+        "worst_cost": 60.18889999999998
+      },
+      {
+        "generation": 40,
+        "best_cost": 55.573,
+        "average_cost": 55.979075,
+        "worst_cost": 62.32559999999999
+      },
+      {
+        "generation": 41,
+        "best_cost": 55.573,
+        "average_cost": 56.006485,
+        "worst_cost": 61.5888
+      },
+      {
+        "generation": 42,
+        "best_cost": 55.573,
+        "average_cost": 56.554875,
+        "worst_cost": 60.97929999999999
+      },
+      {
+        "generation": 43,
+        "best_cost": 55.532000000000004,
+        "average_cost": 55.9375,
+        "worst_cost": 59.614
+      },
+      {
+        "generation": 44,
+        "best_cost": 55.532000000000004,
+        "average_cost": 56.15580250000001,
+        "worst_cost": 61.29060000000002
+      },
+      {
+        "generation": 45,
+        "best_cost": 55.52140000000001,
+        "average_cost": 55.7416025,
+        "worst_cost": 59.21580000000001
+      },
+      {
+        "generation": 46,
+        "best_cost": 55.52140000000001,
+        "average_cost": 56.27011,
+        "worst_cost": 61.668600000000005
+      },
+      {
+        "generation": 47,
+        "best_cost": 55.52140000000001,
+        "average_cost": 56.0239275,
+        "worst_cost": 60.7884
+      },
+      {
+        "generation": 48,
+        "best_cost": 55.480399999999996,
+        "average_cost": 56.4615175,
+        "worst_cost": 63.81259999999997
+      },
+      {
+        "generation": 49,
+        "best_cost": 55.480399999999996,
+        "average_cost": 56.331432500000005,
+        "worst_cost": 59.5769
+      },
+      {
+        "generation": 50,
+        "best_cost": 55.480399999999996,
+        "average_cost": 56.239275,
+        "worst_cost": 59.87670000000001
+      },
+      {
+        "generation": 51,
+        "best_cost": 55.235400000000006,
+        "average_cost": 56.0435025,
+        "worst_cost": 60.175599999999996
+      },
+      {
+        "generation": 52,
+        "best_cost": 55.2353,
+        "average_cost": 55.569089999999996,
+        "worst_cost": 57.5764
+      },
+      {
+        "generation": 53,
+        "best_cost": 55.2353,
+        "average_cost": 56.0578525,
+        "worst_cost": 62.69309999999998
+      },
+      {
+        "generation": 54,
+        "best_cost": 55.2353,
+        "average_cost": 55.654885,
+        "worst_cost": 60.3774
+      },
+      {
+        "generation": 55,
+        "best_cost": 54.9462,
+        "average_cost": 55.840812500000006,
+        "worst_cost": 60.41209999999999
+      },
+      {
+        "generation": 56,
+        "best_cost": 54.9462,
+        "average_cost": 55.6906375,
+        "worst_cost": 60.74639999999999
+      },
+      {
+        "generation": 57,
+        "best_cost": 54.9462,
+        "average_cost": 55.33064,
+        "worst_cost": 60.049699999999994
+      },
+      {
+        "generation": 58,
+        "best_cost": 54.9462,
+        "average_cost": 55.75890499999999,
+        "worst_cost": 61.8813
+      },
+      {
+        "generation": 59,
+        "best_cost": 54.90519999999999,
+        "average_cost": 55.3323725,
+        "worst_cost": 60.37930000000001
+      },
+      {
+        "generation": 60,
+        "best_cost": 54.72129999999999,
+        "average_cost": 55.48582749999999,
+        "worst_cost": 61.78459999999999
+      },
+      {
+        "generation": 61,
+        "best_cost": 54.680299999999995,
+        "average_cost": 55.04111499999999,
+        "worst_cost": 57.35869999999999
+      },
+      {
+        "generation": 62,
+        "best_cost": 54.27479999999999,
+        "average_cost": 55.451924999999996,
+        "worst_cost": 60.87269999999999
+      },
+      {
+        "generation": 63,
+        "best_cost": 54.27479999999999,
+        "average_cost": 55.04667499999999,
+        "worst_cost": 58.42919999999999
+      },
+      {
+        "generation": 64,
+        "best_cost": 54.27479999999999,
+        "average_cost": 55.078712499999995,
+        "worst_cost": 59.802
+      },
+      {
+        "generation": 65,
+        "best_cost": 54.13039999999999,
+        "average_cost": 54.765499999999996,
+        "worst_cost": 60.8415
+      },
+      {
+        "generation": 66,
+        "best_cost": 54.13039999999999,
+        "average_cost": 54.92972749999999,
+        "worst_cost": 61.844199999999994
+      },
+      {
+        "generation": 67,
+        "best_cost": 54.13039999999999,
+        "average_cost": 55.1913875,
+        "worst_cost": 62.690799999999975
+      },
+      {
+        "generation": 68,
+        "best_cost": 54.13039999999999,
+        "average_cost": 54.67385499999999,
+        "worst_cost": 60.77779999999999
+      },
+      {
+        "generation": 69,
+        "best_cost": 54.08939999999999,
+        "average_cost": 54.57230749999999,
+        "worst_cost": 62.18240000000001
+      },
+      {
+        "generation": 70,
+        "best_cost": 54.08939999999999,
+        "average_cost": 54.36062499999999,
+        "worst_cost": 57.849799999999995
+      },
+      {
+        "generation": 71,
+        "best_cost": 54.0699,
+        "average_cost": 54.52244499999999,
+        "worst_cost": 59.4151
+      },
+      {
+        "generation": 72,
+        "best_cost": 54.0699,
+        "average_cost": 54.3899875,
+        "worst_cost": 57.65279999999999
+      },
+      {
+        "generation": 73,
+        "best_cost": 54.0699,
+        "average_cost": 54.23350999999999,
+        "worst_cost": 57.97249999999999
+      },
+      {
+        "generation": 74,
+        "best_cost": 54.0699,
+        "average_cost": 54.712307499999994,
+        "worst_cost": 59.593799999999995
+      },
+      {
+        "generation": 75,
+        "best_cost": 54.0699,
+        "average_cost": 54.419965000000005,
+        "worst_cost": 61.88970000000001
+      },
+      {
+        "generation": 76,
+        "best_cost": 53.93670000000001,
+        "average_cost": 55.0183625,
+        "worst_cost": 63.2832
+      },
+      {
+        "generation": 77,
+        "best_cost": 53.93670000000001,
+        "average_cost": 54.340435,
+        "worst_cost": 60.081700000000005
+      },
+      {
+        "generation": 78,
+        "best_cost": 53.93670000000001,
+        "average_cost": 54.400220000000004,
+        "worst_cost": 58.8166
+      },
+      {
+        "generation": 79,
+        "best_cost": 53.93670000000001,
+        "average_cost": 54.34041,
+        "worst_cost": 57.95620000000002
+      },
+      {
+        "generation": 80,
+        "best_cost": 53.845499999999994,
+        "average_cost": 54.3293225,
+        "worst_cost": 57.83799999999997
+      },
+      {
+        "generation": 81,
+        "best_cost": 53.845499999999994,
+        "average_cost": 54.46931500000001,
+        "worst_cost": 58.81410000000002
+      },
+      {
+        "generation": 82,
+        "best_cost": 53.712300000000006,
+        "average_cost": 54.6017275,
+        "worst_cost": 60.7069
+      },
+      {
+        "generation": 83,
+        "best_cost": 53.5328,
+        "average_cost": 54.554905,
+        "worst_cost": 60.453600000000016
+      },
+      {
+        "generation": 84,
+        "best_cost": 53.5328,
+        "average_cost": 54.07934,
+        "worst_cost": 59.034
+      },
+      {
+        "generation": 85,
+        "best_cost": 53.5328,
+        "average_cost": 54.042955000000006,
+        "worst_cost": 59.0709
+      },
+      {
+        "generation": 86,
+        "best_cost": 53.5328,
+        "average_cost": 54.21103000000001,
+        "worst_cost": 60.11420000000002
+      },
+      {
+        "generation": 87,
+        "best_cost": 53.5328,
+        "average_cost": 54.0848525,
+        "worst_cost": 59.42940000000001
+      },
+      {
+        "generation": 88,
+        "best_cost": 53.5328,
+        "average_cost": 54.01645499999999,
+        "worst_cost": 58.8753
+      },
+      {
+        "generation": 89,
+        "best_cost": 53.5328,
+        "average_cost": 54.0408775,
+        "worst_cost": 59.92580000000002
+      },
+      {
+        "generation": 90,
+        "best_cost": 53.5328,
+        "average_cost": 54.2872025,
+        "worst_cost": 61.230099999999986
+      },
+      {
+        "generation": 91,
+        "best_cost": 53.5328,
+        "average_cost": 54.37157499999999,
+        "worst_cost": 63.79740000000002
+      },
+      {
+        "generation": 92,
+        "best_cost": 53.5328,
+        "average_cost": 54.197379999999995,
+        "worst_cost": 62.438399999999994
+      },
+      {
+        "generation": 93,
+        "best_cost": 53.5328,
+        "average_cost": 53.98337250000001,
+        "worst_cost": 61.53400000000003
+      },
+      {
+        "generation": 94,
+        "best_cost": 53.5328,
+        "average_cost": 53.937042500000004,
+        "worst_cost": 58.062900000000006
+      },
+      {
+        "generation": 95,
+        "best_cost": 53.5328,
+        "average_cost": 53.72452500000001,
+        "worst_cost": 57.8122
+      },
+      {
+        "generation": 96,
+        "best_cost": 53.5328,
+        "average_cost": 53.951055,
+        "worst_cost": 59.814
+      },
+      {
+        "generation": 97,
+        "best_cost": 53.5328,
+        "average_cost": 54.15119,
+        "worst_cost": 61.54850000000001
+      },
+      {
+        "generation": 98,
+        "best_cost": 53.5328,
+        "average_cost": 54.073615000000004,
+        "worst_cost": 59.074699999999986
+      },
+      {
+        "generation": 99,
+        "best_cost": 53.5328,
+        "average_cost": 53.850739999999995,
+        "worst_cost": 60.110599999999955
+      }
+    ],
+    "best_cost": 53.5328,
+    "average_final_cost": 53.850739999999995,
+    "worst_final_cost": 60.110599999999955,
+    "run": 10,
+    "start": "N0001",
+    "goal": "N5000"
+  }
+]

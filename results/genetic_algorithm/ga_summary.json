@@ -1,0 +1,32 @@
+{
+  "algorithm": "Genetic Algorithm",
+  "start": "N0001",
+  "goal": "N5000",
+  "total_runs": 10,
+  "successful_runs": 10,
+  "base_seed": 42,
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51
+  ],
+  "population_size": 40,
+  "generations": 100,
+  "crossover_rate": 0.8,
+  "mutation_rate": 0.2,
+  "elitism": 2,
+  "tournament_size": 3,
+  "best_path_cost": 52.973499999999994,
+  "average_path_cost": 54.587089999999996,
+  "worst_path_cost": 56.58849999999999,
+  "average_running_time": 2.484083950007334,
+  "best_running_time": 2.104724700038787,
+  "worst_running_time": 2.9605806000181474
+}
