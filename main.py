@@ -1,8 +1,8 @@
 import argparse
 import json
-from pathlib import Path
 
-from src.algorithms import bfs, dfs, ids, ucs
+from src.algorithms import bfs, dfs, ids, ucs, greedy
+from src.algorithms.heuristics import build_landmark_distances
 from src.core.config import DATASET_DIR, GOAL, RESULTS_DIR, START
 from src.evaluation.analysis import (
     create_charts,
@@ -17,14 +17,6 @@ from src.problem.graph_validator import validate_dataset
 from src.visualization.visualizer import plot_map
 
 
-ALGORITHMS = {
-    "BFS": bfs.search,
-    "DFS": dfs.search,
-    "UCS": ucs.search,
-    "IDS": ids.search,
-}
-
-
 def run_project(start=START, goal=GOAL, animate=None):
     locations, roads, graph = load_graph(DATASET_DIR)
     validation = validate_dataset(locations, roads, graph)
@@ -32,9 +24,25 @@ def run_project(start=START, goal=GOAL, animate=None):
     if start not in graph or goal not in graph:
         raise ValueError("Start or goal location does not exist in the dataset")
 
+    landmarks = [START, GOAL]
+    landmark_distances = build_landmark_distances(graph, landmarks)
+
+    algorithms = {
+        "BFS": bfs.search,
+        "DFS": dfs.search,
+        "UCS": ucs.search,
+        "IDS": ids.search,
+        "Greedy Euclidean": lambda g, s, t: greedy.greedy_euclidean(
+            g, locations, s, t
+        ),
+        "Greedy Landmark": lambda g, s, t: greedy.greedy_landmark(
+            g, s, t, landmark_distances
+        ),
+    }
+
     RESULTS_DIR.mkdir(parents=True, exist_ok=True)
 
-    print("OptiMap - Phase I")
+    print("OptiMap - Phase II")
     print(f"Locations: {len(locations)}")
     print(f"Roads: {len(roads)}")
     print(f"Start: {start}")
@@ -43,10 +51,14 @@ def run_project(start=START, goal=GOAL, animate=None):
 
     results = []
 
-    for name, search_function in ALGORITHMS.items():
+    for name, search_function in algorithms.items():
         print(f"Running {name}...")
+
         result = search_function(graph, start, goal)
+        result["algorithm"] = name
+
         validate_result(graph, result, start, goal)
+
         result["start"] = start
         result["goal"] = goal
         results.append(result)
@@ -66,9 +78,10 @@ def run_project(start=START, goal=GOAL, animate=None):
             result=result,
             start=start,
             goal=goal,
-            save_path=RESULTS_DIR / f"{name.lower()}_map.png",
+            save_path=RESULTS_DIR / f"{name.lower().replace(' ', '_')}_map.png",
             show=False,
         )
+
         import matplotlib.pyplot as plt
         plt.close("all")
 
@@ -86,8 +99,14 @@ def run_project(start=START, goal=GOAL, animate=None):
 
     if animate:
         from src.visualization.animation import animate_search
-        selected = next(result for result in results if result["algorithm"] == animate)
+
+        selected = next(
+            result for result in results
+            if result["algorithm"] == animate
+        )
+
         trace = selected.get("exploration_order", [])
+
         if not trace:
             raise RuntimeError(f"{animate} did not return an exploration trace")
 
@@ -98,34 +117,41 @@ def run_project(start=START, goal=GOAL, animate=None):
             result=selected,
             start=start,
             goal=goal,
-            save_path=RESULTS_DIR / f"{animate.lower()}_animation.gif",
+            save_path=RESULTS_DIR / f"{animate.lower().replace(' ', '_')}_animation.gif",
             show=False,
             max_frames=500,
         )
+
         import matplotlib.pyplot as plt
         plt.close(figure)
         del animation
 
     print("\nResults saved in:", RESULTS_DIR)
-    print("Generated: algorithm_results.csv, results.json, comparison.csv,")
-    print("summary.json, analysis.md, theoretical_comparison.csv, charts/,")
-    print("and one map image per algorithm.")
-    if animate:
-        print(f"Animation: {animate.lower()}_animation.gif")
 
     return results, summary
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Run OptiMap Phase I search comparison")
+    parser = argparse.ArgumentParser(
+        description="Run OptiMap Phase II search comparison"
+    )
+
     parser.add_argument("--start", default=START, help="Start location ID")
     parser.add_argument("--goal", default=GOAL, help="Goal location ID")
     parser.add_argument(
         "--animate",
-        choices=list(ALGORITHMS),
+        choices=[
+            "BFS",
+            "DFS",
+            "UCS",
+            "IDS",
+            "Greedy Euclidean",
+            "Greedy Landmark",
+        ],
         default=None,
-        help="Optionally save an animated search GIF for one algorithm",
+        help="Optionally save an animated search GIF",
     )
+
     args = parser.parse_args()
     run_project(args.start, args.goal, args.animate)
 
