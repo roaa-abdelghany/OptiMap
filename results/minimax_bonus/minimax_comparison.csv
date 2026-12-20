@@ -1,0 +1,3 @@
+algorithm,found,path_cost,nominal_path_cost,utility,nodes_generated,nodes_expanded,pruned_branches,max_frontier_size,max_recursion_depth,running_time,depth_limit,disruption_budget,disruptions_remaining
+Minimax,True,48.231300000000005,47.7948,-48.231300000000005,805,445,0,3,8,0.3053241000161506,4,2,0
+Alpha-Beta,True,48.231300000000005,47.7948,-48.231300000000005,399,268,42,3,8,0.27232429999276064,4,2,0
