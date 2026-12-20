@@ -1,0 +1,11 @@
+VIDEO DEMO REQUIRED – NOT YET RECORDED
+
+The assignment requires a 3-minute demonstration video. The code package cannot create a genuine team presentation. Record a real 3-minute video with team members speaking/appearing, covering:
+1. Problem model, dataset, START=N0001, GOAL=N5000.
+2. Phase I results: BFS, DFS, UCS, IDS.
+3. Phase II: Greedy and A* with both heuristics.
+4. Local search: Hill Climbing, Simulated Annealing, Genetic Algorithm, including 10-run summaries and convergence plots.
+5. One combined comparison chart and key conclusion.
+6. Minimax/Alpha-Beta bonus: bounded depth/budget and pruning result.
+
+Save the final video in this folder as demo_video.mp4 before uploading the single archive.

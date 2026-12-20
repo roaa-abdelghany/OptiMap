@@ -1,0 +1,18 @@
+[
+    {
+        "algorithm": "Hill Climbing",
+        "number_of_runs": 10,
+        "best_cost": 48.43490000000001,
+        "average_cost": 48.94845,
+        "worst_cost": 49.47280000000002,
+        "average_runtime": 0.0550399599946104
+    },
+    {
+        "algorithm": "Simulated Annealing",
+        "number_of_runs": 10,
+        "best_cost": 48.178599999999996,
+        "average_cost": 48.433670000000006,
+        "worst_cost": 48.73860000000001,
+        "average_runtime": 1.9499614899978042
+    }
+]

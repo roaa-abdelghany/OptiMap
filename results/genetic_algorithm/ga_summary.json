@@ -23,10 +23,10 @@
   "mutation_rate": 0.2,
   "elitism": 2,
   "tournament_size": 3,
-  "best_path_cost": 52.973499999999994,
-  "average_path_cost": 54.587089999999996,
-  "worst_path_cost": 56.58849999999999,
-  "average_running_time": 2.484083950007334,
-  "best_running_time": 2.104724700038787,
-  "worst_running_time": 2.9605806000181474
+  "best_path_cost": 47.8665,
+  "average_path_cost": 48.03974,
+  "worst_path_cost": 48.217800000000004,
+  "average_running_time": 2.5649671000050147,
+  "best_running_time": 2.3940946999937296,
+  "worst_running_time": 2.7352051000052597
 }

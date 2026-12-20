@@ -1,0 +1,35 @@
+{
+  "start": "N0001",
+  "goal": "N5000",
+  "ucs_path_cost": 47.79480000000001,
+  "heuristics": {
+    "Euclidean": {
+      "passed": true,
+      "found": true,
+      "astar_path_cost": 47.79480000000001,
+      "ucs_path_cost": 47.79480000000001,
+      "same_optimal_cost_as_ucs": true,
+      "nodes_generated": 6525,
+      "nodes_expanded": 4998,
+      "max_frontier_size": 147,
+      "running_time": 0.008241100003942847
+    },
+    "Landmark": {
+      "passed": true,
+      "found": true,
+      "astar_path_cost": 47.79480000000001,
+      "ucs_path_cost": 47.79480000000001,
+      "same_optimal_cost_as_ucs": true,
+      "nodes_generated": 384,
+      "nodes_expanded": 148,
+      "max_frontier_size": 236,
+      "running_time": 0.00044239999260753393
+    }
+  },
+  "all_passed": true,
+  "edge_case_tests": {
+    "weighted_route": "passed",
+    "start_equals_goal": "passed",
+    "unreachable_goal": "passed"
+  }
+}

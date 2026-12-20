@@ -192,7 +192,7 @@
     "max_pending_actions": 3,
     "max_recursion_depth": 8,
     "pruned_branches": 0,
-    "running_time": 0.3053241000161506,
+    "running_time": 0.1603744000021834,
     "start": "N0001",
     "goal": "N5000"
   },
@@ -389,7 +389,7 @@
     "max_pending_actions": 3,
     "max_recursion_depth": 8,
     "pruned_branches": 42,
-    "running_time": 0.27232429999276064,
+    "running_time": 0.21084300000802614,
     "start": "N0001",
     "goal": "N5000"
   }

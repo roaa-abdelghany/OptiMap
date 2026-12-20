@@ -1,5 +1,7 @@
 algorithm,complete,optimal,time_complexity,space_complexity
-BFS,Yes (finite graph),"Yes, if all step costs equal",O(V+E) graph implementation,O(V)
+BFS,Yes (finite graph),"Yes, if all step costs equal",O(V+E),O(V)
 DFS,Yes on finite graph with visited set,No,O(V+E),O(V)
-UCS,"Yes, if step costs have a positive lower bound","Yes, for nonnegative costs",O((V+E) log E) with heap,O(V+E)
-IDS,Yes on finite graph,Yes for equal step costs; not weighted cost,O(b^d) tree-search bound,O(bd) tree-search bound
+UCS,"Yes, with positive step costs","Yes, for nonnegative costs",O((V+E) log V) with heap,O(V+E)
+IDS,Yes on finite graph,Only for equal step costs,O(b^d) tree-search bound,O(bd) tree-search bound
+Greedy Euclidean,Yes on finite graph with duplicate-state handling,No,"O((V+E) log V), excluding heuristic calculation",O(V+E)
+Greedy Landmark,Yes on finite graph with duplicate-state handling,No,"O((V+E) log V), excluding preprocessing",O(V+E) plus landmark distances

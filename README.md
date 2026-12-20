@@ -1,134 +1,78 @@
-# OptiMap – Phase I
+# OptiMap – Phase I + Phase II + Minimax Bonus
 
-OptiMap models a city road network as a weighted, undirected graph and compares four uninformed search algorithms: BFS, DFS, Uniform Cost Search (UCS), and Iterative Deepening Search (IDS).
+OptiMap models the supplied 5,000-location, 9,850-road network as a positive-weight undirected graph. Phase I implements BFS, DFS, UCS and IDS. Phase II adds Greedy Best-First Search with two heuristics, A* with two heuristics, Hill Climbing, Simulated Annealing and Genetic Algorithm. Minimax with Alpha-Beta pruning is an additional 3% bonus experiment.
 
-## Dataset
-
-- 5,000 unique locations.
-- 9,850 two-way roads.
-- 19,700 directed adjacency entries after graph construction.
-- Each location has `x_km` and `y_km` coordinates.
-- Each road has a positive `travel_time_min` cost.
-- JSON files are used by the application; CSV copies are included for inspection.
-
-## Requirements
-
-Python 3.9 or newer is recommended.
+## 1. Setup
+Use Python 3.9+ (3.10/3.11 recommended). From this folder:
 
 ```bash
+python -m venv .venv
+# Windows PowerShell: .venv\\Scripts\\Activate.ps1
+# macOS/Linux: source .venv/bin/activate
+python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
-## Run the complete Phase I workflow
-
-From the project root:
-
+## 2. Validate dataset and run Phase I + Greedy
 ```bash
 python validate_foundation.py
 python main.py
 ```
+This runs BFS, DFS, UCS, IDS, Greedy Euclidean and Greedy Landmark, validates paths and writes route maps and comparison outputs under `results/`.
 
-The application validates the dataset, runs all four algorithms with the configured start and goal, validates every returned solution, saves route maps, exports measurements, and generates comparison charts and analysis files.
-
-The default start and goal are configured in `src/core/config.py`. They can be overridden:
-
+## 3. Run A* with both heuristics
 ```bash
-python main.py --start N0001 --goal N5000
+python run_astar.py
 ```
+This writes `results/astar/astar_results.csv`, JSON, correctness checks and route maps. The runner compares both A* path costs with UCS. The Euclidean heuristic is deliberately a conservative lower bound in minutes; the landmark heuristic uses ALT distance differences.
 
-To additionally create a GIF animation for one algorithm:
-
+## 4. Run Hill Climbing and Simulated Annealing experiments (10 seeds)
 ```bash
-python main.py --animate BFS
-python main.py --animate DFS
-python main.py --animate UCS
-python main.py --animate IDS
+python run_member3.py
+```
+Outputs: `results/member3/*_runs.csv`, convergence JSON and PNG plots.
+
+## 5. Run Genetic Algorithm experiments (10 seeds)
+```bash
+python -m src.evaluation.ga_experiments
+```
+Outputs: `results/genetic_algorithm/ga_runs.csv`, `ga_summary.json`, `ga_results.json`, and `ga_convergence.png`.
+
+## 6. Run Minimax bonus
+```bash
+python scripts/run_minimax_bonus.py --depth 4 --budget 2 --tree-demo
+```
+Outputs are saved under `results/minimax_bonus/`. The bonus models alternating MAX route-planner and MIN traffic-adversary decisions with a finite disruption budget. It is a bounded-depth adversarial model, not a prediction of real-time traffic.
+
+## 7. Run automated tests
+```bash
+python -m unittest discover -s tests -v
+PYTHONPATH=. python tests/test_greedy.py
 ```
 
-## Output files
-
-The `results/` directory is generated when the project runs and contains:
-
-- `algorithm_results.csv`: the six required measurements for each algorithm, plus the algorithm name and path.
-- `results.json`: complete machine-readable algorithm results.
-- `comparison.csv`: experimental comparison table.
-- `summary.json`: concise experiment summary.
-- `analysis.md`: theoretical and experimental discussion.
-- `theoretical_comparison.csv`: completeness, optimality, time and space properties.
-- `dataset_validation.json`: dataset validation counts and cost range.
-- `bfs_map.png`, `dfs_map.png`, `ucs_map.png`, `ids_map.png`: final route visualizations.
-- `charts/`: comparison charts for runtime, path cost, generated nodes, expanded nodes, and maximum frontier size.
-- `<algorithm>_animation.gif`: created only when `--animate` is selected.
-
-## Algorithm and result contract
-
-Each algorithm implements:
-
-```python
-search(graph, start, goal)
+## 8. One-command Phase II batch (optional)
+```bash
+python run_all_phase2.py
 ```
+This runs the four Phase I baselines, Greedy and A* configurations, then 10 seeds each for Hill Climbing, Simulated Annealing and GA. It writes consolidated outputs under `results/phase2/`. Minimax remains a separate bonus command above.
 
-The graph format is:
+## 9. Run all experiments
+Run sections 2–6 in order. The final outputs are stored in `results/`; do not edit result values manually. Keep the generated CSV/JSON and figures from the final clean run.
 
-```python
-graph[location_id][neighbor_id] = travel_time_min
-```
+## Measurement notes and limitations
+- Road weights are travel time in minutes; all returned routes must use existing graph edges.
+- BFS and IDS optimize depth, not weighted travel time. DFS is not optimal. UCS is the weighted-cost baseline.
+- Greedy is not guaranteed optimal. A* optimality depends on heuristic admissibility; the Euclidean lower-bound and landmark estimates are checked against UCS on the configured instance.
+- Hill Climbing, Simulated Annealing and GA are stochastic; results should be reported over at least 10 independent seeds with best/mean/worst cost and runtime.
+- Minimax uses a bounded search depth and disruption budget; explain these assumptions in the report.
 
-Every algorithm returns the common fields defined in `src/core/result_schema.py`:
+## Main folders
+`dataset/` input data; `src/` algorithms and utilities; `tests/` tests; `docs/` report material; `results/` generated evidence.
 
-- `algorithm`
-- `found`
-- `path`
-- `path_cost`
-- `nodes_generated`
-- `nodes_expanded`
-- `max_frontier_size`
-- `running_time`
+## Final submission checklist
+- `docs/OptiMap_Final_Technical_Report.docx` and `docs/report.md`: updated technical report.
+- `docs/contribution_statement.docx` and `.md`: team roles across both phases.
+- `results/`: generated CSV/JSON evidence, route maps, convergence plots, and comparison chart.
+- `VIDEO_DEMO_TO_RECORD.txt`: required demo-video content checklist.
 
-BFS, DFS, UCS and IDS also return `exploration_order` for visualization. IDS reports the number of depth iterations in `iterations`.
-
-## Measurement conventions
-
-- Generated: number of states inserted/generated according to each algorithm's duplicate policy. IDS totals generated states over all depth iterations.
-- Expanded: number of states whose successors are examined. IDS totals expansions over all depth iterations.
-- Maximum frontier: largest number of pending frontier entries in a single search iteration. For IDS, this is the maximum over its iterations.
-- Running time: elapsed wall-clock time measured with `time.perf_counter()` inside each algorithm.
-
-These measurements should be interpreted with the algorithm's data structure and duplicate policy in mind.
-
-## Important interpretation
-
-- BFS finds a route with the minimum number of edges in an unweighted interpretation; it does not generally minimize travel time when road costs differ.
-- DFS returns a route determined by traversal order and does not guarantee a minimum-cost route.
-- UCS is optimal for the positive travel-time edge costs used by this project.
-- IDS finds a shallowest route in number of edges; it does not generally minimize weighted travel time.
-- A single start-goal experiment is an observed comparison, not a universal ranking of algorithms.
-
-## Project structure
-
-```text
-OptiMap/
-├── dataset/
-│   ├── locations.json
-│   ├── roads.json
-│   ├── locations.csv
-│   └── roads.csv
-├── docs/
-├── results/
-├── src/
-│   ├── algorithms/
-│   │   ├── bfs.py
-│   │   ├── dfs.py
-│   │   ├── ucs.py
-│   │   └── ids.py
-│   ├── core/
-│   ├── evaluation/
-│   ├── problem/
-│   └── visualization/
-├── main.py
-├── validate_foundation.py
-├── requirements.txt
-└── README.md
-```
-
-Ready-made search implementations are not used. The four search algorithms are implemented in the project source code.
+Before uploading, record the actual 3-minute team demo and place it in this project folder as `demo_video.mp4`. The video is intentionally not fabricated or included. The project archive excludes virtual environments and Git metadata; install dependencies using `pip install -r requirements.txt`.

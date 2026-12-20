@@ -1,114 +1,103 @@
-# OptiMap – Phase I Report
+# OptiMap – Phase I and Phase II Final Technical Report
 
-> **Submission note:** Add the official course details, team members, instructor/TA, and any required cover-page information before submission. Experimental timings below are from one run in the current execution environment and should be regenerated on the team's final machine.
+> Team: OptiMap team (five members; see `docs/contribution_statement.md`). Start: `N0001`; goal: `N5000`. Results are taken from the generated files in `results/`.
 
-## 1. Introduction
+## 1. Problem and dataset
 
-OptiMap is an AI-based city route-planning system. It models a road network as a weighted undirected graph and compares four uninformed search algorithms: Breadth-First Search (BFS), Depth-First Search (DFS), Uniform Cost Search (UCS), and Iterative Deepening Search (IDS).
+OptiMap models route planning as a positive-weight undirected graph. A state is a location ID; an action traverses an adjacent road; the step cost is `travel_time_min`; the objective for cost-based algorithms is minimum total travel time. The supplied dataset contains 5,000 locations and 9,850 two-way roads (19,700 directed adjacency entries). Validation confirmed all 5,000 locations are reachable and all road costs are positive (observed range 0.2–0.8676 minutes).
 
-## 2. Problem formulation
+Default start: `N0001`; goal: `N5000`.
 
-The complete state-space model is documented in [problem_modeling.md](problem_modeling.md).
+## 2. Phase I algorithms
 
-| Element | OptiMap definition |
-|---|---|
-| State | One city location/intersection |
-| State space | 5,000 unique locations |
-| Initial state | N0001 (default; configurable) |
-| Goal state | N5000 (default; configurable) |
-| Actions | Move to a directly connected neighboring location |
-| Transition | Move to the selected adjacent location |
-| Step cost | Road travel time in minutes |
-| Objective | Find a route; UCS minimizes total travel time |
+BFS and IDS find shallow routes by edge count, not necessarily minimum travel time. DFS is traversal-order dependent and is not optimal. UCS is the cost-optimal baseline for positive road weights.
 
-## 3. Dataset and graph
+## 3. Phase II heuristic search
 
-The application uses `dataset/locations.json` and `dataset/roads.json`. CSV copies are included for inspection.
+Greedy Best-First and A* are run with two heuristics:
 
-| Dataset property | Validated value |
-|---|---:|
-| Locations / states | 5000 |
-| Undirected roads | 9850 |
-| Directed adjacency entries | 19700 |
-| Reachable locations | 5000 |
-| Minimum road cost (minutes) | 0.2000 |
-| Maximum road cost (minutes) | 0.8676 |
+- **Euclidean lower bound:** straight-line coordinate distance multiplied by the minimum observed road travel-time-per-kilometre ratio. By the triangle inequality and the global minimum edge ratio, this is a conservative travel-time lower bound, assuming the supplied coordinates are in a consistent Euclidean kilometre coordinate system.
+- **Landmark/ALT lower bound:** maximum absolute difference between shortest-path distances from a landmark to the current node and to the goal. This obeys the triangle inequality in the weighted graph. The configured goal landmark yields an exact distance-to-go estimate for this fixed graph.
 
-The graph is stored as an adjacency dictionary where `graph[u][v]` is the travel time from location `u` to adjacent location `v`. Each undirected road is inserted in both directions.
+A* results are checked against UCS on the configured start-goal instance. This empirical check supports the tested instance; the theoretical guarantee depends on the stated heuristic assumptions. Greedy is not guaranteed to return an optimal route.
 
-## 4. Uninformed search algorithms
+## 4. Local-search algorithms
 
-### 4.1 BFS
+Hill Climbing repeatedly samples valid route-neighbors and accepts an improving neighbor. Simulated Annealing may accept a worse neighbor with probability `exp(-delta/T)` and cools the temperature geometrically. Genetic Algorithm evolves a population of valid routes using tournament selection, crossover, mutation, and elitism.
 
-BFS uses a FIFO queue and visits locations in increasing number of edges from the start. It finds a minimum-edge route on an unweighted interpretation, but does not generally minimize travel time when road costs differ.
+Hill Climbing and Simulated Annealing were evaluated over 10 seeds (1–10). GA was evaluated over 10 seeds (42–51), population 40, 100 generations, crossover 0.8, mutation 0.2, elitism 2, tournament size 3.
 
-### 4.2 DFS
+| Algorithm | Best cost (min) | Average cost (min) | Worst cost (min) | Average runtime (s) |
+|---|---:|---:|---:|---:|
+| Hill Climbing | 48.4349 | 48.9485 | 49.4728 | 0.0652 |
+| Simulated Annealing | 48.1786 | 48.4337 | 48.7386 | 2.6611 |
+| Genetic Algorithm | 47.8665 | 48.0397 | 48.2178 | 3.9695 |
 
-DFS uses a LIFO stack and explores one branch deeply before backtracking. It returns a route according to the neighbor traversal order and does not guarantee a minimum-edge or minimum-cost route.
+These are stochastic observed results, not optimality proofs. Use the generated CSV, JSON and convergence plots for the complete run-level evidence.
 
-### 4.3 UCS
+## 5. Integrated deterministic comparison
 
-UCS uses a priority queue ordered by cumulative travel-time cost. It tracks the best known cost to each location and updates parent links when a cheaper route is found. With positive edge costs, it returns a minimum-total-travel-time route.
+The table uses the integrated configured run. Runtime is environment-dependent. BFS/IDS costs are not directly comparable as weighted-optimal results; UCS is the reference for weighted shortest-path cost.
 
-### 4.4 IDS
+| Algorithm/configuration | Found | Path cost (min) | Nodes generated | Nodes expanded | Max frontier | Runtime (s) |
+|---|---:|---:|---:|---:|---:|
+| BFS | Yes | 63.8434 | 5,000 | 4,999 | 51 | 0.003925 |
+| DFS | Yes | 1,052.0864 | 5,000 | 2,524 | 2,476 | 0.004789 |
+| UCS | Yes | 47.7948 | 6,157 | 4,999 | 91 | 0.010833 |
+| IDS | Yes | 63.8434 | 7,813,404 | 7,637,186 | 147 | 22.311353 |
+| Greedy Euclidean | Yes | 62.0217 | 392 | 148 | 244 | 0.144436 |
+| Greedy Landmark | Yes | 51.2709 | 441 | 148 | 293 | 0.001459 |
+| A* Euclidean | Yes | 47.7948 | 6,525 | 4,998 | 147 | 0.018889 |
+| A* Landmark | Yes | 47.7948 | 384 | 148 | 236 | 0.001462 |
 
-IDS repeatedly runs depth-limited depth-first search with increasing depth limits. The implementation uses depth-aware graph pruning to avoid repeatedly exploring a location at an equal or greater depth within the same iteration. It records total generated and expanded counts across all iterations. It finds a shallowest route in number of edges, not necessarily the minimum travel-time route.
+A* correctness tests passed and both A* variants returned the UCS optimal cost on this instance. Landmark A* expanded substantially fewer nodes in this run. Greedy found routes quickly but with higher cost than UCS. The Phase II heuristic-search output file `results/astar/astar_results.csv` contains the full A* measurements, including runtime. The combined summary chart is `results/charts/phase2_all_algorithms_path_cost.png`.
 
-## 5. Experimental setup
+## 6. Minimax bonus (additional; not a replacement for required algorithms)
 
-- Dataset: the validated 5,000-location, 9,850-road OptiMap graph.
-- Start: `N0001`.
-- Goal: `N5000`.
-- Edge cost: `travel_time_min`.
-- All algorithms were run against the same graph and start/goal pair.
-- Each returned result was checked for required fields, valid route endpoints, valid road transitions, and consistency between reported and recomputed path cost.
+The bonus models alternating MAX (route planner) and MIN (traffic adversary) decisions. The traffic adversary is constrained by a disruption budget; the search is bounded to the configured depth and uses a normal-traffic shortest-path suffix after the adversarial horizon. Therefore the reported value is a bounded-model estimated worst-case cost, not a real-time traffic forecast or an unrestricted worst-case guarantee.
 
-## 6. Experimental results
+| Algorithm | Estimated cost (min) | Nodes generated | Nodes expanded | Pruned |
+|---|---:|---:|---:|---:|
+| Minimax | 48.2313 | 805 | 445 | 0 |
+| Alpha-Beta | 48.2313 | 399 | 268 | 42 |
 
-| Algorithm | Found | Path cost (min) | Path edges | Generated | Expanded | Max frontier | Runtime (s) |
-|---|---:|---:|---:|---:|---:|---:|---:|
-| BFS | True | 63.8434 | 148 | 5000 | 4999 | 51 | 0.002687 |
-| DFS | True | 1052.0864 | 2524 | 5000 | 2524 | 2476 | 0.002462 |
-| UCS | True | 47.7948 | 148 | 6157 | 4999 | 91 | 0.008835 |
-| IDS | True | 63.8434 | 148 | 7813404 | 7637186 | 147 | 8.346250 |
+Both methods returned the same decision/value; Alpha-Beta examined fewer nodes by pruning branches.
 
-The measurements above are one observed run. Runtime is machine- and load-dependent. IDS counts work across all depth iterations, so its generated and expanded totals are cumulative.
+## 7. Full comparison and metric availability
 
-## 7. Discussion
+The assignment describes nine algorithm families: BFS, DFS, UCS, IDS, Greedy Best-First, A*, Hill Climbing, Simulated Annealing, and Genetic Algorithm. Greedy and A* are each evaluated with two heuristic configurations, so the detailed experiment tables contain separate rows for those configurations. The deterministic measurements are in `results/comparison.csv` and `results/astar/astar_results.csv`; stochastic best/average/worst measurements are in their run summaries.
 
-- BFS and IDS returned routes with 148 edges in this experiment. Their path cost was not the minimum weighted travel-time cost.
-- DFS returned a substantially longer route in this run. This illustrates that DFS route quality depends on traversal order.
-- UCS returned the lowest observed travel-time cost in this run. This is consistent with its optimality guarantee for positive road costs.
-- IDS required repeated depth-limited iterations, so its cumulative generated and expanded counts were much larger than the other algorithms in this experiment.
-- The observed runtime ranking is specific to this run and should not be treated as a universal ranking.
+**Memory usage was not instrumented by the submitted implementation.** Therefore no numeric memory values are claimed. The comparison uses maximum frontier size as the available search-space/memory proxy for deterministic algorithms, and explicitly treats it as a proxy rather than measured RAM. For local-search methods, population size and algorithm-specific storage are described in the implementation; peak process memory was not measured. Theoretical completeness and optimality are summarized below.
 
-## 8. Visualization and outputs
+| Algorithm | Complete? | Optimal? | Memory / space note |
+|---|---|---|---|
+| BFS | Yes (finite graph) | Minimum edges, not minimum weighted cost | O(V) frontier/visited in graph search |
+| DFS | Yes with visited set on this finite graph | No | O(V) visited/stack in graph search |
+| UCS | Yes for positive costs | Yes | O(V) frontier/ best-cost storage |
+| IDS | Yes for finite branching | Minimum depth; weighted optimal only for equal step costs | O(bd) search stack, with repeated work |
+| Greedy Best-First | Yes on finite graph with duplicate control | No | O(V) frontier/visited worst case |
+| A* | Yes under standard conditions | Yes with admissible heuristic (and appropriate graph-search handling) | O(V) worst-case frontier/closed storage |
+| Hill Climbing | Not guaranteed | No | Depends on current and sampled neighbors |
+| Simulated Annealing | Not guaranteed in finite practical schedule | No practical guarantee | Depends on current candidate and schedule |
+| Genetic Algorithm | Not guaranteed | No | O(population × route representation) |
 
-The program creates one static map per algorithm. Locations, roads, explored locations, start, goal, and final route are represented with separate visual styles. An animated GIF can optionally be generated for a selected algorithm using its recorded exploration order.
+## 8. Changes since Phase I
 
-Generated artifacts are saved under `results/`:
-- `bfs_map.png`, `dfs_map.png`, `ucs_map.png`, `ids_map.png`
-- `algorithm_results.csv`
-- `results.json`
-- `comparison.csv` and `summary.json`
-- `analysis.md` and `theoretical_comparison.csv`
-- comparison charts under `results/charts/`
+The underlying problem remains the same static, positive-weight, undirected city graph with the same dataset and endpoint IDs. Phase II adds heuristic estimates and local-search/adversarial evaluation; it does not change the standard graph model. The Minimax bonus introduces a separate bounded adversarial traffic model with an explicit disruption budget and depth, as described in Section 6. No claim is made that this bonus changes the base road dataset.
 
-## 9. Theoretical comparison
+## 9. Limitations and reproducibility
 
-| Algorithm | Complete (finite graph) | Optimality |
-|---|---|---|
-| BFS | Yes | Minimum number of edges; minimum cost only if step costs are equal |
-| DFS | Yes with visited/discovery tracking on this finite graph | No |
-| UCS | Yes when step costs have a positive lower bound | Minimum total path cost |
-| IDS | Yes on this finite graph | Shallowest solution; minimum cost only if step costs are equal |
-
-Complexity depends on the graph-search implementation and the conventional tree-search parameters. BFS and DFS with adjacency lists and visited/discovery tracking operate in `O(V + E)` time and `O(V)` auxiliary space, excluding the graph itself. Heap-based UCS has `O((V + E) log E)` time and `O(V + E)` space under the implementation's lazy duplicate-entry approach. Classical IDS tree-search bounds are `O(b^d)` time and `O(bd)` space; graph pruning and the repeated-iteration counters affect observed work on this dataset.
+- The graph and road costs are static; real-time traffic, closures, and time-dependent travel are not modeled in the standard route-planning algorithms.
+- Greedy, Hill Climbing, Simulated Annealing and GA do not guarantee a globally optimal route.
+- Runtime and memory depend on the machine and Python environment. Report memory only if measured consistently; do not invent memory figures.
+- Minimax is a bounded adversarial bonus model with explicit depth and disruption-budget assumptions.
+- Reproduce the results using the commands in `README.md`. Do not edit CSV/JSON results manually.
 
 ## 10. Conclusion
 
-The experiment demonstrates that the best algorithm depends on the optimization objective. BFS and IDS target shallow solutions, DFS follows traversal order, and UCS is the appropriate uninformed algorithm when the goal is to minimize total travel time. The shared dataset and common start/goal pair provide a consistent basis for comparing their behavior.
+UCS establishes the weighted shortest-path reference for the configured problem. A* with the landmark heuristic achieved the same cost with fewer expansions in the measured run. The stochastic algorithms produced competitive routes across 10 seeds, with GA obtaining the lowest best observed cost in these experiments. Minimax and Alpha-Beta demonstrate an additional adversarial traffic-planning model and the efficiency benefit of pruning.
 
-## 11. References
 
-Add the course lecture notes, textbook, and any external sources actually used by the team. Do not list sources that were not consulted.
+## 11. Team and deliverables
+
+The five-member roster and assigned primary technical contributions are documented in `docs/contribution_statement.md`. Before submission, the team must record/attach the 3-minute demo video; the video is not generated by the code. The final archive includes the Python source, dataset, README, tests, reports, and generated experiment evidence.

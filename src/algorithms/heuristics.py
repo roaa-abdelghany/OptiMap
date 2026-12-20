@@ -1,58 +1,50 @@
+"""Admissible lower-bound heuristics for the travel-time graph."""
+import heapq
 import math
 
 def euclidean_heuristic(locations, node, goal):
-    location_map = {
-        loc["location_id"]: loc for loc in locations
-    }
+    by_id = {x["location_id"]: x for x in locations}
+    a, b = by_id[node], by_id[goal]
+    return math.hypot(float(a["x_km"])-float(b["x_km"]), float(a["y_km"])-float(b["y_km"]))
 
-    a = location_map[node]
-    b = location_map[goal]
-
-    dx = float(a["x_km"]) - float(b["x_km"])
-    dy = float(a["y_km"]) - float(b["y_km"])
-
-    return math.sqrt(dx ** 2 + dy ** 2)
-
+def _dijkstra(graph, source):
+    dist={n: math.inf for n in graph}; dist[source]=0.0
+    heap=[(0.0,source)]
+    while heap:
+        d,u=heapq.heappop(heap)
+        if d != dist[u]: continue
+        for v,w in graph[u].items():
+            nd=d+float(w)
+            if nd < dist[v]: dist[v]=nd; heapq.heappush(heap,(nd,v))
+    return dist
 
 def build_landmark_distances(graph, landmarks):
-    distances = {}
-
-    for landmark in landmarks:
-        dist = {node: float("inf") for node in graph}
-        dist[landmark] = 0.0
-        visited = set()
-
-        while True:
-            current = min(
-                (n for n in graph if n not in visited),
-                key=lambda n: dist[n],
-                default=None
-            )
-
-            if current is None or dist[current] == float("inf"):
-                break
-
-            visited.add(current)
-
-            for neighbor, cost in graph[current].items():
-                new_cost = dist[current] + float(cost)
-
-                if new_cost < dist[neighbor]:
-                    dist[neighbor] = new_cost
-
-        distances[landmark] = dist
-
-    return distances
-
+    return {lm:_dijkstra(graph,lm) for lm in landmarks}
 
 def landmark_heuristic(node, goal, landmark_distances):
-    estimates = []
+    vals=[]
+    for dist in landmark_distances.values():
+        a,b=dist.get(node,math.inf),dist.get(goal,math.inf)
+        if math.isfinite(a) and math.isfinite(b): vals.append(abs(a-b))
+    return max(vals,default=0.0)
 
-    for distances in landmark_distances.values():
-        d_node = distances[node]
-        d_goal = distances[goal]
+def build_euclidean_heuristic(locations, goal, graph=None):
+    """Convert straight-line km to a safe travel-time lower bound."""
+    by_id={x["location_id"]:x for x in locations}
+    # A global lower bound on minutes/km makes the geometric estimate admissible.
+    coords={k:(float(v["x_km"]),float(v["y_km"])) for k,v in by_id.items()}
+    gx,gy=coords[goal]
+    scale=0.0
+    if graph:
+        ratios=[]
+        for u, nbrs in graph.items():
+            for v, cost in nbrs.items():
+                distance=math.hypot(coords[u][0]-coords[v][0],coords[u][1]-coords[v][1])
+                if distance > 0: ratios.append(float(cost)/distance)
+        scale=min(ratios) if ratios else 0.0
+    return lambda node: math.hypot(coords[node][0]-gx,coords[node][1]-gy) * scale
 
-        if d_node != float("inf") and d_goal != float("inf"):
-            estimates.append(abs(d_node - d_goal))
-
-    return max(estimates, default=0.0)
+def build_landmark_heuristic(graph, goal):
+    # ALT landmark lower bound, using goal as the landmark.
+    distances=build_landmark_distances(graph,[goal])
+    return lambda node: landmark_heuristic(node,goal,distances)

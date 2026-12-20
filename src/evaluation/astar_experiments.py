@@ -14,7 +14,7 @@ def _load_shared_heuristics(graph, locations, goal):
     """Load the heuristic builders implemented by Member 1.
 
     Required shared interface in src/algorithms/heuristics.py:
-      build_euclidean_heuristic(locations, goal) -> callable(node)
+      build_euclidean_heuristic(locations, goal, graph) -> callable(node)
       build_landmark_heuristic(graph, goal) -> callable(node)
 
     This keeps heuristic implementation in one shared place and avoids
@@ -29,11 +29,11 @@ def _load_shared_heuristics(graph, locations, goal):
         raise ImportError(
             "The shared heuristic module is not available yet. "
             "Ask Member 1 to add src/algorithms/heuristics.py with "
-            "build_euclidean_heuristic(locations, goal) and "
+            "build_euclidean_heuristic(locations, goal, graph) and "
             "build_landmark_heuristic(graph, goal)."
         ) from exc
 
-    euclidean = build_euclidean_heuristic(locations, goal)
+    euclidean = build_euclidean_heuristic(locations, goal, graph)
     landmark = build_landmark_heuristic(graph, goal)
 
     if not callable(euclidean) or not callable(landmark):

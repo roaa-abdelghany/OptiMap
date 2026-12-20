@@ -1,55 +1,83 @@
 {
-  "experiment_count": 4,
+  "experiment_count": 6,
   "successful_algorithms": [
     "BFS",
     "DFS",
     "UCS",
-    "IDS"
+    "IDS",
+    "Greedy Euclidean",
+    "Greedy Landmark"
   ],
   "lowest_cost_algorithm": "UCS",
-  "fastest_algorithm": "BFS",
-  "fewest_expansions_algorithm": "DFS",
+  "fastest_algorithm": "Greedy Landmark",
+  "fewest_expansions_algorithm": "Greedy Euclidean",
   "results": [
     {
       "algorithm": "BFS",
       "found": true,
       "path_cost": 63.8434,
+      "cost_gap_vs_ucs_percent": 33.57812983839244,
       "path_edges": 148,
       "nodes_generated": 5000,
       "nodes_expanded": 4999,
       "max_frontier_size": 51,
-      "running_time": 0.002660099999047816
+      "running_time": 0.0028332000074442476
     },
     {
       "algorithm": "DFS",
       "found": true,
       "path_cost": 1052.0864,
+      "cost_gap_vs_ucs_percent": 2101.257040514867,
       "path_edges": 2524,
       "nodes_generated": 5000,
       "nodes_expanded": 2524,
       "max_frontier_size": 2476,
-      "running_time": 0.015418099996168166
+      "running_time": 0.0037124000082258135
     },
     {
       "algorithm": "UCS",
       "found": true,
       "path_cost": 47.79480000000001,
+      "cost_gap_vs_ucs_percent": 0.0,
       "path_edges": 148,
       "nodes_generated": 6157,
       "nodes_expanded": 4999,
       "max_frontier_size": 91,
-      "running_time": 0.007270500005688518
+      "running_time": 0.0075486999994609505
     },
     {
       "algorithm": "IDS",
       "found": true,
       "path_cost": 63.8434,
+      "cost_gap_vs_ucs_percent": 33.57812983839244,
       "path_edges": 148,
       "nodes_generated": 7813404,
       "nodes_expanded": 7637186,
       "max_frontier_size": 147,
-      "running_time": 8.419043499976397
+      "running_time": 9.814653899986297
+    },
+    {
+      "algorithm": "Greedy Euclidean",
+      "found": true,
+      "path_cost": 62.0217,
+      "cost_gap_vs_ucs_percent": 29.766627331843615,
+      "path_edges": 148,
+      "nodes_generated": 392,
+      "nodes_expanded": 148,
+      "max_frontier_size": 244,
+      "running_time": 0.0957951000018511
+    },
+    {
+      "algorithm": "Greedy Landmark",
+      "found": true,
+      "path_cost": 51.2709,
+      "cost_gap_vs_ucs_percent": 7.272966933641291,
+      "path_edges": 148,
+      "nodes_generated": 441,
+      "nodes_expanded": 148,
+      "max_frontier_size": 293,
+      "running_time": 0.0006606000242754817
     }
   ],
-  "interpretation_note": "A single start-goal run is an observed case, not a universal ranking. BFS/IDS optimize depth only when step costs are equal; UCS optimizes weighted travel time."
+  "interpretation_note": "A single start-goal run is an observed case, not a universal ranking. UCS minimizes weighted travel-time cost. Greedy search uses heuristic guidance but does not guarantee an optimal route."
 }

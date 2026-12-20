@@ -19,6 +19,7 @@ def run_experiments(graph, start, goal, runs=10):
     }
 
     all_results = {}
+    summaries = []
 
     for algorithm_name, algorithm in algorithms.items():
 
@@ -34,7 +35,8 @@ def run_experiments(graph, start, goal, runs=10):
                 graph=graph,
                 start=start,
                 goal=goal,
-                seed=seed
+                seed=seed,
+                max_iterations=500
             )
 
             results.append(result)
@@ -118,12 +120,10 @@ def run_experiments(graph, start, goal, runs=10):
         print("\nSummary:")
         print(json.dumps(summary, indent=4))
 
-        with open(
-            RESULTS_DIR / "summary.json",
-            "a",
-            encoding="utf-8"
-        ) as file:
-            file.write(json.dumps(summary) + "\n")
+        summaries.append(summary)
+
+    with open(RESULTS_DIR / "summary.json", "w", encoding="utf-8") as file:
+        json.dump(summaries, file, indent=4)
 
     print("\nAll experiments completed.")
 
