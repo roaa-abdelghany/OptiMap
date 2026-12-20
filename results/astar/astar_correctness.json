@@ -12,7 +12,7 @@
       "nodes_generated": 6525,
       "nodes_expanded": 4998,
       "max_frontier_size": 147,
-      "running_time": 0.008241100003942847
+      "running_time": 0.01418039997224696
     },
     "Landmark": {
       "passed": true,
@@ -23,7 +23,7 @@
       "nodes_generated": 384,
       "nodes_expanded": 148,
       "max_frontier_size": 236,
-      "running_time": 0.00044239999260753393
+      "running_time": 0.0005941000126767904
     }
   },
   "all_passed": true,

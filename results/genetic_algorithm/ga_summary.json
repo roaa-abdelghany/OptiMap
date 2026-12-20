@@ -26,7 +26,7 @@
   "best_path_cost": 47.8665,
   "average_path_cost": 48.03974,
   "worst_path_cost": 48.217800000000004,
-  "average_running_time": 2.5649671000050147,
-  "best_running_time": 2.3940946999937296,
-  "worst_running_time": 2.7352051000052597
+  "average_running_time": 3.3552512400026897,
+  "best_running_time": 3.038182799995411,
+  "worst_running_time": 3.831269300018903
 }

@@ -21,7 +21,7 @@
       "nodes_generated": 5000,
       "nodes_expanded": 4999,
       "max_frontier_size": 51,
-      "running_time": 0.0028332000074442476
+      "running_time": 0.0035733999975491315
     },
     {
       "algorithm": "DFS",
@@ -32,7 +32,7 @@
       "nodes_generated": 5000,
       "nodes_expanded": 2524,
       "max_frontier_size": 2476,
-      "running_time": 0.0037124000082258135
+      "running_time": 0.005933399981586263
     },
     {
       "algorithm": "UCS",
@@ -43,7 +43,7 @@
       "nodes_generated": 6157,
       "nodes_expanded": 4999,
       "max_frontier_size": 91,
-      "running_time": 0.0075486999994609505
+      "running_time": 0.00785560000804253
     },
     {
       "algorithm": "IDS",
@@ -54,7 +54,7 @@
       "nodes_generated": 7813404,
       "nodes_expanded": 7637186,
       "max_frontier_size": 147,
-      "running_time": 9.814653899986297
+      "running_time": 10.558621300006052
     },
     {
       "algorithm": "Greedy Euclidean",
@@ -65,7 +65,7 @@
       "nodes_generated": 392,
       "nodes_expanded": 148,
       "max_frontier_size": 244,
-      "running_time": 0.0957951000018511
+      "running_time": 0.11377490000450052
     },
     {
       "algorithm": "Greedy Landmark",
@@ -76,7 +76,7 @@
       "nodes_generated": 441,
       "nodes_expanded": 148,
       "max_frontier_size": 293,
-      "running_time": 0.0006606000242754817
+      "running_time": 0.0007068999984767288
     }
   ],
   "interpretation_note": "A single start-goal run is an observed case, not a universal ranking. UCS minimizes weighted travel-time cost. Greedy search uses heuristic guidance but does not guarantee an optimal route."
